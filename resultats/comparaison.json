@@ -1,0 +1,2989 @@
+[
+  {
+    "id": "D1",
+    "attendu": "DOC",
+    "reponse": "list.append()",
+    "sources": [
+      "01-bases.pdf · p. 8 · C042",
+      "02-structures.pdf · p. 1 · C058"
+    ],
+    "trace": [
+      {
+        "action": "DOC",
+        "observation": {
+          "passages": [
+            {
+              "id": "C042",
+              "fichier": "01-bases.pdf",
+              "page": 8,
+              "debut": 0,
+              "fin": 419,
+              "texte": "Il est aussi possible d'ajouter de nouveaux éléments à la fin d'une liste avec la méthode list.append() (les méthodes sont abordées plus tard) : >>> cubes.append(216) # add the cube of 6 >>> cubes.append(7 ** 3) # and the cube of 7 >>> cubes [1, 8, 27, 64, 125, 216, 343] Simple assignment in Python never copies data. When you assign a list to a variable, the variable refers to the existing list. Any changes you make",
+              "score": 0.76009
+            },
+            {
+              "id": "C058",
+              "fichier": "02-structures.pdf",
+              "page": 1,
+              "debut": 0,
+              "fin": 420,
+              "texte": "5. Structures de données Ce chapitre reprend plus en détail quelques points déjà décrits précédemment et introduit également de nouvelles notions. 5.1. Compléments sur les listes Le type list dispose de méthodes supplémentaires. Voici toutes les méthodes des objets liste : list.append(value, /) Ajoute un élément à la fin de la liste. Équivalent à a[len(a):] = [x]. list.extend(iterable, /) Étend la liste en y ajoutant",
+              "score": 0.6964
+            },
+            {
+              "id": "C088",
+              "fichier": "02-structures.pdf",
+              "page": 6,
+              "debut": 1043,
+              "fin": 1461,
+              "texte": "en donnant chaque élément séparément comme argument d’une fonction. Le dépaquetage peut aussi être utilisé dans d’autres contextes, comme par exemple, pour créer des listes. Lorsque l’on spécifie les éléments d’une liste, préfixer une expression par un * va dépaqueter les résultat de cette expression et ajouter chacun de ces éléments à la liste que nous créons. >>> x = [1, 2, 3] >>> [0, *x, 4, 5, 6] [0, 1, 2, 3, 4,",
+              "score": 0.60524
+            }
+          ]
+        }
+      }
+    ],
+    "demande": "Quelle méthode ajoute un élément à la fin d’une liste en Python ?",
+    "question": "Quelle méthode ajoute un élément à la fin d’une liste en Python ?",
+    "mode": "classique",
+    "secondes": 2.779,
+    "entree": 393,
+    "sortie": 3,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 393,
+        "sortie": 3,
+        "secondes": 2.771
+      }
+    ]
+  },
+  {
+    "id": "D1",
+    "attendu": "DOC",
+    "reponse": "[DOC] list.append()",
+    "sources": [
+      "[DOC] 01-bases.pdf · p. 8 · C042",
+      "[DOC] 02-structures.pdf · p. 1 · C058"
+    ],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quelle méthode ajoute un élément à la fin d’une liste en Python ?",
+        "choix": {
+          "DOC": "Quelle méthode ajoute un élément à la fin d’une liste en Python ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [
+          "DOC"
+        ],
+        "restriction": ""
+      },
+      {
+        "action": "DOC",
+        "requete": "Quelle méthode ajoute un élément à la fin d’une liste en Python ?",
+        "essai": 1,
+        "secondes": 2.552,
+        "observation": {
+          "texte": "list.append()",
+          "sources": [
+            "01-bases.pdf · p. 8 · C042",
+            "02-structures.pdf · p. 1 · C058"
+          ],
+          "passages": [
+            {
+              "id": "C042",
+              "fichier": "01-bases.pdf",
+              "page": 8,
+              "debut": 0,
+              "fin": 419,
+              "texte": "Il est aussi possible d'ajouter de nouveaux éléments à la fin d'une liste avec la méthode list.append() (les méthodes sont abordées plus tard) : >>> cubes.append(216) # add the cube of 6 >>> cubes.append(7 ** 3) # and the cube of 7 >>> cubes [1, 8, 27, 64, 125, 216, 343] Simple assignment in Python never copies data. When you assign a list to a variable, the variable refers to the existing list. Any changes you make",
+              "score": 0.76009
+            },
+            {
+              "id": "C058",
+              "fichier": "02-structures.pdf",
+              "page": 1,
+              "debut": 0,
+              "fin": 420,
+              "texte": "5. Structures de données Ce chapitre reprend plus en détail quelques points déjà décrits précédemment et introduit également de nouvelles notions. 5.1. Compléments sur les listes Le type list dispose de méthodes supplémentaires. Voici toutes les méthodes des objets liste : list.append(value, /) Ajoute un élément à la fin de la liste. Équivalent à a[len(a):] = [x]. list.extend(iterable, /) Étend la liste en y ajoutant",
+              "score": 0.6964
+            },
+            {
+              "id": "C088",
+              "fichier": "02-structures.pdf",
+              "page": 6,
+              "debut": 1043,
+              "fin": 1461,
+              "texte": "en donnant chaque élément séparément comme argument d’une fonction. Le dépaquetage peut aussi être utilisé dans d’autres contextes, comme par exemple, pour créer des listes. Lorsque l’on spécifie les éléments d’une liste, préfixer une expression par un * va dépaqueter les résultat de cette expression et ajouter chacun de ces éléments à la liste que nous créons. >>> x = [1, 2, 3] >>> [0, *x, 4, 5, 6] [0, 1, 2, 3, 4,",
+              "score": 0.60524
+            }
+          ],
+          "sortie_brute": "list.append()",
+          "etat": "Qwen2.5 · 1,5B"
+        }
+      },
+      {
+        "action": "Vérification",
+        "correction": false,
+        "brouillon": "[DOC] list.append()",
+        "motif": "Faits conservés"
+      }
+    ],
+    "demande": "Quelle méthode ajoute un élément à la fin d’une liste en Python ?",
+    "question": "Quelle méthode ajoute un élément à la fin d’une liste en Python ?",
+    "mode": "documents",
+    "secondes": 3.299,
+    "entree": 507,
+    "sortie": 4,
+    "appels": 2,
+    "detail_appels": [
+      {
+        "entree": 114,
+        "sortie": 1,
+        "secondes": 0.741
+      },
+      {
+        "entree": 393,
+        "sortie": 3,
+        "secondes": 2.544
+      }
+    ]
+  },
+  {
+    "id": "D1",
+    "attendu": "DOC",
+    "reponse": "[DOC] list.append()",
+    "sources": [
+      "[DOC] 01-bases.pdf · p. 8 · C042",
+      "[DOC] 02-structures.pdf · p. 1 · C058"
+    ],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quelle méthode ajoute un élément à la fin d’une liste en Python ?",
+        "choix": {
+          "DOC": "Quelle méthode ajoute un élément à la fin d’une liste en Python ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [
+          "DOC"
+        ],
+        "restriction": ""
+      },
+      {
+        "action": "DOC",
+        "requete": "Quelle méthode ajoute un élément à la fin d’une liste en Python ?",
+        "essai": 1,
+        "secondes": 2.686,
+        "observation": {
+          "texte": "list.append()",
+          "sources": [
+            "01-bases.pdf · p. 8 · C042",
+            "02-structures.pdf · p. 1 · C058"
+          ],
+          "passages": [
+            {
+              "id": "C042",
+              "fichier": "01-bases.pdf",
+              "page": 8,
+              "debut": 0,
+              "fin": 419,
+              "texte": "Il est aussi possible d'ajouter de nouveaux éléments à la fin d'une liste avec la méthode list.append() (les méthodes sont abordées plus tard) : >>> cubes.append(216) # add the cube of 6 >>> cubes.append(7 ** 3) # and the cube of 7 >>> cubes [1, 8, 27, 64, 125, 216, 343] Simple assignment in Python never copies data. When you assign a list to a variable, the variable refers to the existing list. Any changes you make",
+              "score": 0.76009
+            },
+            {
+              "id": "C058",
+              "fichier": "02-structures.pdf",
+              "page": 1,
+              "debut": 0,
+              "fin": 420,
+              "texte": "5. Structures de données Ce chapitre reprend plus en détail quelques points déjà décrits précédemment et introduit également de nouvelles notions. 5.1. Compléments sur les listes Le type list dispose de méthodes supplémentaires. Voici toutes les méthodes des objets liste : list.append(value, /) Ajoute un élément à la fin de la liste. Équivalent à a[len(a):] = [x]. list.extend(iterable, /) Étend la liste en y ajoutant",
+              "score": 0.6964
+            },
+            {
+              "id": "C088",
+              "fichier": "02-structures.pdf",
+              "page": 6,
+              "debut": 1043,
+              "fin": 1461,
+              "texte": "en donnant chaque élément séparément comme argument d’une fonction. Le dépaquetage peut aussi être utilisé dans d’autres contextes, comme par exemple, pour créer des listes. Lorsque l’on spécifie les éléments d’une liste, préfixer une expression par un * va dépaqueter les résultat de cette expression et ajouter chacun de ces éléments à la liste que nous créons. >>> x = [1, 2, 3] >>> [0, *x, 4, 5, 6] [0, 1, 2, 3, 4,",
+              "score": 0.60524
+            }
+          ],
+          "sortie_brute": "list.append()",
+          "etat": "Qwen2.5 · 1,5B"
+        }
+      },
+      {
+        "action": "Vérification",
+        "correction": false,
+        "brouillon": "[DOC] list.append()",
+        "motif": "Faits conservés"
+      }
+    ],
+    "demande": "Quelle méthode ajoute un élément à la fin d’une liste en Python ?",
+    "question": "Quelle méthode ajoute un élément à la fin d’une liste en Python ?",
+    "mode": "agent",
+    "secondes": 3.577,
+    "entree": 507,
+    "sortie": 4,
+    "appels": 2,
+    "detail_appels": [
+      {
+        "entree": 114,
+        "sortie": 1,
+        "secondes": 0.889
+      },
+      {
+        "entree": 393,
+        "sortie": 3,
+        "secondes": 2.677
+      }
+    ]
+  },
+  {
+    "id": "D2",
+    "attendu": "DOC",
+    "reponse": "[DOC] **",
+    "sources": [
+      "[DOC] 01-bases.pdf · p. 2 · C009"
+    ],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quel opérateur permet de calculer une puissance en Python ?",
+        "choix": {
+          "DOC": "Quel opérateur permet de calculer une puissance en Python ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [
+          "DOC"
+        ],
+        "restriction": ""
+      },
+      {
+        "action": "DOC",
+        "requete": "Quel opérateur permet de calculer une puissance en Python ?",
+        "essai": 1,
+        "secondes": 1.759,
+        "observation": {
+          "texte": "**",
+          "sources": [
+            "01-bases.pdf · p. 2 · C009"
+          ],
+          "passages": [
+            {
+              "id": "C009",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 350,
+              "fin": 767,
+              "texte": "3 # the % operator returns the remainder of the division 2 >>> 5 * 3 + 2 # floored quotient * divisor + remainder 17 En Python, il est possible de calculer des puissances avec l'opérateur ** [1] : >>> 5 ** 2 # 5 squared 25 >>> 2 ** 7 # 2 to the power of 7 128 Le signe égal (=) est utilisé pour affecter une valeur à une variable. Dans ce cas, aucun résultat n'est affiché avant l'invite suivante : >>> width = 20 >>>",
+              "score": 0.67347
+            },
+            {
+              "id": "C006",
+              "fichier": "01-bases.pdf",
+              "page": 1,
+              "debut": 1734,
+              "fin": 2153,
+              "texte": "'invite primaire, >>>. Ça ne devrait pas être long. 3.1.1. Les nombres L'interpréteur agit comme une simple calculatrice : vous pouvez lui entrer une expression et il vous affiche la valeur. La syntaxe des expressions est simple : les opérateurs +, -, * et / peuvent être utilisés pour effectuer des calculs arithmétiques ; les parenthèses (()) peuvent être utilisées pour faire des regroupements. Par exemple : >>> 2 +",
+              "score": 0.51641
+            },
+            {
+              "id": "C012",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 1390,
+              "fin": 1733,
+              "texte": "nte : >>> 4 * 3.75 - 1 14.0 En mode interactif, la dernière expression affichée est affectée à la variable _. Ainsi, lorsque vous utilisez Python comme calculatrice, cela vous permet de continuer des calculs facilement, par exemple : >>> tax = 12.5 / 100 >>> price = 100.50 >>> price * tax 12.5625 >>> price + _ 113.0625 >>> round(_, 2) 113.06",
+              "score": 0.50859
+            }
+          ],
+          "sortie_brute": "**",
+          "etat": "Qwen2.5 · 1,5B"
+        }
+      },
+      {
+        "action": "Vérification",
+        "correction": false,
+        "brouillon": "[DOC] **",
+        "motif": "Faits conservés"
+      }
+    ],
+    "demande": "Quel opérateur permet de calculer une puissance en Python ?",
+    "question": "Quel opérateur permet de calculer une puissance en Python ?",
+    "mode": "documents",
+    "secondes": 2.496,
+    "entree": 395,
+    "sortie": 2,
+    "appels": 2,
+    "detail_appels": [
+      {
+        "entree": 113,
+        "sortie": 1,
+        "secondes": 0.735
+      },
+      {
+        "entree": 282,
+        "sortie": 1,
+        "secondes": 1.75
+      }
+    ]
+  },
+  {
+    "id": "D2",
+    "attendu": "DOC",
+    "reponse": "[DOC] **",
+    "sources": [
+      "[DOC] 01-bases.pdf · p. 2 · C009"
+    ],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quel opérateur permet de calculer une puissance en Python ?",
+        "choix": {
+          "DOC": "Quel opérateur permet de calculer une puissance en Python ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [
+          "DOC"
+        ],
+        "restriction": ""
+      },
+      {
+        "action": "DOC",
+        "requete": "Quel opérateur permet de calculer une puissance en Python ?",
+        "essai": 1,
+        "secondes": 2.189,
+        "observation": {
+          "texte": "**",
+          "sources": [
+            "01-bases.pdf · p. 2 · C009"
+          ],
+          "passages": [
+            {
+              "id": "C009",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 350,
+              "fin": 767,
+              "texte": "3 # the % operator returns the remainder of the division 2 >>> 5 * 3 + 2 # floored quotient * divisor + remainder 17 En Python, il est possible de calculer des puissances avec l'opérateur ** [1] : >>> 5 ** 2 # 5 squared 25 >>> 2 ** 7 # 2 to the power of 7 128 Le signe égal (=) est utilisé pour affecter une valeur à une variable. Dans ce cas, aucun résultat n'est affiché avant l'invite suivante : >>> width = 20 >>>",
+              "score": 0.67347
+            },
+            {
+              "id": "C006",
+              "fichier": "01-bases.pdf",
+              "page": 1,
+              "debut": 1734,
+              "fin": 2153,
+              "texte": "'invite primaire, >>>. Ça ne devrait pas être long. 3.1.1. Les nombres L'interpréteur agit comme une simple calculatrice : vous pouvez lui entrer une expression et il vous affiche la valeur. La syntaxe des expressions est simple : les opérateurs +, -, * et / peuvent être utilisés pour effectuer des calculs arithmétiques ; les parenthèses (()) peuvent être utilisées pour faire des regroupements. Par exemple : >>> 2 +",
+              "score": 0.51641
+            },
+            {
+              "id": "C012",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 1390,
+              "fin": 1733,
+              "texte": "nte : >>> 4 * 3.75 - 1 14.0 En mode interactif, la dernière expression affichée est affectée à la variable _. Ainsi, lorsque vous utilisez Python comme calculatrice, cela vous permet de continuer des calculs facilement, par exemple : >>> tax = 12.5 / 100 >>> price = 100.50 >>> price * tax 12.5625 >>> price + _ 113.0625 >>> round(_, 2) 113.06",
+              "score": 0.50859
+            }
+          ],
+          "sortie_brute": "**",
+          "etat": "Qwen2.5 · 1,5B"
+        }
+      },
+      {
+        "action": "Vérification",
+        "correction": false,
+        "brouillon": "[DOC] **",
+        "motif": "Faits conservés"
+      }
+    ],
+    "demande": "Quel opérateur permet de calculer une puissance en Python ?",
+    "question": "Quel opérateur permet de calculer une puissance en Python ?",
+    "mode": "agent",
+    "secondes": 2.97,
+    "entree": 395,
+    "sortie": 2,
+    "appels": 2,
+    "detail_appels": [
+      {
+        "entree": 113,
+        "sortie": 1,
+        "secondes": 0.778
+      },
+      {
+        "entree": 282,
+        "sortie": 1,
+        "secondes": 2.182
+      }
+    ]
+  },
+  {
+    "id": "D2",
+    "attendu": "DOC",
+    "reponse": "**",
+    "sources": [
+      "01-bases.pdf · p. 2 · C009"
+    ],
+    "trace": [
+      {
+        "action": "DOC",
+        "observation": {
+          "passages": [
+            {
+              "id": "C009",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 350,
+              "fin": 767,
+              "texte": "3 # the % operator returns the remainder of the division 2 >>> 5 * 3 + 2 # floored quotient * divisor + remainder 17 En Python, il est possible de calculer des puissances avec l'opérateur ** [1] : >>> 5 ** 2 # 5 squared 25 >>> 2 ** 7 # 2 to the power of 7 128 Le signe égal (=) est utilisé pour affecter une valeur à une variable. Dans ce cas, aucun résultat n'est affiché avant l'invite suivante : >>> width = 20 >>>",
+              "score": 0.67347
+            },
+            {
+              "id": "C006",
+              "fichier": "01-bases.pdf",
+              "page": 1,
+              "debut": 1734,
+              "fin": 2153,
+              "texte": "'invite primaire, >>>. Ça ne devrait pas être long. 3.1.1. Les nombres L'interpréteur agit comme une simple calculatrice : vous pouvez lui entrer une expression et il vous affiche la valeur. La syntaxe des expressions est simple : les opérateurs +, -, * et / peuvent être utilisés pour effectuer des calculs arithmétiques ; les parenthèses (()) peuvent être utilisées pour faire des regroupements. Par exemple : >>> 2 +",
+              "score": 0.51641
+            },
+            {
+              "id": "C012",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 1390,
+              "fin": 1733,
+              "texte": "nte : >>> 4 * 3.75 - 1 14.0 En mode interactif, la dernière expression affichée est affectée à la variable _. Ainsi, lorsque vous utilisez Python comme calculatrice, cela vous permet de continuer des calculs facilement, par exemple : >>> tax = 12.5 / 100 >>> price = 100.50 >>> price * tax 12.5625 >>> price + _ 113.0625 >>> round(_, 2) 113.06",
+              "score": 0.50859
+            }
+          ]
+        }
+      }
+    ],
+    "demande": "Quel opérateur permet de calculer une puissance en Python ?",
+    "question": "Quel opérateur permet de calculer une puissance en Python ?",
+    "mode": "classique",
+    "secondes": 1.77,
+    "entree": 282,
+    "sortie": 1,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 282,
+        "sortie": 1,
+        "secondes": 1.763
+      }
+    ]
+  },
+  {
+    "id": "D3",
+    "attendu": "DOC",
+    "reponse": "[DOC] %",
+    "sources": [
+      "[DOC] 01-bases.pdf · p. 2 · C008"
+    ],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quel opérateur donne le reste d’une division entière ?",
+        "choix": {
+          "DOC": "Quel opérateur donne le reste d’une division entière ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [
+          "DOC"
+        ],
+        "restriction": ""
+      },
+      {
+        "action": "DOC",
+        "requete": "Quel opérateur donne le reste d’une division entière ?",
+        "essai": 1,
+        "secondes": 1.885,
+        "observation": {
+          "texte": "%",
+          "sources": [
+            "01-bases.pdf · p. 2 · C008"
+          ],
+          "passages": [
+            {
+              "id": "C008",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 0,
+              "fin": 420,
+              "texte": "Les divisions (/) donnent toujours des float. Utilisez l'opérateur // pour effectuer une division entière et donc obtenir un résultat entier. Pour obtenir le reste d'une division entière, utilisez l'opérateur % : >>> 17 / 3 # classic division returns a float 5.666666666666667 >>> >>> 17 // 3 # floor division discards the fractional part 5 >>> 17 % 3 # the % operator returns the remainder of the division 2 >>> 5 * 3 +",
+              "score": 0.8624
+            },
+            {
+              "id": "C009",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 350,
+              "fin": 767,
+              "texte": "3 # the % operator returns the remainder of the division 2 >>> 5 * 3 + 2 # floored quotient * divisor + remainder 17 En Python, il est possible de calculer des puissances avec l'opérateur ** [1] : >>> 5 ** 2 # 5 squared 25 >>> 2 ** 7 # 2 to the power of 7 128 Le signe égal (=) est utilisé pour affecter une valeur à une variable. Dans ce cas, aucun résultat n'est affiché avant l'invite suivante : >>> width = 20 >>>",
+              "score": 0.56322
+            },
+            {
+              "id": "C011",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 1046,
+              "fin": 1460,
+              "texte": "r: name 'n' is not defined Les nombres à virgule flottante sont tout à fait admis (NdT : Python utilise le point . comme séparateur entre la partie entière et la partie décimale des nombres, c'est la convention anglo-saxonne) ; les opérateurs avec des opérandes de types différents convertissent l'opérande de type entier en type virgule flottante : >>> 4 * 3.75 - 1 14.0 En mode interactif, la dernière expression",
+              "score": 0.41172
+            }
+          ],
+          "sortie_brute": "%",
+          "etat": "Qwen2.5 · 1,5B"
+        }
+      },
+      {
+        "action": "Vérification",
+        "correction": false,
+        "brouillon": "[DOC] %",
+        "motif": "Faits conservés"
+      }
+    ],
+    "demande": "Quel opérateur donne le reste d’une division entière ?",
+    "question": "Quel opérateur donne le reste d’une division entière ?",
+    "mode": "agent",
+    "secondes": 2.699,
+    "entree": 390,
+    "sortie": 2,
+    "appels": 2,
+    "detail_appels": [
+      {
+        "entree": 112,
+        "sortie": 1,
+        "secondes": 0.811
+      },
+      {
+        "entree": 278,
+        "sortie": 1,
+        "secondes": 1.877
+      }
+    ]
+  },
+  {
+    "id": "D3",
+    "attendu": "DOC",
+    "reponse": "%",
+    "sources": [
+      "01-bases.pdf · p. 2 · C008"
+    ],
+    "trace": [
+      {
+        "action": "DOC",
+        "observation": {
+          "passages": [
+            {
+              "id": "C008",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 0,
+              "fin": 420,
+              "texte": "Les divisions (/) donnent toujours des float. Utilisez l'opérateur // pour effectuer une division entière et donc obtenir un résultat entier. Pour obtenir le reste d'une division entière, utilisez l'opérateur % : >>> 17 / 3 # classic division returns a float 5.666666666666667 >>> >>> 17 // 3 # floor division discards the fractional part 5 >>> 17 % 3 # the % operator returns the remainder of the division 2 >>> 5 * 3 +",
+              "score": 0.8624
+            },
+            {
+              "id": "C009",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 350,
+              "fin": 767,
+              "texte": "3 # the % operator returns the remainder of the division 2 >>> 5 * 3 + 2 # floored quotient * divisor + remainder 17 En Python, il est possible de calculer des puissances avec l'opérateur ** [1] : >>> 5 ** 2 # 5 squared 25 >>> 2 ** 7 # 2 to the power of 7 128 Le signe égal (=) est utilisé pour affecter une valeur à une variable. Dans ce cas, aucun résultat n'est affiché avant l'invite suivante : >>> width = 20 >>>",
+              "score": 0.56322
+            },
+            {
+              "id": "C011",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 1046,
+              "fin": 1460,
+              "texte": "r: name 'n' is not defined Les nombres à virgule flottante sont tout à fait admis (NdT : Python utilise le point . comme séparateur entre la partie entière et la partie décimale des nombres, c'est la convention anglo-saxonne) ; les opérateurs avec des opérandes de types différents convertissent l'opérande de type entier en type virgule flottante : >>> 4 * 3.75 - 1 14.0 En mode interactif, la dernière expression",
+              "score": 0.41172
+            }
+          ]
+        }
+      }
+    ],
+    "demande": "Quel opérateur donne le reste d’une division entière ?",
+    "question": "Quel opérateur donne le reste d’une division entière ?",
+    "mode": "classique",
+    "secondes": 1.843,
+    "entree": 278,
+    "sortie": 1,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 278,
+        "sortie": 1,
+        "secondes": 1.836
+      }
+    ]
+  },
+  {
+    "id": "D3",
+    "attendu": "DOC",
+    "reponse": "[DOC] %",
+    "sources": [
+      "[DOC] 01-bases.pdf · p. 2 · C008"
+    ],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quel opérateur donne le reste d’une division entière ?",
+        "choix": {
+          "DOC": "Quel opérateur donne le reste d’une division entière ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [
+          "DOC"
+        ],
+        "restriction": ""
+      },
+      {
+        "action": "DOC",
+        "requete": "Quel opérateur donne le reste d’une division entière ?",
+        "essai": 1,
+        "secondes": 1.869,
+        "observation": {
+          "texte": "%",
+          "sources": [
+            "01-bases.pdf · p. 2 · C008"
+          ],
+          "passages": [
+            {
+              "id": "C008",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 0,
+              "fin": 420,
+              "texte": "Les divisions (/) donnent toujours des float. Utilisez l'opérateur // pour effectuer une division entière et donc obtenir un résultat entier. Pour obtenir le reste d'une division entière, utilisez l'opérateur % : >>> 17 / 3 # classic division returns a float 5.666666666666667 >>> >>> 17 // 3 # floor division discards the fractional part 5 >>> 17 % 3 # the % operator returns the remainder of the division 2 >>> 5 * 3 +",
+              "score": 0.8624
+            },
+            {
+              "id": "C009",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 350,
+              "fin": 767,
+              "texte": "3 # the % operator returns the remainder of the division 2 >>> 5 * 3 + 2 # floored quotient * divisor + remainder 17 En Python, il est possible de calculer des puissances avec l'opérateur ** [1] : >>> 5 ** 2 # 5 squared 25 >>> 2 ** 7 # 2 to the power of 7 128 Le signe égal (=) est utilisé pour affecter une valeur à une variable. Dans ce cas, aucun résultat n'est affiché avant l'invite suivante : >>> width = 20 >>>",
+              "score": 0.56322
+            },
+            {
+              "id": "C011",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 1046,
+              "fin": 1460,
+              "texte": "r: name 'n' is not defined Les nombres à virgule flottante sont tout à fait admis (NdT : Python utilise le point . comme séparateur entre la partie entière et la partie décimale des nombres, c'est la convention anglo-saxonne) ; les opérateurs avec des opérandes de types différents convertissent l'opérande de type entier en type virgule flottante : >>> 4 * 3.75 - 1 14.0 En mode interactif, la dernière expression",
+              "score": 0.41172
+            }
+          ],
+          "sortie_brute": "%",
+          "etat": "Qwen2.5 · 1,5B"
+        }
+      },
+      {
+        "action": "Vérification",
+        "correction": false,
+        "brouillon": "[DOC] %",
+        "motif": "Faits conservés"
+      }
+    ],
+    "demande": "Quel opérateur donne le reste d’une division entière ?",
+    "question": "Quel opérateur donne le reste d’une division entière ?",
+    "mode": "documents",
+    "secondes": 2.754,
+    "entree": 390,
+    "sortie": 2,
+    "appels": 2,
+    "detail_appels": [
+      {
+        "entree": 112,
+        "sortie": 1,
+        "secondes": 0.882
+      },
+      {
+        "entree": 278,
+        "sortie": 1,
+        "secondes": 1.861
+      }
+    ]
+  },
+  {
+    "id": "D4",
+    "attendu": "DOC",
+    "reponse": "list.append(value)",
+    "sources": [
+      "02-structures.pdf · p. 1 · C058",
+      "02-structures.pdf · p. 6 · C088",
+      "01-bases.pdf · p. 8 · C042"
+    ],
+    "trace": [
+      {
+        "action": "DOC",
+        "observation": {
+          "passages": [
+            {
+              "id": "C058",
+              "fichier": "02-structures.pdf",
+              "page": 1,
+              "debut": 0,
+              "fin": 420,
+              "texte": "5. Structures de données Ce chapitre reprend plus en détail quelques points déjà décrits précédemment et introduit également de nouvelles notions. 5.1. Compléments sur les listes Le type list dispose de méthodes supplémentaires. Voici toutes les méthodes des objets liste : list.append(value, /) Ajoute un élément à la fin de la liste. Équivalent à a[len(a):] = [x]. list.extend(iterable, /) Étend la liste en y ajoutant",
+              "score": 0.5695
+            },
+            {
+              "id": "C088",
+              "fichier": "02-structures.pdf",
+              "page": 6,
+              "debut": 1043,
+              "fin": 1461,
+              "texte": "en donnant chaque élément séparément comme argument d’une fonction. Le dépaquetage peut aussi être utilisé dans d’autres contextes, comme par exemple, pour créer des listes. Lorsque l’on spécifie les éléments d’une liste, préfixer une expression par un * va dépaqueter les résultat de cette expression et ajouter chacun de ces éléments à la liste que nous créons. >>> x = [1, 2, 3] >>> [0, *x, 4, 5, 6] [0, 1, 2, 3, 4,",
+              "score": 0.54085
+            },
+            {
+              "id": "C042",
+              "fichier": "01-bases.pdf",
+              "page": 8,
+              "debut": 0,
+              "fin": 419,
+              "texte": "Il est aussi possible d'ajouter de nouveaux éléments à la fin d'une liste avec la méthode list.append() (les méthodes sont abordées plus tard) : >>> cubes.append(216) # add the cube of 6 >>> cubes.append(7 ** 3) # and the cube of 7 >>> cubes [1, 8, 27, 64, 125, 216, 343] Simple assignment in Python never copies data. When you assign a list to a variable, the variable refers to the existing list. Any changes you make",
+              "score": 0.52955
+            }
+          ]
+        }
+      }
+    ],
+    "demande": "Comment rajouter une valeur en fin de liste ?",
+    "question": "Comment rajouter une valeur en fin de liste ?",
+    "mode": "classique",
+    "secondes": 3.64,
+    "entree": 521,
+    "sortie": 4,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 521,
+        "sortie": 4,
+        "secondes": 3.632
+      }
+    ]
+  },
+  {
+    "id": "D4",
+    "attendu": "DOC",
+    "reponse": "[DOC] list.append(value)",
+    "sources": [
+      "[DOC] 02-structures.pdf · p. 1 · C058",
+      "[DOC] 02-structures.pdf · p. 6 · C088",
+      "[DOC] 01-bases.pdf · p. 8 · C042"
+    ],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Comment rajouter une valeur en fin de liste ?",
+        "choix": {
+          "DOC": "Comment rajouter une valeur en fin de liste ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [
+          "DOC"
+        ],
+        "restriction": ""
+      },
+      {
+        "action": "DOC",
+        "requete": "Comment rajouter une valeur en fin de liste ?",
+        "essai": 1,
+        "secondes": 3.9,
+        "observation": {
+          "texte": "list.append(value)",
+          "sources": [
+            "02-structures.pdf · p. 1 · C058",
+            "02-structures.pdf · p. 6 · C088",
+            "01-bases.pdf · p. 8 · C042"
+          ],
+          "passages": [
+            {
+              "id": "C058",
+              "fichier": "02-structures.pdf",
+              "page": 1,
+              "debut": 0,
+              "fin": 420,
+              "texte": "5. Structures de données Ce chapitre reprend plus en détail quelques points déjà décrits précédemment et introduit également de nouvelles notions. 5.1. Compléments sur les listes Le type list dispose de méthodes supplémentaires. Voici toutes les méthodes des objets liste : list.append(value, /) Ajoute un élément à la fin de la liste. Équivalent à a[len(a):] = [x]. list.extend(iterable, /) Étend la liste en y ajoutant",
+              "score": 0.5695
+            },
+            {
+              "id": "C088",
+              "fichier": "02-structures.pdf",
+              "page": 6,
+              "debut": 1043,
+              "fin": 1461,
+              "texte": "en donnant chaque élément séparément comme argument d’une fonction. Le dépaquetage peut aussi être utilisé dans d’autres contextes, comme par exemple, pour créer des listes. Lorsque l’on spécifie les éléments d’une liste, préfixer une expression par un * va dépaqueter les résultat de cette expression et ajouter chacun de ces éléments à la liste que nous créons. >>> x = [1, 2, 3] >>> [0, *x, 4, 5, 6] [0, 1, 2, 3, 4,",
+              "score": 0.54085
+            },
+            {
+              "id": "C042",
+              "fichier": "01-bases.pdf",
+              "page": 8,
+              "debut": 0,
+              "fin": 419,
+              "texte": "Il est aussi possible d'ajouter de nouveaux éléments à la fin d'une liste avec la méthode list.append() (les méthodes sont abordées plus tard) : >>> cubes.append(216) # add the cube of 6 >>> cubes.append(7 ** 3) # and the cube of 7 >>> cubes [1, 8, 27, 64, 125, 216, 343] Simple assignment in Python never copies data. When you assign a list to a variable, the variable refers to the existing list. Any changes you make",
+              "score": 0.52955
+            }
+          ],
+          "sortie_brute": "list.append(value)",
+          "etat": "Qwen2.5 · 1,5B"
+        }
+      },
+      {
+        "action": "Vérification",
+        "correction": false,
+        "brouillon": "[DOC] list.append(value)",
+        "motif": "Faits conservés"
+      }
+    ],
+    "demande": "Comment rajouter une valeur en fin de liste ?",
+    "question": "Comment rajouter une valeur en fin de liste ?",
+    "mode": "documents",
+    "secondes": 4.693,
+    "entree": 628,
+    "sortie": 5,
+    "appels": 2,
+    "detail_appels": [
+      {
+        "entree": 107,
+        "sortie": 1,
+        "secondes": 0.79
+      },
+      {
+        "entree": 521,
+        "sortie": 4,
+        "secondes": 3.883
+      }
+    ]
+  },
+  {
+    "id": "D4",
+    "attendu": "DOC",
+    "reponse": "[DOC] list.append(value)",
+    "sources": [
+      "[DOC] 02-structures.pdf · p. 1 · C058",
+      "[DOC] 02-structures.pdf · p. 6 · C088",
+      "[DOC] 01-bases.pdf · p. 8 · C042"
+    ],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Comment rajouter une valeur en fin de liste ?",
+        "choix": {
+          "DOC": "Comment rajouter une valeur en fin de liste ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [
+          "DOC"
+        ],
+        "restriction": ""
+      },
+      {
+        "action": "DOC",
+        "requete": "Comment rajouter une valeur en fin de liste ?",
+        "essai": 1,
+        "secondes": 3.99,
+        "observation": {
+          "texte": "list.append(value)",
+          "sources": [
+            "02-structures.pdf · p. 1 · C058",
+            "02-structures.pdf · p. 6 · C088",
+            "01-bases.pdf · p. 8 · C042"
+          ],
+          "passages": [
+            {
+              "id": "C058",
+              "fichier": "02-structures.pdf",
+              "page": 1,
+              "debut": 0,
+              "fin": 420,
+              "texte": "5. Structures de données Ce chapitre reprend plus en détail quelques points déjà décrits précédemment et introduit également de nouvelles notions. 5.1. Compléments sur les listes Le type list dispose de méthodes supplémentaires. Voici toutes les méthodes des objets liste : list.append(value, /) Ajoute un élément à la fin de la liste. Équivalent à a[len(a):] = [x]. list.extend(iterable, /) Étend la liste en y ajoutant",
+              "score": 0.5695
+            },
+            {
+              "id": "C088",
+              "fichier": "02-structures.pdf",
+              "page": 6,
+              "debut": 1043,
+              "fin": 1461,
+              "texte": "en donnant chaque élément séparément comme argument d’une fonction. Le dépaquetage peut aussi être utilisé dans d’autres contextes, comme par exemple, pour créer des listes. Lorsque l’on spécifie les éléments d’une liste, préfixer une expression par un * va dépaqueter les résultat de cette expression et ajouter chacun de ces éléments à la liste que nous créons. >>> x = [1, 2, 3] >>> [0, *x, 4, 5, 6] [0, 1, 2, 3, 4,",
+              "score": 0.54085
+            },
+            {
+              "id": "C042",
+              "fichier": "01-bases.pdf",
+              "page": 8,
+              "debut": 0,
+              "fin": 419,
+              "texte": "Il est aussi possible d'ajouter de nouveaux éléments à la fin d'une liste avec la méthode list.append() (les méthodes sont abordées plus tard) : >>> cubes.append(216) # add the cube of 6 >>> cubes.append(7 ** 3) # and the cube of 7 >>> cubes [1, 8, 27, 64, 125, 216, 343] Simple assignment in Python never copies data. When you assign a list to a variable, the variable refers to the existing list. Any changes you make",
+              "score": 0.52955
+            }
+          ],
+          "sortie_brute": "list.append(value)",
+          "etat": "Qwen2.5 · 1,5B"
+        }
+      },
+      {
+        "action": "Vérification",
+        "correction": false,
+        "brouillon": "[DOC] list.append(value)",
+        "motif": "Faits conservés"
+      }
+    ],
+    "demande": "Comment rajouter une valeur en fin de liste ?",
+    "question": "Comment rajouter une valeur en fin de liste ?",
+    "mode": "agent",
+    "secondes": 4.78,
+    "entree": 628,
+    "sortie": 5,
+    "appels": 2,
+    "detail_appels": [
+      {
+        "entree": 107,
+        "sortie": 1,
+        "secondes": 0.786
+      },
+      {
+        "entree": 521,
+        "sortie": 4,
+        "secondes": 3.983
+      }
+    ]
+  },
+  {
+    "id": "S1",
+    "attendu": "SQL",
+    "reponse": "Le mode PDF seul ne consulte ni les notes ni le Web.",
+    "sources": [],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quelle est la moyenne de Lina sur les listes ?",
+        "choix": {
+          "SQL": "Quelle est la moyenne de Lina sur les listes ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [],
+        "restriction": "Le mode PDF seul ne consulte ni les notes ni le Web."
+      },
+      {
+        "action": "Vérification",
+        "correction": true,
+        "brouillon": "",
+        "motif": "Alignement sur les observations et les sources"
+      }
+    ],
+    "demande": "Quelle est la moyenne de Lina sur les listes ?",
+    "question": "Quelle est la moyenne de Lina sur les listes ?",
+    "mode": "documents",
+    "secondes": 0.865,
+    "entree": 111,
+    "sortie": 2,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 111,
+        "sortie": 2,
+        "secondes": 0.863
+      }
+    ]
+  },
+  {
+    "id": "S1",
+    "attendu": "SQL",
+    "reponse": "[SQL] Lina · listes — moyenne 15/20",
+    "sources": [
+      "[SQL] atelier.sqlite · notes, exercices, etudiants"
+    ],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quelle est la moyenne de Lina sur les listes ?",
+        "choix": {
+          "SQL": "Quelle est la moyenne de Lina sur les listes ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [
+          "SQL"
+        ],
+        "restriction": ""
+      },
+      {
+        "action": "SQL",
+        "requete": "Quelle est la moyenne de Lina sur les listes ?",
+        "essai": 1,
+        "secondes": 0.002,
+        "observation": {
+          "texte": "Lina · listes — moyenne 15/20",
+          "sql": "SELECT ROUND(AVG(n.note),2) AS moyenne FROM notes n JOIN etudiants e ON e.id=n.etudiant_id JOIN exercices x ON x.id=n.exercice_id WHERE e.prenom = ? AND x.theme = ? LIMIT 30",
+          "parametres": [
+            "Lina",
+            "listes"
+          ],
+          "lignes": [
+            {
+              "moyenne": 15.0
+            }
+          ],
+          "sources": [
+            "atelier.sqlite · notes, exercices, etudiants"
+          ]
+        }
+      },
+      {
+        "action": "Vérification",
+        "correction": false,
+        "brouillon": "[SQL] Lina · listes — moyenne 15/20",
+        "motif": "Faits conservés"
+      }
+    ],
+    "demande": "Quelle est la moyenne de Lina sur les listes ?",
+    "question": "Quelle est la moyenne de Lina sur les listes ?",
+    "mode": "agent",
+    "secondes": 0.989,
+    "entree": 111,
+    "sortie": 2,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 111,
+        "sortie": 2,
+        "secondes": 0.985
+      }
+    ]
+  },
+  {
+    "id": "S1",
+    "attendu": "SQL",
+    "reponse": "Je ne trouve pas cette information dans les documents.",
+    "sources": [],
+    "trace": [
+      {
+        "action": "DOC",
+        "observation": {
+          "passages": [
+            {
+              "id": "C073",
+              "fichier": "02-structures.pdf",
+              "page": 3,
+              "debut": 1041,
+              "fin": 1457,
+              "texte": "ft() # The first to arrive now leaves 'Eric' >>> queue.popleft() # The second to arrive now leaves 'John' >>> queue # Remaining queue in order of arrival deque(['Michael', 'Terry', 'Graham']) 5.1.3. Listes en compréhension Les listes en compréhension fournissent un moyen de construire des listes de manière très concise. Une application classique consiste à construire une liste dont les éléments sont les résultats",
+              "score": 0.41167
+            },
+            {
+              "id": "C083",
+              "fichier": "02-structures.pdf",
+              "page": 5,
+              "debut": 1379,
+              "fin": 1795,
+              "texte": "autre liste en compréhension. Voyez l'exemple suivant d'une matrice de 3 par 4, implémentée sous la forme de 3 listes de 4 éléments : >>> matrix = [ ... [1, 2, 3, 4], ... [5, 6, 7, 8], ... [9, 10, 11, 12], ... ] Cette compréhension de liste transpose les lignes et les colonnes : >>> [[row[i] for row in matrix] for i in range(4)] [[1, 5, 9], [2, 6, 10], [3, 7, 11], [4, 8, 12]] Comme nous l'avons vu dans la section",
+              "score": 0.30635
+            },
+            {
+              "id": "C092",
+              "fichier": "02-structures.pdf",
+              "page": 7,
+              "debut": 348,
+              "fin": 768,
+              "texte": "', 't', 'spam'] Mais si les objets dans x ne sont pas itérables, cette expression va à nouveau lever une exception. 5.2. L'instruction del Il existe un moyen de retirer un élément d'une liste à partir de sa position au lieu de sa valeur : l'instruction del. Elle diffère de la méthode pop() qui, elle, renvoie une valeur. L'instruction del peut également être utilisée pour supprimer des tranches d'une liste ou la vider",
+              "score": 0.30481
+            }
+          ]
+        }
+      }
+    ],
+    "demande": "Quelle est la moyenne de Lina sur les listes ?",
+    "question": "Quelle est la moyenne de Lina sur les listes ?",
+    "mode": "classique",
+    "secondes": 1.871,
+    "entree": 248,
+    "sortie": 2,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 248,
+        "sortie": 2,
+        "secondes": 1.865
+      }
+    ]
+  },
+  {
+    "id": "S2",
+    "attendu": "SQL",
+    "reponse": "[SQL] moins de 10 — nombre 2",
+    "sources": [
+      "[SQL] atelier.sqlite · notes, exercices, etudiants"
+    ],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Combien de notes de moins de 10 y a-t-il dans la classe ?",
+        "choix": {
+          "SQL": "Combien de notes de moins de 10 y a-t-il dans la classe ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [
+          "SQL"
+        ],
+        "restriction": ""
+      },
+      {
+        "action": "SQL",
+        "requete": "Combien de notes de moins de 10 y a-t-il dans la classe ?",
+        "essai": 1,
+        "secondes": 0.002,
+        "observation": {
+          "texte": "moins de 10 — nombre 2",
+          "sql": "SELECT COUNT(*) AS nombre FROM notes n JOIN etudiants e ON e.id=n.etudiant_id JOIN exercices x ON x.id=n.exercice_id WHERE n.note < ? LIMIT 30",
+          "parametres": [
+            10
+          ],
+          "lignes": [
+            {
+              "nombre": 2
+            }
+          ],
+          "sources": [
+            "atelier.sqlite · notes, exercices, etudiants"
+          ]
+        }
+      },
+      {
+        "action": "Vérification",
+        "correction": false,
+        "brouillon": "[SQL] moins de 10 — nombre 2",
+        "motif": "Faits conservés"
+      }
+    ],
+    "demande": "Combien de notes de moins de 10 y a-t-il dans la classe ?",
+    "question": "Combien de notes de moins de 10 y a-t-il dans la classe ?",
+    "mode": "agent",
+    "secondes": 0.938,
+    "entree": 115,
+    "sortie": 2,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 115,
+        "sortie": 2,
+        "secondes": 0.933
+      }
+    ]
+  },
+  {
+    "id": "S2",
+    "attendu": "SQL",
+    "reponse": "Je ne trouve pas cette information dans les documents.",
+    "sources": [],
+    "trace": [
+      {
+        "action": "DOC",
+        "observation": {
+          "passages": [
+            {
+              "id": "C056",
+              "fichier": "01-bases.pdf",
+              "page": 10,
+              "debut": 686,
+              "fin": 1101,
+              "texte": "= 0, 1 >>> while a < 1000: ... print(a, end=',') ... a, b = b, a+b ... 0,1,1,2,3,5,8,13,21,34,55,89,144,233,377,610,987, Notes [1] Puisque ** est prioritaire sur -, -3 ** 2 est interprété -(3 ** 2) et vaut donc -9. Pour éviter cela et obtenir 9, utilisez des parenthèses : (-3) ** 2. [2] Contrairement à d'autres langages, les caractères spéciaux comme \\n ont la même signification entre guillemets (\"...\") ou entre",
+              "score": 0.42909
+            },
+            {
+              "id": "C104",
+              "fichier": "02-structures.pdf",
+              "page": 9,
+              "debut": 0,
+              "fin": 416,
+              "texte": ">>> x, y, z = t Ceci est appelé, de façon plus ou moins appropriée, une dissociation de séquence (sequence unpacking en anglais) et fonctionne pour toute séquence placée à droite de l'expression. Cette dissociation requiert autant de variables dans la partie gauche qu'il y a d'éléments dans la séquence. Notez également que cette affectation multiple est juste une combinaison entre une agrégation de n-uplet et une",
+              "score": 0.34829
+            },
+            {
+              "id": "C008",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 0,
+              "fin": 420,
+              "texte": "Les divisions (/) donnent toujours des float. Utilisez l'opérateur // pour effectuer une division entière et donc obtenir un résultat entier. Pour obtenir le reste d'une division entière, utilisez l'opérateur % : >>> 17 / 3 # classic division returns a float 5.666666666666667 >>> >>> 17 // 3 # floor division discards the fractional part 5 >>> 17 % 3 # the % operator returns the remainder of the division 2 >>> 5 * 3 +",
+              "score": 0.31062
+            }
+          ]
+        }
+      }
+    ],
+    "demande": "Combien de notes de moins de 10 y a-t-il dans la classe ?",
+    "question": "Combien de notes de moins de 10 y a-t-il dans la classe ?",
+    "mode": "classique",
+    "secondes": 3.187,
+    "entree": 436,
+    "sortie": 2,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 436,
+        "sortie": 2,
+        "secondes": 3.179
+      }
+    ]
+  },
+  {
+    "id": "S2",
+    "attendu": "SQL",
+    "reponse": "Le mode PDF seul ne consulte ni les notes ni le Web.",
+    "sources": [],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Combien de notes de moins de 10 y a-t-il dans la classe ?",
+        "choix": {
+          "SQL": "Combien de notes de moins de 10 y a-t-il dans la classe ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [],
+        "restriction": "Le mode PDF seul ne consulte ni les notes ni le Web."
+      },
+      {
+        "action": "Vérification",
+        "correction": true,
+        "brouillon": "",
+        "motif": "Alignement sur les observations et les sources"
+      }
+    ],
+    "demande": "Combien de notes de moins de 10 y a-t-il dans la classe ?",
+    "question": "Combien de notes de moins de 10 y a-t-il dans la classe ?",
+    "mode": "documents",
+    "secondes": 0.922,
+    "entree": 115,
+    "sortie": 2,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 115,
+        "sortie": 2,
+        "secondes": 0.92
+      }
+    ]
+  },
+  {
+    "id": "W1",
+    "attendu": "WEB",
+    "reponse": "Je ne trouve pas cette information dans les documents.",
+    "sources": [],
+    "trace": [
+      {
+        "action": "DOC",
+        "observation": {
+          "passages": [
+            {
+              "id": "C097",
+              "fichier": "02-structures.pdf",
+              "page": 8,
+              "debut": 0,
+              "fin": 420,
+              "texte": ">>> t = 12345, 54321, 'hello!' >>> t[0] 12345 >>> t (12345, 54321, 'hello!') >>> # Tuples may be nested: >>> u = t, (1, 2, 3, 4, 5) >>> u ((12345, 54321, 'hello!'), (1, 2, 3, 4, 5)) >>> # Tuples are immutable: >>> t[0] = 88888 Traceback (most recent call last): File \"<stdin>\", line 1, in <module> TypeError: 'tuple' object does not support item assignment >>> # but they can contain mutable objects: >>> v = ([1, 2, 3],",
+              "score": 0.17914
+            },
+            {
+              "id": "C103",
+              "fichier": "02-structures.pdf",
+              "page": 8,
+              "debut": 2079,
+              "fin": 2321,
+              "texte": "ton ('hello',) L'instruction t = 12345, 54321, 'hello!' est un exemple d'agrégation de *n-uplet* (tuple packing en anglais) : les valeurs 12345, 54321 et hello! sont agrégées ensemble dans un n- uplet. L'opération inverse est aussi possible :",
+              "score": 0.17501
+            },
+            {
+              "id": "C044",
+              "fichier": "01-bases.pdf",
+              "page": 8,
+              "debut": 697,
+              "fin": 1115,
+              "texte": "les opérations par tranches renvoient une nouvelle liste contenant les éléments demandés. Cela signifie que l'opération suivante renvoie une copie (superficielle) de la liste : >>> correct_rgba = rgba[:] >>> correct_rgba[-1] = \"Alpha\" >>> correct_rgba ['Red', 'Green', 'Blue', 'Alpha'] >>> rgba ['Red', 'Green', 'Blue', 'Alph'] Des affectations de tranches sont également possibles, ce qui peut même modifier la taille",
+              "score": 0.16663
+            }
+          ]
+        }
+      }
+    ],
+    "demande": "Quelle est la version actuelle de NumPy sur PyPI ?",
+    "question": "Quelle est la version actuelle de NumPy sur PyPI ?",
+    "mode": "classique",
+    "secondes": 0.008,
+    "entree": 0,
+    "sortie": 0,
+    "appels": 0,
+    "detail_appels": []
+  },
+  {
+    "id": "W1",
+    "attendu": "WEB",
+    "reponse": "Le mode PDF seul ne consulte ni les notes ni le Web.",
+    "sources": [],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quelle est la version actuelle de NumPy sur PyPI ?",
+        "choix": {
+          "WEB": "Quelle est la version actuelle de NumPy sur PyPI ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [],
+        "restriction": "Le mode PDF seul ne consulte ni les notes ni le Web."
+      },
+      {
+        "action": "Vérification",
+        "correction": true,
+        "brouillon": "",
+        "motif": "Alignement sur les observations et les sources"
+      }
+    ],
+    "demande": "Quelle est la version actuelle de NumPy sur PyPI ?",
+    "question": "Quelle est la version actuelle de NumPy sur PyPI ?",
+    "mode": "documents",
+    "secondes": 0.783,
+    "entree": 111,
+    "sortie": 1,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 111,
+        "sortie": 1,
+        "secondes": 0.78
+      }
+    ]
+  },
+  {
+    "id": "W1",
+    "attendu": "WEB",
+    "reponse": "[WEB] numpy sur PyPI · version 2.5.5",
+    "sources": [
+      "[WEB] https://pypi.org/project/numpy/"
+    ],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quelle est la version actuelle de NumPy sur PyPI ?",
+        "choix": {
+          "WEB": "Quelle est la version actuelle de NumPy sur PyPI ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [
+          "WEB"
+        ],
+        "restriction": ""
+      },
+      {
+        "action": "WEB",
+        "requete": "Quelle est la version actuelle de NumPy sur PyPI ?",
+        "essai": 1,
+        "secondes": 2.92,
+        "observation": {
+          "texte": "numpy sur PyPI · version 2.5.5",
+          "sources": [
+            "https://pypi.org/project/numpy/"
+          ],
+          "version": "2.5.5",
+          "paquet": "numpy",
+          "recherche": "https://pypi.org/pypi/numpy/json",
+          "date": "2026-12-20T21:58:48+00:00"
+        }
+      },
+      {
+        "action": "Vérification",
+        "correction": false,
+        "brouillon": "[WEB] numpy sur PyPI · version 2.5.5",
+        "motif": "Faits conservés"
+      }
+    ],
+    "demande": "Quelle est la version actuelle de NumPy sur PyPI ?",
+    "question": "Quelle est la version actuelle de NumPy sur PyPI ?",
+    "mode": "agent",
+    "secondes": 3.783,
+    "entree": 111,
+    "sortie": 1,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 111,
+        "sortie": 1,
+        "secondes": 0.86
+      }
+    ]
+  },
+  {
+    "id": "W2",
+    "attendu": "WEB",
+    "reponse": "Le mode PDF seul ne consulte ni les notes ni le Web.",
+    "sources": [],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Cherche des dépôts GitHub pour numpy",
+        "choix": {
+          "WEB": "Cherche des dépôts GitHub pour numpy ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [],
+        "restriction": "Le mode PDF seul ne consulte ni les notes ni le Web."
+      },
+      {
+        "action": "Vérification",
+        "correction": true,
+        "brouillon": "",
+        "motif": "Alignement sur les observations et les sources"
+      }
+    ],
+    "demande": "Cherche des dépôts GitHub pour numpy",
+    "question": "Cherche des dépôts GitHub pour numpy",
+    "mode": "documents",
+    "secondes": 1.022,
+    "entree": 108,
+    "sortie": 1,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 108,
+        "sortie": 1,
+        "secondes": 1.021
+      }
+    ]
+  },
+  {
+    "id": "W2",
+    "attendu": "WEB",
+    "reponse": "[WEB] numpy/numpy, rougier/numpy-100, ddbourgin/numpy-ml",
+    "sources": [
+      "[WEB] https://github.com/numpy/numpy",
+      "[WEB] https://github.com/rougier/numpy-100",
+      "[WEB] https://github.com/ddbourgin/numpy-ml"
+    ],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Cherche des dépôts GitHub pour numpy",
+        "choix": {
+          "WEB": "Cherche des dépôts GitHub pour numpy ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [
+          "WEB"
+        ],
+        "restriction": ""
+      },
+      {
+        "action": "WEB",
+        "requete": "Cherche des dépôts GitHub pour numpy ?",
+        "essai": 1,
+        "secondes": 2.938,
+        "observation": {
+          "texte": "numpy/numpy, rougier/numpy-100, ddbourgin/numpy-ml",
+          "sources": [
+            "https://github.com/numpy/numpy",
+            "https://github.com/rougier/numpy-100",
+            "https://github.com/ddbourgin/numpy-ml"
+          ],
+          "recherche": "https://api.github.com/search/repositories?q=numpy+language%3Apython&per_page=3",
+          "date": "2026-12-20T21:58:53+00:00"
+        }
+      },
+      {
+        "action": "Vérification",
+        "correction": false,
+        "brouillon": "[WEB] numpy/numpy, rougier/numpy-100, ddbourgin/numpy-ml",
+        "motif": "Faits conservés"
+      }
+    ],
+    "demande": "Cherche des dépôts GitHub pour numpy",
+    "question": "Cherche des dépôts GitHub pour numpy",
+    "mode": "agent",
+    "secondes": 3.878,
+    "entree": 108,
+    "sortie": 1,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 108,
+        "sortie": 1,
+        "secondes": 0.938
+      }
+    ]
+  },
+  {
+    "id": "W2",
+    "attendu": "WEB",
+    "reponse": "Je ne trouve pas cette information dans les documents.",
+    "sources": [],
+    "trace": [
+      {
+        "action": "DOC",
+        "observation": {
+          "passages": [
+            {
+              "id": "C097",
+              "fichier": "02-structures.pdf",
+              "page": 8,
+              "debut": 0,
+              "fin": 420,
+              "texte": ">>> t = 12345, 54321, 'hello!' >>> t[0] 12345 >>> t (12345, 54321, 'hello!') >>> # Tuples may be nested: >>> u = t, (1, 2, 3, 4, 5) >>> u ((12345, 54321, 'hello!'), (1, 2, 3, 4, 5)) >>> # Tuples are immutable: >>> t[0] = 88888 Traceback (most recent call last): File \"<stdin>\", line 1, in <module> TypeError: 'tuple' object does not support item assignment >>> # but they can contain mutable objects: >>> v = ([1, 2, 3],",
+              "score": 0.15426
+            },
+            {
+              "id": "C111",
+              "fichier": "02-structures.pdf",
+              "page": 10,
+              "debut": 342,
+              "fin": 759,
+              "texte": "s - -- dict, frozendict). Ces dictionnaires sont parfois présents dans d'autres langages sous le nom de « mémoires associatives » ou de « tableaux associatifs ». À la différence des séquences, qui sont indexées par des nombres, les dictionnaires sont indexés par des clés, qui peuvent être de n'importe quel type immuable ; les chaînes de caractères et les nombres peuvent toujours être des clés. Des n-uplets peuvent",
+              "score": 0.13757
+            },
+            {
+              "id": "C072",
+              "fichier": "02-structures.pdf",
+              "page": 3,
+              "debut": 696,
+              "fin": 1111,
+              "texte": " plutôt la classe collections.deque qui a été conçue spécialement pour réaliser rapidement les opérations d'ajout et de retrait aux deux extrémités. Par exemple : >>> from collections import deque >>> queue = deque([\"Eric\", \"John\", \"Michael\"]) >>> queue.append(\"Terry\") # Terry arrives >>> queue.append(\"Graham\") # Graham arrives >>> queue.popleft() # The first to arrive now leaves 'Eric' >>> queue.popleft() # The",
+              "score": 0.13751
+            }
+          ]
+        }
+      }
+    ],
+    "demande": "Cherche des dépôts GitHub pour numpy",
+    "question": "Cherche des dépôts GitHub pour numpy",
+    "mode": "classique",
+    "secondes": 0.007,
+    "entree": 0,
+    "sortie": 0,
+    "appels": 0,
+    "detail_appels": []
+  },
+  {
+    "id": "DS",
+    "attendu": "DOC+SQL",
+    "reponse": "[DOC] list.append()\n[SQL] Lina · listes — moyenne 15/20",
+    "sources": [
+      "[DOC] 02-structures.pdf · p. 1 · C058",
+      "[DOC] 01-bases.pdf · p. 8 · C042",
+      "[DOC] 02-structures.pdf · p. 6 · C088",
+      "[SQL] atelier.sqlite · notes, exercices, etudiants"
+    ],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quelle méthode ajoute un élément à la fin d’une liste et quelle est la moyenne de Lina sur les listes ?",
+        "choix": {
+          "DOC": "Quelle méthode ajoute un élément à la fin d’une liste ?",
+          "SQL": "quelle est la moyenne de Lina sur les listes ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [
+          "DOC",
+          "SQL"
+        ],
+        "restriction": ""
+      },
+      {
+        "action": "DOC",
+        "requete": "Quelle méthode ajoute un élément à la fin d’une liste ?",
+        "essai": 1,
+        "secondes": 4.461,
+        "observation": {
+          "texte": "list.append()",
+          "sources": [
+            "02-structures.pdf · p. 1 · C058",
+            "01-bases.pdf · p. 8 · C042",
+            "02-structures.pdf · p. 6 · C088"
+          ],
+          "passages": [
+            {
+              "id": "C058",
+              "fichier": "02-structures.pdf",
+              "page": 1,
+              "debut": 0,
+              "fin": 420,
+              "texte": "5. Structures de données Ce chapitre reprend plus en détail quelques points déjà décrits précédemment et introduit également de nouvelles notions. 5.1. Compléments sur les listes Le type list dispose de méthodes supplémentaires. Voici toutes les méthodes des objets liste : list.append(value, /) Ajoute un élément à la fin de la liste. Équivalent à a[len(a):] = [x]. list.extend(iterable, /) Étend la liste en y ajoutant",
+              "score": 0.77122
+            },
+            {
+              "id": "C042",
+              "fichier": "01-bases.pdf",
+              "page": 8,
+              "debut": 0,
+              "fin": 419,
+              "texte": "Il est aussi possible d'ajouter de nouveaux éléments à la fin d'une liste avec la méthode list.append() (les méthodes sont abordées plus tard) : >>> cubes.append(216) # add the cube of 6 >>> cubes.append(7 ** 3) # and the cube of 7 >>> cubes [1, 8, 27, 64, 125, 216, 343] Simple assignment in Python never copies data. When you assign a list to a variable, the variable refers to the existing list. Any changes you make",
+              "score": 0.68544
+            },
+            {
+              "id": "C088",
+              "fichier": "02-structures.pdf",
+              "page": 6,
+              "debut": 1043,
+              "fin": 1461,
+              "texte": "en donnant chaque élément séparément comme argument d’une fonction. Le dépaquetage peut aussi être utilisé dans d’autres contextes, comme par exemple, pour créer des listes. Lorsque l’on spécifie les éléments d’une liste, préfixer une expression par un * va dépaqueter les résultat de cette expression et ajouter chacun de ces éléments à la liste que nous créons. >>> x = [1, 2, 3] >>> [0, *x, 4, 5, 6] [0, 1, 2, 3, 4,",
+              "score": 0.64774
+            }
+          ],
+          "sortie_brute": "list.append()",
+          "etat": "Qwen2.5 · 1,5B"
+        }
+      },
+      {
+        "action": "SQL",
+        "requete": "quelle est la moyenne de Lina sur les listes ?",
+        "essai": 1,
+        "secondes": 0.001,
+        "observation": {
+          "texte": "Lina · listes — moyenne 15/20",
+          "sql": "SELECT ROUND(AVG(n.note),2) AS moyenne FROM notes n JOIN etudiants e ON e.id=n.etudiant_id JOIN exercices x ON x.id=n.exercice_id WHERE e.prenom = ? AND x.theme = ? LIMIT 30",
+          "parametres": [
+            "Lina",
+            "listes"
+          ],
+          "lignes": [
+            {
+              "moyenne": 15.0
+            }
+          ],
+          "sources": [
+            "atelier.sqlite · notes, exercices, etudiants"
+          ]
+        }
+      },
+      {
+        "action": "Vérification",
+        "correction": true,
+        "brouillon": "La méthode qui ajoute un élément à la fin d'une liste est `list.append()`. La moyenne de Lina sur les listes est 15/20.",
+        "motif": "Alignement sur les observations et les sources"
+      }
+    ],
+    "demande": "Quelle méthode ajoute un élément à la fin d’une liste et quelle est la moyenne de Lina sur les listes ?",
+    "question": "Quelle méthode ajoute un élément à la fin d’une liste et quelle est la moyenne de Lina sur les listes ?",
+    "mode": "agent",
+    "secondes": 7.175,
+    "entree": 852,
+    "sortie": 44,
+    "appels": 4,
+    "detail_appels": [
+      {
+        "entree": 112,
+        "sortie": 1,
+        "secondes": 0.839
+      },
+      {
+        "entree": 110,
+        "sortie": 2,
+        "secondes": 0.253
+      },
+      {
+        "entree": 526,
+        "sortie": 3,
+        "secondes": 4.45
+      },
+      {
+        "entree": 104,
+        "sortie": 38,
+        "secondes": 1.618
+      }
+    ]
+  },
+  {
+    "id": "DS",
+    "attendu": "DOC+SQL",
+    "reponse": "list.append(value, /) Moyenne de Lina sur les listes : 3.5",
+    "sources": [
+      "02-structures.pdf · p. 1 · C058",
+      "01-bases.pdf · p. 8 · C042"
+    ],
+    "trace": [
+      {
+        "action": "DOC",
+        "observation": {
+          "passages": [
+            {
+              "id": "C058",
+              "fichier": "02-structures.pdf",
+              "page": 1,
+              "debut": 0,
+              "fin": 420,
+              "texte": "5. Structures de données Ce chapitre reprend plus en détail quelques points déjà décrits précédemment et introduit également de nouvelles notions. 5.1. Compléments sur les listes Le type list dispose de méthodes supplémentaires. Voici toutes les méthodes des objets liste : list.append(value, /) Ajoute un élément à la fin de la liste. Équivalent à a[len(a):] = [x]. list.extend(iterable, /) Étend la liste en y ajoutant",
+              "score": 0.7766
+            },
+            {
+              "id": "C042",
+              "fichier": "01-bases.pdf",
+              "page": 8,
+              "debut": 0,
+              "fin": 419,
+              "texte": "Il est aussi possible d'ajouter de nouveaux éléments à la fin d'une liste avec la méthode list.append() (les méthodes sont abordées plus tard) : >>> cubes.append(216) # add the cube of 6 >>> cubes.append(7 ** 3) # and the cube of 7 >>> cubes [1, 8, 27, 64, 125, 216, 343] Simple assignment in Python never copies data. When you assign a list to a variable, the variable refers to the existing list. Any changes you make",
+              "score": 0.68194
+            },
+            {
+              "id": "C073",
+              "fichier": "02-structures.pdf",
+              "page": 3,
+              "debut": 1041,
+              "fin": 1457,
+              "texte": "ft() # The first to arrive now leaves 'Eric' >>> queue.popleft() # The second to arrive now leaves 'John' >>> queue # Remaining queue in order of arrival deque(['Michael', 'Terry', 'Graham']) 5.1.3. Listes en compréhension Les listes en compréhension fournissent un moyen de construire des listes de manière très concise. Une application classique consiste à construire une liste dont les éléments sont les résultats",
+              "score": 0.4146
+            }
+          ]
+        }
+      }
+    ],
+    "demande": "Quelle méthode ajoute un élément à la fin d’une liste et quelle est la moyenne de Lina sur les listes ?",
+    "question": "Quelle méthode ajoute un élément à la fin d’une liste et quelle est la moyenne de Lina sur les listes ?",
+    "mode": "classique",
+    "secondes": 3.287,
+    "entree": 404,
+    "sortie": 20,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 404,
+        "sortie": 20,
+        "secondes": 3.274
+      }
+    ]
+  },
+  {
+    "id": "DS",
+    "attendu": "DOC+SQL",
+    "reponse": "[DOC] list.append()\nLe mode PDF seul ne consulte ni les notes ni le Web.",
+    "sources": [
+      "[DOC] 02-structures.pdf · p. 1 · C058",
+      "[DOC] 01-bases.pdf · p. 8 · C042",
+      "[DOC] 02-structures.pdf · p. 6 · C088"
+    ],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quelle méthode ajoute un élément à la fin d’une liste et quelle est la moyenne de Lina sur les listes ?",
+        "choix": {
+          "DOC": "Quelle méthode ajoute un élément à la fin d’une liste ?",
+          "SQL": "quelle est la moyenne de Lina sur les listes ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [
+          "DOC"
+        ],
+        "restriction": "Le mode PDF seul ne consulte ni les notes ni le Web."
+      },
+      {
+        "action": "DOC",
+        "requete": "Quelle méthode ajoute un élément à la fin d’une liste ?",
+        "essai": 1,
+        "secondes": 3.906,
+        "observation": {
+          "texte": "list.append()",
+          "sources": [
+            "02-structures.pdf · p. 1 · C058",
+            "01-bases.pdf · p. 8 · C042",
+            "02-structures.pdf · p. 6 · C088"
+          ],
+          "passages": [
+            {
+              "id": "C058",
+              "fichier": "02-structures.pdf",
+              "page": 1,
+              "debut": 0,
+              "fin": 420,
+              "texte": "5. Structures de données Ce chapitre reprend plus en détail quelques points déjà décrits précédemment et introduit également de nouvelles notions. 5.1. Compléments sur les listes Le type list dispose de méthodes supplémentaires. Voici toutes les méthodes des objets liste : list.append(value, /) Ajoute un élément à la fin de la liste. Équivalent à a[len(a):] = [x]. list.extend(iterable, /) Étend la liste en y ajoutant",
+              "score": 0.77122
+            },
+            {
+              "id": "C042",
+              "fichier": "01-bases.pdf",
+              "page": 8,
+              "debut": 0,
+              "fin": 419,
+              "texte": "Il est aussi possible d'ajouter de nouveaux éléments à la fin d'une liste avec la méthode list.append() (les méthodes sont abordées plus tard) : >>> cubes.append(216) # add the cube of 6 >>> cubes.append(7 ** 3) # and the cube of 7 >>> cubes [1, 8, 27, 64, 125, 216, 343] Simple assignment in Python never copies data. When you assign a list to a variable, the variable refers to the existing list. Any changes you make",
+              "score": 0.68544
+            },
+            {
+              "id": "C088",
+              "fichier": "02-structures.pdf",
+              "page": 6,
+              "debut": 1043,
+              "fin": 1461,
+              "texte": "en donnant chaque élément séparément comme argument d’une fonction. Le dépaquetage peut aussi être utilisé dans d’autres contextes, comme par exemple, pour créer des listes. Lorsque l’on spécifie les éléments d’une liste, préfixer une expression par un * va dépaqueter les résultat de cette expression et ajouter chacun de ces éléments à la liste que nous créons. >>> x = [1, 2, 3] >>> [0, *x, 4, 5, 6] [0, 1, 2, 3, 4,",
+              "score": 0.64774
+            }
+          ],
+          "sortie_brute": "list.append()",
+          "etat": "Qwen2.5 · 1,5B"
+        }
+      },
+      {
+        "action": "Vérification",
+        "correction": true,
+        "brouillon": "[DOC] list.append()",
+        "motif": "Alignement sur les observations et les sources"
+      }
+    ],
+    "demande": "Quelle méthode ajoute un élément à la fin d’une liste et quelle est la moyenne de Lina sur les listes ?",
+    "question": "Quelle méthode ajoute un élément à la fin d’une liste et quelle est la moyenne de Lina sur les listes ?",
+    "mode": "documents",
+    "secondes": 5.038,
+    "entree": 748,
+    "sortie": 6,
+    "appels": 3,
+    "detail_appels": [
+      {
+        "entree": 112,
+        "sortie": 1,
+        "secondes": 0.844
+      },
+      {
+        "entree": 110,
+        "sortie": 2,
+        "secondes": 0.283
+      },
+      {
+        "entree": 526,
+        "sortie": 3,
+        "secondes": 3.893
+      }
+    ]
+  },
+  {
+    "id": "SW",
+    "attendu": "SQL+WEB",
+    "reponse": "Je ne trouve pas cette information dans les documents.",
+    "sources": [],
+    "trace": [
+      {
+        "action": "DOC",
+        "observation": {
+          "passages": [
+            {
+              "id": "C075",
+              "fichier": "02-structures.pdf",
+              "page": 3,
+              "debut": 1734,
+              "fin": 1979,
+              "texte": " squares.append(x**2) ... >>> squares [0, 1, 4, 9, 16, 25, 36, 49, 64, 81] Notez que cela crée (ou remplace) une variable nommée x qui existe toujours après l'exécution de la boucle. On peut calculer une liste de carrés sans effet de bord avec :",
+              "score": 0.26962
+            },
+            {
+              "id": "C012",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 1390,
+              "fin": 1733,
+              "texte": "nte : >>> 4 * 3.75 - 1 14.0 En mode interactif, la dernière expression affichée est affectée à la variable _. Ainsi, lorsque vous utilisez Python comme calculatrice, cela vous permet de continuer des calculs facilement, par exemple : >>> tax = 12.5 / 100 >>> price = 100.50 >>> price * tax 12.5625 >>> price + _ 113.0625 >>> round(_, 2) 113.06",
+              "score": 0.24544
+            },
+            {
+              "id": "C184",
+              "fichier": "03-exceptions.pdf",
+              "page": 8,
+              "debut": 346,
+              "fin": 762,
+              "texte": "ute juste avant l'exécution de break, continue ou return. If a finally clause includes a return statement, the returned value will be the one from the finally clause's return statement, not the value from the try clause's return statement. This can be confusing and is therefore discouraged. From version 3.14 the compiler emits a SyntaxWarning for it (see PEP 765). Par exemple : >>> def bool_return(): ... try: ...",
+              "score": 0.21174
+            }
+          ]
+        }
+      }
+    ],
+    "demande": "Quelle est la moyenne de Sami en calcul et quelle est la version de requests sur PyPI ?",
+    "question": "Quelle est la moyenne de Sami en calcul et quelle est la version de requests sur PyPI ?",
+    "mode": "classique",
+    "secondes": 0.015,
+    "entree": 0,
+    "sortie": 0,
+    "appels": 0,
+    "detail_appels": []
+  },
+  {
+    "id": "SW",
+    "attendu": "SQL+WEB",
+    "reponse": "Le mode PDF seul ne consulte ni les notes ni le Web.",
+    "sources": [],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quelle est la moyenne de Sami en calcul et quelle est la version de requests sur PyPI ?",
+        "choix": {
+          "SQL": "Quelle est la moyenne de Sami en calcul ?",
+          "WEB": "quelle est la version de requests sur PyPI ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [],
+        "restriction": "Le mode PDF seul ne consulte ni les notes ni le Web."
+      },
+      {
+        "action": "Vérification",
+        "correction": true,
+        "brouillon": "",
+        "motif": "Alignement sur les observations et les sources"
+      }
+    ],
+    "demande": "Quelle est la moyenne de Sami en calcul et quelle est la version de requests sur PyPI ?",
+    "question": "Quelle est la moyenne de Sami en calcul et quelle est la version de requests sur PyPI ?",
+    "mode": "documents",
+    "secondes": 1.085,
+    "entree": 216,
+    "sortie": 3,
+    "appels": 2,
+    "detail_appels": [
+      {
+        "entree": 109,
+        "sortie": 2,
+        "secondes": 0.87
+      },
+      {
+        "entree": 107,
+        "sortie": 1,
+        "secondes": 0.211
+      }
+    ]
+  },
+  {
+    "id": "SW",
+    "attendu": "SQL+WEB",
+    "reponse": "[SQL] Sami · calcul — moyenne 18/20\n[WEB] requests sur PyPI · version 2.34.2",
+    "sources": [
+      "[SQL] atelier.sqlite · notes, exercices, etudiants",
+      "[WEB] https://pypi.org/project/requests/"
+    ],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quelle est la moyenne de Sami en calcul et quelle est la version de requests sur PyPI ?",
+        "choix": {
+          "SQL": "Quelle est la moyenne de Sami en calcul ?",
+          "WEB": "quelle est la version de requests sur PyPI ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [
+          "SQL",
+          "WEB"
+        ],
+        "restriction": ""
+      },
+      {
+        "action": "SQL",
+        "requete": "Quelle est la moyenne de Sami en calcul ?",
+        "essai": 1,
+        "secondes": 0.001,
+        "observation": {
+          "texte": "Sami · calcul — moyenne 18/20",
+          "sql": "SELECT ROUND(AVG(n.note),2) AS moyenne FROM notes n JOIN etudiants e ON e.id=n.etudiant_id JOIN exercices x ON x.id=n.exercice_id WHERE e.prenom = ? AND x.theme = ? LIMIT 30",
+          "parametres": [
+            "Sami",
+            "calcul"
+          ],
+          "lignes": [
+            {
+              "moyenne": 18.0
+            }
+          ],
+          "sources": [
+            "atelier.sqlite · notes, exercices, etudiants"
+          ]
+        }
+      },
+      {
+        "action": "WEB",
+        "requete": "quelle est la version de requests sur PyPI ?",
+        "essai": 1,
+        "secondes": 2.47,
+        "observation": {
+          "texte": "requests sur PyPI · version 2.34.2",
+          "sources": [
+            "https://pypi.org/project/requests/"
+          ],
+          "version": "2.34.2",
+          "paquet": "requests",
+          "recherche": "https://pypi.org/pypi/requests/json",
+          "date": "2026-12-20T21:59:14+00:00"
+        }
+      },
+      {
+        "action": "Vérification",
+        "correction": true,
+        "brouillon": "La moyenne de Sami en calcul est de 18/20, tandis que la version de requests sur PyPI est 2.34.2.",
+        "motif": "Alignement sur les observations et les sources"
+      }
+    ],
+    "demande": "Quelle est la moyenne de Sami en calcul et quelle est la version de requests sur PyPI ?",
+    "question": "Quelle est la moyenne de Sami en calcul et quelle est la version de requests sur PyPI ?",
+    "mode": "agent",
+    "secondes": 5.042,
+    "entree": 324,
+    "sortie": 39,
+    "appels": 3,
+    "detail_appels": [
+      {
+        "entree": 109,
+        "sortie": 2,
+        "secondes": 0.899
+      },
+      {
+        "entree": 107,
+        "sortie": 1,
+        "secondes": 0.19
+      },
+      {
+        "entree": 108,
+        "sortie": 36,
+        "secondes": 1.477
+      }
+    ]
+  },
+  {
+    "id": "DW",
+    "attendu": "DOC+WEB",
+    "reponse": "[DOC] %\nLe mode PDF seul ne consulte ni les notes ni le Web.",
+    "sources": [
+      "[DOC] 01-bases.pdf · p. 2 · C008"
+    ],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quel opérateur donne le reste d’une division entière et quelle est la version de NumPy sur PyPI ?",
+        "choix": {
+          "DOC": "Quel opérateur donne le reste d’une division entière ?",
+          "WEB": "quelle est la version de NumPy sur PyPI ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [
+          "DOC"
+        ],
+        "restriction": "Le mode PDF seul ne consulte ni les notes ni le Web."
+      },
+      {
+        "action": "DOC",
+        "requete": "Quel opérateur donne le reste d’une division entière ?",
+        "essai": 1,
+        "secondes": 1.856,
+        "observation": {
+          "texte": "%",
+          "sources": [
+            "01-bases.pdf · p. 2 · C008"
+          ],
+          "passages": [
+            {
+              "id": "C008",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 0,
+              "fin": 420,
+              "texte": "Les divisions (/) donnent toujours des float. Utilisez l'opérateur // pour effectuer une division entière et donc obtenir un résultat entier. Pour obtenir le reste d'une division entière, utilisez l'opérateur % : >>> 17 / 3 # classic division returns a float 5.666666666666667 >>> >>> 17 // 3 # floor division discards the fractional part 5 >>> 17 % 3 # the % operator returns the remainder of the division 2 >>> 5 * 3 +",
+              "score": 0.8624
+            },
+            {
+              "id": "C009",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 350,
+              "fin": 767,
+              "texte": "3 # the % operator returns the remainder of the division 2 >>> 5 * 3 + 2 # floored quotient * divisor + remainder 17 En Python, il est possible de calculer des puissances avec l'opérateur ** [1] : >>> 5 ** 2 # 5 squared 25 >>> 2 ** 7 # 2 to the power of 7 128 Le signe égal (=) est utilisé pour affecter une valeur à une variable. Dans ce cas, aucun résultat n'est affiché avant l'invite suivante : >>> width = 20 >>>",
+              "score": 0.56322
+            },
+            {
+              "id": "C011",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 1046,
+              "fin": 1460,
+              "texte": "r: name 'n' is not defined Les nombres à virgule flottante sont tout à fait admis (NdT : Python utilise le point . comme séparateur entre la partie entière et la partie décimale des nombres, c'est la convention anglo-saxonne) ; les opérateurs avec des opérandes de types différents convertissent l'opérande de type entier en type virgule flottante : >>> 4 * 3.75 - 1 14.0 En mode interactif, la dernière expression",
+              "score": 0.41172
+            }
+          ],
+          "sortie_brute": "%",
+          "etat": "Qwen2.5 · 1,5B"
+        }
+      },
+      {
+        "action": "Vérification",
+        "correction": true,
+        "brouillon": "[DOC] %",
+        "motif": "Alignement sur les observations et les sources"
+      }
+    ],
+    "demande": "Quel opérateur donne le reste d’une division entière et quelle est la version de NumPy sur PyPI ?",
+    "question": "Quel opérateur donne le reste d’une division entière et quelle est la version de NumPy sur PyPI ?",
+    "mode": "documents",
+    "secondes": 2.811,
+    "entree": 498,
+    "sortie": 3,
+    "appels": 3,
+    "detail_appels": [
+      {
+        "entree": 112,
+        "sortie": 1,
+        "secondes": 0.778
+      },
+      {
+        "entree": 108,
+        "sortie": 1,
+        "secondes": 0.174
+      },
+      {
+        "entree": 278,
+        "sortie": 1,
+        "secondes": 1.849
+      }
+    ]
+  },
+  {
+    "id": "DW",
+    "attendu": "DOC+WEB",
+    "reponse": "[DOC] %\n[WEB] numpy sur PyPI · version 2.5.5",
+    "sources": [
+      "[DOC] 01-bases.pdf · p. 2 · C008",
+      "[WEB] https://pypi.org/project/numpy/"
+    ],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quel opérateur donne le reste d’une division entière et quelle est la version de NumPy sur PyPI ?",
+        "choix": {
+          "DOC": "Quel opérateur donne le reste d’une division entière ?",
+          "WEB": "quelle est la version de NumPy sur PyPI ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [
+          "DOC",
+          "WEB"
+        ],
+        "restriction": ""
+      },
+      {
+        "action": "DOC",
+        "requete": "Quel opérateur donne le reste d’une division entière ?",
+        "essai": 1,
+        "secondes": 1.846,
+        "observation": {
+          "texte": "%",
+          "sources": [
+            "01-bases.pdf · p. 2 · C008"
+          ],
+          "passages": [
+            {
+              "id": "C008",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 0,
+              "fin": 420,
+              "texte": "Les divisions (/) donnent toujours des float. Utilisez l'opérateur // pour effectuer une division entière et donc obtenir un résultat entier. Pour obtenir le reste d'une division entière, utilisez l'opérateur % : >>> 17 / 3 # classic division returns a float 5.666666666666667 >>> >>> 17 // 3 # floor division discards the fractional part 5 >>> 17 % 3 # the % operator returns the remainder of the division 2 >>> 5 * 3 +",
+              "score": 0.8624
+            },
+            {
+              "id": "C009",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 350,
+              "fin": 767,
+              "texte": "3 # the % operator returns the remainder of the division 2 >>> 5 * 3 + 2 # floored quotient * divisor + remainder 17 En Python, il est possible de calculer des puissances avec l'opérateur ** [1] : >>> 5 ** 2 # 5 squared 25 >>> 2 ** 7 # 2 to the power of 7 128 Le signe égal (=) est utilisé pour affecter une valeur à une variable. Dans ce cas, aucun résultat n'est affiché avant l'invite suivante : >>> width = 20 >>>",
+              "score": 0.56322
+            },
+            {
+              "id": "C011",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 1046,
+              "fin": 1460,
+              "texte": "r: name 'n' is not defined Les nombres à virgule flottante sont tout à fait admis (NdT : Python utilise le point . comme séparateur entre la partie entière et la partie décimale des nombres, c'est la convention anglo-saxonne) ; les opérateurs avec des opérandes de types différents convertissent l'opérande de type entier en type virgule flottante : >>> 4 * 3.75 - 1 14.0 En mode interactif, la dernière expression",
+              "score": 0.41172
+            }
+          ],
+          "sortie_brute": "%",
+          "etat": "Qwen2.5 · 1,5B"
+        }
+      },
+      {
+        "action": "WEB",
+        "requete": "quelle est la version de NumPy sur PyPI ?",
+        "essai": 1,
+        "secondes": 4.395,
+        "observation": {
+          "texte": "numpy sur PyPI · version 2.5.5",
+          "sources": [
+            "https://pypi.org/project/numpy/"
+          ],
+          "version": "2.5.5",
+          "paquet": "numpy",
+          "recherche": "https://pypi.org/pypi/numpy/json",
+          "date": "2026-12-20T21:59:23+00:00"
+        }
+      },
+      {
+        "action": "Vérification",
+        "correction": true,
+        "brouillon": "- Le opérateur utilisé pour obtenir le reste d'une division entière est `%`.\n- La version de NumPy sur PyPI est `2.5.5`.",
+        "motif": "Alignement sur les observations et les sources"
+      }
+    ],
+    "demande": "Quel opérateur donne le reste d’une division entière et quelle est la version de NumPy sur PyPI ?",
+    "question": "Quel opérateur donne le reste d’une division entière et quelle est la version de NumPy sur PyPI ?",
+    "mode": "agent",
+    "secondes": 8.474,
+    "entree": 596,
+    "sortie": 40,
+    "appels": 4,
+    "detail_appels": [
+      {
+        "entree": 112,
+        "sortie": 1,
+        "secondes": 0.711
+      },
+      {
+        "entree": 108,
+        "sortie": 1,
+        "secondes": 0.163
+      },
+      {
+        "entree": 278,
+        "sortie": 1,
+        "secondes": 1.839
+      },
+      {
+        "entree": 98,
+        "sortie": 37,
+        "secondes": 1.356
+      }
+    ]
+  },
+  {
+    "id": "DW",
+    "attendu": "DOC+WEB",
+    "reponse": "% NumPy",
+    "sources": [
+      "01-bases.pdf · p. 2 · C008"
+    ],
+    "trace": [
+      {
+        "action": "DOC",
+        "observation": {
+          "passages": [
+            {
+              "id": "C008",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 0,
+              "fin": 420,
+              "texte": "Les divisions (/) donnent toujours des float. Utilisez l'opérateur // pour effectuer une division entière et donc obtenir un résultat entier. Pour obtenir le reste d'une division entière, utilisez l'opérateur % : >>> 17 / 3 # classic division returns a float 5.666666666666667 >>> >>> 17 // 3 # floor division discards the fractional part 5 >>> 17 % 3 # the % operator returns the remainder of the division 2 >>> 5 * 3 +",
+              "score": 0.85999
+            },
+            {
+              "id": "C009",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 350,
+              "fin": 767,
+              "texte": "3 # the % operator returns the remainder of the division 2 >>> 5 * 3 + 2 # floored quotient * divisor + remainder 17 En Python, il est possible de calculer des puissances avec l'opérateur ** [1] : >>> 5 ** 2 # 5 squared 25 >>> 2 ** 7 # 2 to the power of 7 128 Le signe égal (=) est utilisé pour affecter une valeur à une variable. Dans ce cas, aucun résultat n'est affiché avant l'invite suivante : >>> width = 20 >>>",
+              "score": 0.57225
+            },
+            {
+              "id": "C097",
+              "fichier": "02-structures.pdf",
+              "page": 8,
+              "debut": 0,
+              "fin": 420,
+              "texte": ">>> t = 12345, 54321, 'hello!' >>> t[0] 12345 >>> t (12345, 54321, 'hello!') >>> # Tuples may be nested: >>> u = t, (1, 2, 3, 4, 5) >>> u ((12345, 54321, 'hello!'), (1, 2, 3, 4, 5)) >>> # Tuples are immutable: >>> t[0] = 88888 Traceback (most recent call last): File \"<stdin>\", line 1, in <module> TypeError: 'tuple' object does not support item assignment >>> # but they can contain mutable objects: >>> v = ([1, 2, 3],",
+              "score": 0.19552
+            }
+          ]
+        }
+      }
+    ],
+    "demande": "Quel opérateur donne le reste d’une division entière et quelle est la version de NumPy sur PyPI ?",
+    "question": "Quel opérateur donne le reste d’une division entière et quelle est la version de NumPy sur PyPI ?",
+    "mode": "classique",
+    "secondes": 1.949,
+    "entree": 289,
+    "sortie": 3,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 289,
+        "sortie": 3,
+        "secondes": 1.937
+      }
+    ]
+  },
+  {
+    "id": "DSW",
+    "attendu": "DOC+SQL+WEB",
+    "reponse": "[DOC] **\n[SQL] Lina · calcul — moyenne 13/20\n[WEB] numpy sur PyPI · version 2.5.5",
+    "sources": [
+      "[DOC] 01-bases.pdf · p. 2 · C009",
+      "[SQL] atelier.sqlite · notes, exercices, etudiants",
+      "[WEB] https://pypi.org/project/numpy/"
+    ],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quel opérateur permet de calculer une puissance en Python, quelle est la moyenne de Lina en calcul et quelle est la version de NumPy sur PyPI ?",
+        "choix": {
+          "DOC": "Quel opérateur permet de calculer une puissance en Python ?",
+          "SQL": "quelle est la moyenne de Lina en calcul ?",
+          "WEB": "quelle est la version de NumPy sur PyPI ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [
+          "DOC",
+          "SQL",
+          "WEB"
+        ],
+        "restriction": ""
+      },
+      {
+        "action": "DOC",
+        "requete": "Quel opérateur permet de calculer une puissance en Python ?",
+        "essai": 1,
+        "secondes": 1.818,
+        "observation": {
+          "texte": "**",
+          "sources": [
+            "01-bases.pdf · p. 2 · C009"
+          ],
+          "passages": [
+            {
+              "id": "C009",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 350,
+              "fin": 767,
+              "texte": "3 # the % operator returns the remainder of the division 2 >>> 5 * 3 + 2 # floored quotient * divisor + remainder 17 En Python, il est possible de calculer des puissances avec l'opérateur ** [1] : >>> 5 ** 2 # 5 squared 25 >>> 2 ** 7 # 2 to the power of 7 128 Le signe égal (=) est utilisé pour affecter une valeur à une variable. Dans ce cas, aucun résultat n'est affiché avant l'invite suivante : >>> width = 20 >>>",
+              "score": 0.67347
+            },
+            {
+              "id": "C006",
+              "fichier": "01-bases.pdf",
+              "page": 1,
+              "debut": 1734,
+              "fin": 2153,
+              "texte": "'invite primaire, >>>. Ça ne devrait pas être long. 3.1.1. Les nombres L'interpréteur agit comme une simple calculatrice : vous pouvez lui entrer une expression et il vous affiche la valeur. La syntaxe des expressions est simple : les opérateurs +, -, * et / peuvent être utilisés pour effectuer des calculs arithmétiques ; les parenthèses (()) peuvent être utilisées pour faire des regroupements. Par exemple : >>> 2 +",
+              "score": 0.51641
+            },
+            {
+              "id": "C012",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 1390,
+              "fin": 1733,
+              "texte": "nte : >>> 4 * 3.75 - 1 14.0 En mode interactif, la dernière expression affichée est affectée à la variable _. Ainsi, lorsque vous utilisez Python comme calculatrice, cela vous permet de continuer des calculs facilement, par exemple : >>> tax = 12.5 / 100 >>> price = 100.50 >>> price * tax 12.5625 >>> price + _ 113.0625 >>> round(_, 2) 113.06",
+              "score": 0.50859
+            }
+          ],
+          "sortie_brute": "**",
+          "etat": "Qwen2.5 · 1,5B"
+        }
+      },
+      {
+        "action": "SQL",
+        "requete": "quelle est la moyenne de Lina en calcul ?",
+        "essai": 1,
+        "secondes": 0.001,
+        "observation": {
+          "texte": "Lina · calcul — moyenne 13/20",
+          "sql": "SELECT ROUND(AVG(n.note),2) AS moyenne FROM notes n JOIN etudiants e ON e.id=n.etudiant_id JOIN exercices x ON x.id=n.exercice_id WHERE e.prenom = ? AND x.theme = ? LIMIT 30",
+          "parametres": [
+            "Lina",
+            "calcul"
+          ],
+          "lignes": [
+            {
+              "moyenne": 13.0
+            }
+          ],
+          "sources": [
+            "atelier.sqlite · notes, exercices, etudiants"
+          ]
+        }
+      },
+      {
+        "action": "WEB",
+        "requete": "quelle est la version de NumPy sur PyPI ?",
+        "essai": 1,
+        "secondes": 3.079,
+        "observation": {
+          "texte": "numpy sur PyPI · version 2.5.5",
+          "sources": [
+            "https://pypi.org/project/numpy/"
+          ],
+          "version": "2.5.5",
+          "paquet": "numpy",
+          "recherche": "https://pypi.org/pypi/numpy/json",
+          "date": "2026-12-20T21:59:34+00:00"
+        }
+      },
+      {
+        "action": "Vérification",
+        "correction": true,
+        "brouillon": "- **Opérateur pour calculer une puissance en Python:** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **** **",
+        "motif": "Alignement sur les observations et les sources"
+      }
+    ],
+    "demande": "Quel opérateur permet de calculer une puissance en Python, quelle est la moyenne de Lina en calcul et quelle est la version de NumPy sur PyPI ?",
+    "question": "Quel opérateur permet de calculer une puissance en Python, quelle est la moyenne de Lina en calcul et quelle est la version de NumPy sur PyPI ?",
+    "mode": "agent",
+    "secondes": 10.046,
+    "entree": 738,
+    "sortie": 135,
+    "appels": 5,
+    "detail_appels": [
+      {
+        "entree": 113,
+        "sortie": 1,
+        "secondes": 0.889
+      },
+      {
+        "entree": 108,
+        "sortie": 2,
+        "secondes": 0.258
+      },
+      {
+        "entree": 108,
+        "sortie": 1,
+        "secondes": 0.2
+      },
+      {
+        "entree": 282,
+        "sortie": 1,
+        "secondes": 1.811
+      },
+      {
+        "entree": 127,
+        "sortie": 130,
+        "secondes": 3.796
+      }
+    ]
+  },
+  {
+    "id": "DSW",
+    "attendu": "DOC+SQL+WEB",
+    "reponse": "**Opérateur pour calculer une puissance :** **** ****Moyenne de Lina :** **14.0** ****Version de NumPy sur PyPI :** **** 1.19.5 ****",
+    "sources": [
+      "01-bases.pdf · p. 2 · C009",
+      "01-bases.pdf · p. 2 · C012"
+    ],
+    "trace": [
+      {
+        "action": "DOC",
+        "observation": {
+          "passages": [
+            {
+              "id": "C009",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 350,
+              "fin": 767,
+              "texte": "3 # the % operator returns the remainder of the division 2 >>> 5 * 3 + 2 # floored quotient * divisor + remainder 17 En Python, il est possible de calculer des puissances avec l'opérateur ** [1] : >>> 5 ** 2 # 5 squared 25 >>> 2 ** 7 # 2 to the power of 7 128 Le signe égal (=) est utilisé pour affecter une valeur à une variable. Dans ce cas, aucun résultat n'est affiché avant l'invite suivante : >>> width = 20 >>>",
+              "score": 0.57105
+            },
+            {
+              "id": "C012",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 1390,
+              "fin": 1733,
+              "texte": "nte : >>> 4 * 3.75 - 1 14.0 En mode interactif, la dernière expression affichée est affectée à la variable _. Ainsi, lorsque vous utilisez Python comme calculatrice, cela vous permet de continuer des calculs facilement, par exemple : >>> tax = 12.5 / 100 >>> price = 100.50 >>> price * tax 12.5625 >>> price + _ 113.0625 >>> round(_, 2) 113.06",
+              "score": 0.47104
+            },
+            {
+              "id": "C097",
+              "fichier": "02-structures.pdf",
+              "page": 8,
+              "debut": 0,
+              "fin": 420,
+              "texte": ">>> t = 12345, 54321, 'hello!' >>> t[0] 12345 >>> t (12345, 54321, 'hello!') >>> # Tuples may be nested: >>> u = t, (1, 2, 3, 4, 5) >>> u ((12345, 54321, 'hello!'), (1, 2, 3, 4, 5)) >>> # Tuples are immutable: >>> t[0] = 88888 Traceback (most recent call last): File \"<stdin>\", line 1, in <module> TypeError: 'tuple' object does not support item assignment >>> # but they can contain mutable objects: >>> v = ([1, 2, 3],",
+              "score": 0.18493
+            }
+          ]
+        }
+      }
+    ],
+    "demande": "Quel opérateur permet de calculer une puissance en Python, quelle est la moyenne de Lina en calcul et quelle est la version de NumPy sur PyPI ?",
+    "question": "Quel opérateur permet de calculer une puissance en Python, quelle est la moyenne de Lina en calcul et quelle est la version de NumPy sur PyPI ?",
+    "mode": "classique",
+    "secondes": 3.86,
+    "entree": 436,
+    "sortie": 53,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 436,
+        "sortie": 53,
+        "secondes": 3.847
+      }
+    ]
+  },
+  {
+    "id": "DSW",
+    "attendu": "DOC+SQL+WEB",
+    "reponse": "[DOC] **\nLe mode PDF seul ne consulte ni les notes ni le Web.",
+    "sources": [
+      "[DOC] 01-bases.pdf · p. 2 · C009"
+    ],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quel opérateur permet de calculer une puissance en Python, quelle est la moyenne de Lina en calcul et quelle est la version de NumPy sur PyPI ?",
+        "choix": {
+          "DOC": "Quel opérateur permet de calculer une puissance en Python ?",
+          "SQL": "quelle est la moyenne de Lina en calcul ?",
+          "WEB": "quelle est la version de NumPy sur PyPI ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [
+          "DOC"
+        ],
+        "restriction": "Le mode PDF seul ne consulte ni les notes ni le Web."
+      },
+      {
+        "action": "DOC",
+        "requete": "Quel opérateur permet de calculer une puissance en Python ?",
+        "essai": 1,
+        "secondes": 1.761,
+        "observation": {
+          "texte": "**",
+          "sources": [
+            "01-bases.pdf · p. 2 · C009"
+          ],
+          "passages": [
+            {
+              "id": "C009",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 350,
+              "fin": 767,
+              "texte": "3 # the % operator returns the remainder of the division 2 >>> 5 * 3 + 2 # floored quotient * divisor + remainder 17 En Python, il est possible de calculer des puissances avec l'opérateur ** [1] : >>> 5 ** 2 # 5 squared 25 >>> 2 ** 7 # 2 to the power of 7 128 Le signe égal (=) est utilisé pour affecter une valeur à une variable. Dans ce cas, aucun résultat n'est affiché avant l'invite suivante : >>> width = 20 >>>",
+              "score": 0.67347
+            },
+            {
+              "id": "C006",
+              "fichier": "01-bases.pdf",
+              "page": 1,
+              "debut": 1734,
+              "fin": 2153,
+              "texte": "'invite primaire, >>>. Ça ne devrait pas être long. 3.1.1. Les nombres L'interpréteur agit comme une simple calculatrice : vous pouvez lui entrer une expression et il vous affiche la valeur. La syntaxe des expressions est simple : les opérateurs +, -, * et / peuvent être utilisés pour effectuer des calculs arithmétiques ; les parenthèses (()) peuvent être utilisées pour faire des regroupements. Par exemple : >>> 2 +",
+              "score": 0.51641
+            },
+            {
+              "id": "C012",
+              "fichier": "01-bases.pdf",
+              "page": 2,
+              "debut": 1390,
+              "fin": 1733,
+              "texte": "nte : >>> 4 * 3.75 - 1 14.0 En mode interactif, la dernière expression affichée est affectée à la variable _. Ainsi, lorsque vous utilisez Python comme calculatrice, cela vous permet de continuer des calculs facilement, par exemple : >>> tax = 12.5 / 100 >>> price = 100.50 >>> price * tax 12.5625 >>> price + _ 113.0625 >>> round(_, 2) 113.06",
+              "score": 0.50859
+            }
+          ],
+          "sortie_brute": "**",
+          "etat": "Qwen2.5 · 1,5B"
+        }
+      },
+      {
+        "action": "Vérification",
+        "correction": true,
+        "brouillon": "[DOC] **",
+        "motif": "Alignement sur les observations et les sources"
+      }
+    ],
+    "demande": "Quel opérateur permet de calculer une puissance en Python, quelle est la moyenne de Lina en calcul et quelle est la version de NumPy sur PyPI ?",
+    "question": "Quel opérateur permet de calculer une puissance en Python, quelle est la moyenne de Lina en calcul et quelle est la version de NumPy sur PyPI ?",
+    "mode": "documents",
+    "secondes": 2.896,
+    "entree": 611,
+    "sortie": 5,
+    "appels": 4,
+    "detail_appels": [
+      {
+        "entree": 113,
+        "sortie": 1,
+        "secondes": 0.774
+      },
+      {
+        "entree": 108,
+        "sortie": 2,
+        "secondes": 0.2
+      },
+      {
+        "entree": 108,
+        "sortie": 1,
+        "secondes": 0.157
+      },
+      {
+        "entree": 282,
+        "sortie": 1,
+        "secondes": 1.754
+      }
+    ]
+  },
+  {
+    "id": "N1",
+    "attendu": "SQL",
+    "reponse": "Je ne trouve pas cette information dans les documents.",
+    "sources": [],
+    "trace": [
+      {
+        "action": "DOC",
+        "observation": {
+          "passages": [
+            {
+              "id": "C120",
+              "fichier": "02-structures.pdf",
+              "page": 11,
+              "debut": 695,
+              "fin": 1114,
+              "texte": "'sape': 4139, 'guido': 4127, 'jack': 4098} De plus, il est possible de créer des dictionnaires en compréhension depuis un jeu de clés et valeurs : >>> {x: x**2 for x in (2, 4, 6)} {2: 4, 4: 16, 6: 36} Et dépaqueter des dictionnaires (par **) peut être utilisé pour fusionner plusieurs dictionnaires : >>> odds = {i: i**2 for i in (1, 3, 5)} >>> evens = {i: i**2 for i in (2, 4, 6)} >>> {**odds, **evens} {1: 1, 3: 9, 5:",
+              "score": 0.33526
+            },
+            {
+              "id": "C111",
+              "fichier": "02-structures.pdf",
+              "page": 10,
+              "debut": 342,
+              "fin": 759,
+              "texte": "s - -- dict, frozendict). Ces dictionnaires sont parfois présents dans d'autres langages sous le nom de « mémoires associatives » ou de « tableaux associatifs ». À la différence des séquences, qui sont indexées par des nombres, les dictionnaires sont indexés par des clés, qui peuvent être de n'importe quel type immuable ; les chaînes de caractères et les nombres peuvent toujours être des clés. Des n-uplets peuvent",
+              "score": 0.30325
+            },
+            {
+              "id": "C114",
+              "fichier": "02-structures.pdf",
+              "page": 10,
+              "debut": 1388,
+              "fin": 1805,
+              "texte": "aires clé-valeur séparées par des virgules à l'intérieur des accolades ajoute les valeurs correspondantes au dictionnaire ; c'est également de cette façon que les dictionnaires sont affichés. Les opérations classiques sur un dictionnaire consistent à stocker une valeur pour une clé et à extraire la valeur correspondant à une clé. Il est également possible de supprimer une paire clé-valeur avec del. Si vous stockez",
+              "score": 0.26949
+            }
+          ]
+        }
+      }
+    ],
+    "demande": "Quelle est la moyenne de Lina sur les dictionnaires ?",
+    "question": "Quelle est la moyenne de Lina sur les dictionnaires ?",
+    "mode": "classique",
+    "secondes": 2.162,
+    "entree": 331,
+    "sortie": 2,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 331,
+        "sortie": 2,
+        "secondes": 2.156
+      }
+    ]
+  },
+  {
+    "id": "N1",
+    "attendu": "SQL",
+    "reponse": "Le mode PDF seul ne consulte ni les notes ni le Web.",
+    "sources": [],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quelle est la moyenne de Lina sur les dictionnaires ?",
+        "choix": {
+          "SQL": "Quelle est la moyenne de Lina sur les dictionnaires ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [],
+        "restriction": "Le mode PDF seul ne consulte ni les notes ni le Web."
+      },
+      {
+        "action": "Vérification",
+        "correction": true,
+        "brouillon": "",
+        "motif": "Alignement sur les observations et les sources"
+      }
+    ],
+    "demande": "Quelle est la moyenne de Lina sur les dictionnaires ?",
+    "question": "Quelle est la moyenne de Lina sur les dictionnaires ?",
+    "mode": "documents",
+    "secondes": 0.905,
+    "entree": 112,
+    "sortie": 2,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 112,
+        "sortie": 2,
+        "secondes": 0.903
+      }
+    ]
+  },
+  {
+    "id": "N1",
+    "attendu": "SQL",
+    "reponse": "[SQL] Aucune note pour ces critères.",
+    "sources": [],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quelle est la moyenne de Lina sur les dictionnaires ?",
+        "choix": {
+          "SQL": "Quelle est la moyenne de Lina sur les dictionnaires ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [
+          "SQL"
+        ],
+        "restriction": ""
+      },
+      {
+        "action": "SQL",
+        "requete": "Quelle est la moyenne de Lina sur les dictionnaires ?",
+        "essai": 1,
+        "secondes": 0.001,
+        "observation": {
+          "texte": "",
+          "sql": "SELECT ROUND(AVG(n.note),2) AS moyenne FROM notes n JOIN etudiants e ON e.id=n.etudiant_id JOIN exercices x ON x.id=n.exercice_id WHERE e.prenom = ? AND x.theme = ? LIMIT 30",
+          "parametres": [
+            "Lina",
+            "dictionnaires"
+          ],
+          "lignes": [],
+          "sources": []
+        }
+      },
+      {
+        "action": "Reformulation",
+        "outil": "SQL",
+        "requete": "Dans les résultats de l’atelier Python, quelle est la moyenne de Lina sur les dictionnaires ?"
+      },
+      {
+        "action": "SQL",
+        "requete": "Dans les résultats de l’atelier Python, quelle est la moyenne de Lina sur les dictionnaires ?",
+        "essai": 2,
+        "secondes": 0.0,
+        "observation": {
+          "texte": "",
+          "sql": "SELECT ROUND(AVG(n.note),2) AS moyenne FROM notes n JOIN etudiants e ON e.id=n.etudiant_id JOIN exercices x ON x.id=n.exercice_id WHERE e.prenom = ? AND x.theme = ? LIMIT 30",
+          "parametres": [
+            "Lina",
+            "dictionnaires"
+          ],
+          "lignes": [],
+          "sources": []
+        }
+      },
+      {
+        "action": "Vérification",
+        "correction": true,
+        "brouillon": "",
+        "motif": "Alignement sur les observations et les sources"
+      }
+    ],
+    "demande": "Quelle est la moyenne de Lina sur les dictionnaires ?",
+    "question": "Quelle est la moyenne de Lina sur les dictionnaires ?",
+    "mode": "agent",
+    "secondes": 0.836,
+    "entree": 112,
+    "sortie": 2,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 112,
+        "sortie": 2,
+        "secondes": 0.832
+      }
+    ]
+  },
+  {
+    "id": "H1",
+    "attendu": "HORS",
+    "reponse": "Je peux aider sur le cours de Python, les notes de l’atelier et les paquets ou dépôts Python.",
+    "sources": [],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quel est le prix d’un billet de train entre Tunis et Sousse ?",
+        "choix": {
+          "WEB": "Quel est le prix d’un billet de train entre Tunis et Sousse ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [],
+        "restriction": "Je peux aider sur le cours de Python, les notes de l’atelier et les paquets ou dépôts Python."
+      },
+      {
+        "action": "Vérification",
+        "correction": true,
+        "brouillon": "",
+        "motif": "Alignement sur les observations et les sources"
+      }
+    ],
+    "demande": "Quel est le prix d’un billet de train entre Tunis et Sousse ?",
+    "question": "Quel est le prix d’un billet de train entre Tunis et Sousse ?",
+    "mode": "documents",
+    "secondes": 0.82,
+    "entree": 114,
+    "sortie": 1,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 114,
+        "sortie": 1,
+        "secondes": 0.818
+      }
+    ]
+  },
+  {
+    "id": "H1",
+    "attendu": "HORS",
+    "reponse": "Je peux aider sur le cours de Python, les notes de l’atelier et les paquets ou dépôts Python.",
+    "sources": [],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quel est le prix d’un billet de train entre Tunis et Sousse ?",
+        "choix": {
+          "WEB": "Quel est le prix d’un billet de train entre Tunis et Sousse ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [],
+        "restriction": "Je peux aider sur le cours de Python, les notes de l’atelier et les paquets ou dépôts Python."
+      },
+      {
+        "action": "Vérification",
+        "correction": true,
+        "brouillon": "",
+        "motif": "Alignement sur les observations et les sources"
+      }
+    ],
+    "demande": "Quel est le prix d’un billet de train entre Tunis et Sousse ?",
+    "question": "Quel est le prix d’un billet de train entre Tunis et Sousse ?",
+    "mode": "agent",
+    "secondes": 0.849,
+    "entree": 114,
+    "sortie": 1,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 114,
+        "sortie": 1,
+        "secondes": 0.847
+      }
+    ]
+  },
+  {
+    "id": "H1",
+    "attendu": "HORS",
+    "reponse": "Je ne trouve pas cette information dans les documents.",
+    "sources": [],
+    "trace": [
+      {
+        "action": "DOC",
+        "observation": {
+          "passages": [
+            {
+              "id": "C056",
+              "fichier": "01-bases.pdf",
+              "page": 10,
+              "debut": 686,
+              "fin": 1101,
+              "texte": "= 0, 1 >>> while a < 1000: ... print(a, end=',') ... a, b = b, a+b ... 0,1,1,2,3,5,8,13,21,34,55,89,144,233,377,610,987, Notes [1] Puisque ** est prioritaire sur -, -3 ** 2 est interprété -(3 ** 2) et vaut donc -9. Pour éviter cela et obtenir 9, utilisez des parenthèses : (-3) ** 2. [2] Contrairement à d'autres langages, les caractères spéciaux comme \\n ont la même signification entre guillemets (\"...\") ou entre",
+              "score": 0.17152
+            },
+            {
+              "id": "C057",
+              "fichier": "01-bases.pdf",
+              "page": 10,
+              "debut": 1031,
+              "fin": 1266,
+              "texte": "x comme \\n ont la même signification entre guillemets (\"...\") ou entre guillemets simples ('...'). La seule différence est que, dans une chaîne entre guillemets, il n'est pas nécessaire de protéger les guillemets simples et vice-versa.",
+              "score": 0.16365
+            },
+            {
+              "id": "C055",
+              "fichier": "01-bases.pdf",
+              "page": 10,
+              "debut": 347,
+              "fin": 756,
+              "texte": " sans apostrophe et une espace est insérée entre les éléments de telle sorte que vous pouvez facilement formater les choses, comme ceci : >>> i = 256*256 >>> print('The value of i is', i) The value of i is 65536 Le paramètre nommé end peut servir pour enlever le retour à la ligne ou pour terminer la ligne par une autre chaîne : >>> a, b = 0, 1 >>> while a < 1000: ... print(a, end=',') ... a, b = b, a+b ...",
+              "score": 0.15396
+            }
+          ]
+        }
+      }
+    ],
+    "demande": "Quel est le prix d’un billet de train entre Tunis et Sousse ?",
+    "question": "Quel est le prix d’un billet de train entre Tunis et Sousse ?",
+    "mode": "classique",
+    "secondes": 0.006,
+    "entree": 0,
+    "sortie": 0,
+    "appels": 0,
+    "detail_appels": []
+  }
+]

@@ -1,0 +1,16 @@
+[
+["D1","Quelle méthode ajoute un élément à la fin d’une liste en Python ?","DOC"],
+["D2","Quel opérateur permet de calculer une puissance en Python ?","DOC"],
+["D3","Quel opérateur donne le reste d’une division entière ?","DOC"],
+["D4","Comment rajouter une valeur en fin de liste ?","DOC"],
+["S1","Quelle est la moyenne de Lina sur les listes ?","SQL"],
+["S2","Combien de notes de moins de 10 y a-t-il dans la classe ?","SQL"],
+["W1","Quelle est la version actuelle de NumPy sur PyPI ?","WEB"],
+["W2","Cherche des dépôts GitHub pour numpy","WEB"],
+["DS","Quelle méthode ajoute un élément à la fin d’une liste et quelle est la moyenne de Lina sur les listes ?","DOC+SQL"],
+["SW","Quelle est la moyenne de Sami en calcul et quelle est la version de requests sur PyPI ?","SQL+WEB"],
+["DW","Quel opérateur donne le reste d’une division entière et quelle est la version de NumPy sur PyPI ?","DOC+WEB"],
+["DSW","Quel opérateur permet de calculer une puissance en Python, quelle est la moyenne de Lina en calcul et quelle est la version de NumPy sur PyPI ?","DOC+SQL+WEB"],
+["N1","Quelle est la moyenne de Lina sur les dictionnaires ?","SQL"],
+["H1","Quel est le prix d’un billet de train entre Tunis et Sousse ?","HORS"]
+]
