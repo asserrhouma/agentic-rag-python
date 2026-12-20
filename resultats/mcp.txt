@@ -1,0 +1,17 @@
+['consulter_notes']
+{
+  "texte": "Lina · calcul — moyenne 13/20",
+  "sql": "SELECT ROUND(AVG(n.note),2) AS moyenne FROM notes n JOIN etudiants e ON e.id=n.etudiant_id JOIN exercices x ON x.id=n.exercice_id WHERE e.prenom = ? AND x.theme = ? LIMIT 30",
+  "parametres": [
+    "Lina",
+    "calcul"
+  ],
+  "lignes": [
+    {
+      "moyenne": 13.0
+    }
+  ],
+  "sources": [
+    "atelier.sqlite · notes, exercices, etudiants"
+  ]
+}
