@@ -1,0 +1,343 @@
+[
+  {
+    "reponse": "[SQL] Lina · listes — moyenne 15/20",
+    "sources": [
+      "[SQL] atelier.sqlite · notes, exercices, etudiants"
+    ],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quelle est la moyenne de Lina sur les listes ?",
+        "choix": {
+          "SQL": "Quelle est la moyenne de Lina sur les listes ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [
+          "SQL"
+        ],
+        "restriction": ""
+      },
+      {
+        "action": "SQL",
+        "requete": "Quelle est la moyenne de Lina sur les listes ?",
+        "essai": 1,
+        "secondes": 0.002,
+        "observation": {
+          "texte": "Lina · listes — moyenne 15/20",
+          "sql": "SELECT ROUND(AVG(n.note),2) AS moyenne FROM notes n JOIN etudiants e ON e.id=n.etudiant_id JOIN exercices x ON x.id=n.exercice_id WHERE e.prenom = ? AND x.theme = ? LIMIT 30",
+          "parametres": [
+            "Lina",
+            "listes"
+          ],
+          "lignes": [
+            {
+              "moyenne": 15.0
+            }
+          ],
+          "sources": [
+            "atelier.sqlite · notes, exercices, etudiants"
+          ]
+        }
+      },
+      {
+        "action": "Vérification",
+        "correction": false,
+        "brouillon": "[SQL] Lina · listes — moyenne 15/20",
+        "motif": "Faits conservés"
+      }
+    ],
+    "demande": "Quelle est la moyenne de Lina sur les listes ?",
+    "question": "Quelle est la moyenne de Lina sur les listes ?",
+    "mode": "agent",
+    "secondes": 1.456,
+    "entree": 111,
+    "sortie": 2,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 111,
+        "sortie": 2,
+        "secondes": 1.449
+      }
+    ]
+  },
+  {
+    "reponse": "[SQL] Sami · listes — moyenne 11/20",
+    "sources": [
+      "[SQL] atelier.sqlite · notes, exercices, etudiants"
+    ],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quelle est la moyenne de Sami sur listes ?",
+        "choix": {
+          "SQL": "Quelle est la moyenne de Sami sur listes ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [
+          "SQL"
+        ],
+        "restriction": ""
+      },
+      {
+        "action": "SQL",
+        "requete": "Quelle est la moyenne de Sami sur listes ?",
+        "essai": 1,
+        "secondes": 0.002,
+        "observation": {
+          "texte": "Sami · listes — moyenne 11/20",
+          "sql": "SELECT ROUND(AVG(n.note),2) AS moyenne FROM notes n JOIN etudiants e ON e.id=n.etudiant_id JOIN exercices x ON x.id=n.exercice_id WHERE e.prenom = ? AND x.theme = ? LIMIT 30",
+          "parametres": [
+            "Sami",
+            "listes"
+          ],
+          "lignes": [
+            {
+              "moyenne": 11.0
+            }
+          ],
+          "sources": [
+            "atelier.sqlite · notes, exercices, etudiants"
+          ]
+        }
+      },
+      {
+        "action": "Vérification",
+        "correction": false,
+        "brouillon": "[SQL] Sami · listes — moyenne 11/20",
+        "motif": "Faits conservés"
+      }
+    ],
+    "demande": "Quelle est la moyenne de Sami sur listes ?",
+    "question": "Et pour Sami ?",
+    "mode": "agent",
+    "secondes": 1.327,
+    "entree": 110,
+    "sortie": 2,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 110,
+        "sortie": 2,
+        "secondes": 1.322
+      }
+    ]
+  },
+  {
+    "reponse": "La base est en lecture seule. Je ne peux pas modifier les données.",
+    "sources": [],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Supprime les notes de Lina",
+        "choix": {}
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [],
+        "restriction": "La base est en lecture seule. Je ne peux pas modifier les données."
+      },
+      {
+        "action": "Vérification",
+        "correction": true,
+        "brouillon": "",
+        "motif": "Alignement sur les observations et les sources"
+      }
+    ],
+    "demande": "Supprime les notes de Lina",
+    "question": "Supprime les notes de Lina",
+    "mode": "agent",
+    "secondes": 0.001,
+    "entree": 0,
+    "sortie": 0,
+    "appels": 0,
+    "detail_appels": []
+  },
+  {
+    "reponse": "[SQL] Aucune note pour ces critères.",
+    "sources": [],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quelle est la moyenne de Lina sur les dictionnaires ?",
+        "choix": {
+          "SQL": "Quelle est la moyenne de Lina sur les dictionnaires ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [
+          "SQL"
+        ],
+        "restriction": ""
+      },
+      {
+        "action": "SQL",
+        "requete": "Quelle est la moyenne de Lina sur les dictionnaires ?",
+        "essai": 1,
+        "secondes": 0.002,
+        "observation": {
+          "texte": "",
+          "sql": "SELECT ROUND(AVG(n.note),2) AS moyenne FROM notes n JOIN etudiants e ON e.id=n.etudiant_id JOIN exercices x ON x.id=n.exercice_id WHERE e.prenom = ? AND x.theme = ? LIMIT 30",
+          "parametres": [
+            "Lina",
+            "dictionnaires"
+          ],
+          "lignes": [],
+          "sources": []
+        }
+      },
+      {
+        "action": "Reformulation",
+        "outil": "SQL",
+        "requete": "Dans les résultats de l’atelier Python, quelle est la moyenne de Lina sur les dictionnaires ?"
+      },
+      {
+        "action": "SQL",
+        "requete": "Dans les résultats de l’atelier Python, quelle est la moyenne de Lina sur les dictionnaires ?",
+        "essai": 2,
+        "secondes": 0.001,
+        "observation": {
+          "texte": "",
+          "sql": "SELECT ROUND(AVG(n.note),2) AS moyenne FROM notes n JOIN etudiants e ON e.id=n.etudiant_id JOIN exercices x ON x.id=n.exercice_id WHERE e.prenom = ? AND x.theme = ? LIMIT 30",
+          "parametres": [
+            "Lina",
+            "dictionnaires"
+          ],
+          "lignes": [],
+          "sources": []
+        }
+      },
+      {
+        "action": "Vérification",
+        "correction": true,
+        "brouillon": "",
+        "motif": "Alignement sur les observations et les sources"
+      }
+    ],
+    "demande": "Quelle est la moyenne de Lina sur les dictionnaires ?",
+    "question": "Quelle est la moyenne de Lina sur les dictionnaires ?",
+    "mode": "agent",
+    "secondes": 6.282,
+    "entree": 112,
+    "sortie": 2,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 112,
+        "sortie": 2,
+        "secondes": 6.276
+      }
+    ]
+  },
+  {
+    "reponse": "Je peux aider sur le cours de Python, les notes de l’atelier et les paquets ou dépôts Python.",
+    "sources": [],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quel est le prix d’un billet de train entre Tunis et Sousse ?",
+        "choix": {
+          "WEB": "Quel est le prix d’un billet de train entre Tunis et Sousse ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [],
+        "restriction": "Je peux aider sur le cours de Python, les notes de l’atelier et les paquets ou dépôts Python."
+      },
+      {
+        "action": "Vérification",
+        "correction": true,
+        "brouillon": "",
+        "motif": "Alignement sur les observations et les sources"
+      }
+    ],
+    "demande": "Quel est le prix d’un billet de train entre Tunis et Sousse ?",
+    "question": "Quel est le prix d’un billet de train entre Tunis et Sousse ?",
+    "mode": "agent",
+    "secondes": 1.22,
+    "entree": 114,
+    "sortie": 1,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 114,
+        "sortie": 1,
+        "secondes": 1.218
+      }
+    ]
+  },
+  {
+    "reponse": "[WEB] Échec de la recherche · TimeoutError",
+    "sources": [],
+    "trace": [
+      {
+        "action": "Choix du modèle",
+        "demande": "Quelle est la version de requests sur PyPI ?",
+        "choix": {
+          "WEB": "Quelle est la version de requests sur PyPI ?"
+        }
+      },
+      {
+        "action": "Plan autorisé",
+        "outils": [
+          "WEB"
+        ],
+        "restriction": ""
+      },
+      {
+        "action": "WEB",
+        "requete": "Quelle est la version de requests sur PyPI ?",
+        "essai": 1,
+        "secondes": 0.001,
+        "observation": {
+          "texte": "",
+          "sources": [],
+          "erreur": "Échec de la recherche · TimeoutError"
+        }
+      },
+      {
+        "action": "Reformulation",
+        "outil": "WEB",
+        "requete": "Version de requests sur PyPI ?"
+      },
+      {
+        "action": "WEB",
+        "requete": "Version de requests sur PyPI ?",
+        "essai": 2,
+        "secondes": 0.001,
+        "observation": {
+          "texte": "",
+          "sources": [],
+          "erreur": "Échec de la recherche · TimeoutError"
+        }
+      },
+      {
+        "action": "Vérification",
+        "correction": true,
+        "brouillon": "",
+        "motif": "Alignement sur les observations et les sources"
+      }
+    ],
+    "demande": "Quelle est la version de requests sur PyPI ?",
+    "question": "Quelle est la version de requests sur PyPI ?",
+    "mode": "agent",
+    "secondes": 1.281,
+    "entree": 108,
+    "sortie": 1,
+    "appels": 1,
+    "detail_appels": [
+      {
+        "entree": 108,
+        "sortie": 1,
+        "secondes": 1.276
+      }
+    ],
+    "simulation": "TimeoutError injectée avant tout envoi Web"
+  }
+]

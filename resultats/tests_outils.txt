@@ -1,0 +1,11 @@
+test_absence (__main__.Outils.test_absence) ... ok
+test_ecriture_interdite (__main__.Outils.test_ecriture_interdite) ... ok
+test_groupes (__main__.Outils.test_groupes) ... ok
+test_moyenne (__main__.Outils.test_moyenne) ... ok
+test_seuil (__main__.Outils.test_seuil) ... ok
+test_web_simule (__main__.Outils.test_web_simule) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.004s
+
+OK
