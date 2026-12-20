@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mémo Python · Atelier</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f7f9;color:#172e45;font:15px/1.5 "DejaVu Sans",Arial,sans-serif}
+header{background:#102d41;color:white}
+header div,main{max-width:1140px;margin:auto;padding:19px 28px}
+header div,.row,form,.tags{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header b{font-size:20px;letter-spacing:-.7px}
+.logo{color:#8aead2;font-weight:bold;font-family:"DejaVu Sans Mono",monospace}
+header small{margin-left:auto;color:#d6e8ee}
+main{padding-top:26px}
+.grid{display:grid;grid-template-columns:1fr 285px;gap:20px}
+article,aside,section{min-width:0}
+section,aside{border:1px solid #dbe2e8;background:white;padding:20px 23px;margin-bottom:16px;border-radius:13px}
+h1{font-size:24px;letter-spacing:-.75px;margin:0}h2{font-size:17px;margin:0 0 8px}p{margin:5px 0 12px}
+button,textarea,select{font:inherit;border-radius:7px}
+button,select{cursor:pointer;padding:9px 12px;border:0}
+button{background:#126853;color:white;font-weight:bold}
+button:hover{filter:brightness(.9)}
+button:disabled{opacity:.5;cursor:wait}
+textarea{width:100%;resize:vertical;padding:12px;border:1px solid #becdd6;color:#163450;min-height:77px}
+select{font-size:13px;background:#ecf3f4;color:#183846;max-width:100%}
+form{margin-top:12px}form button{margin-left:auto}
+h3,.label{font-weight:bold;color:#146859;font-size:12px;letter-spacing:.6px;text-transform:uppercase;margin:0 0 8px}
+small,.sub{font-size:13px;color:#526b7d}
+#facts div{padding:10px 0;border-bottom:1px solid #edf1f5;white-space:pre-wrap;overflow-wrap:anywhere}
+#facts b,.pill{color:#116456;font-size:12px;padding:4px 7px;border-radius:5px;background:#e6f5ef;margin-right:9px}
+a{display:inline-block;color:#166283;text-decoration:underline;text-underline-offset:3px}
+#refs div{font-size:13px;overflow-wrap:anywhere;padding:3px 0}
+#clear{color:#206b58;padding:4px 7px;font-size:12px;background:#edf6f4;margin-left:auto}
+.item{color:#254559;padding:9px 0;text-align:left;display:block;width:100%;font-size:13px;background:white;border-top:1px solid #e7ebf0;border-radius:0;font-weight:400}
+.item:hover{color:#10634f}
+pre{font:12px/1.45 "DejaVu Sans Mono",monospace;white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f7fa;padding:12px}
+summary{cursor:pointer;padding:5px 0;font-size:14px;color:#17685b}
+#metrics{margin:15px 0 0;color:#496278;font-size:13px}
+#status{color:#126853;margin:7px 0 0}
+#answer{border-left:4px solid #23846d}
+hr{border:0;border-top:1px solid #e1e7ec;margin:17px 0}
+@media(max-width:800px){.grid{grid-template-columns:1fr}main,header div{padding:12px}section,aside{padding:16px}h1{font-size:21px}header small{margin-left:0}}
+</style>
+<header><div><b><span class="logo">&gt;_</span> Mémo Python</b><span> / Atelier</span><small>Asser Rhouma · Groupe 4</small></div></header>
+<main class="grid"><article>
+<section>
+<h1>Pose ta question sur Python</h1>
+<div class="sub">Cours, notes fictives de l’atelier et recherche sur PyPI ou GitHub</div>
+<form><textarea id="q" required minlength="2" maxlength="450" rows="2" aria-label="Question" placeholder="Quelle est la moyenne de Lina sur les listes ?"></textarea>
+<select aria-label="Mode" id="mode"><option value="agent">Agent · trois sources</option><option value="documents">Agent · PDF seuls</option><option value="classique">RAG classique</option></select>
+<button id="go">Rechercher</button></form><p id="status" role="status" hidden></p></section>
+<div id="result" hidden><section id="answer">
+<h3 id="kind">Réponse</h3><h2 id="question"></h2><div id="facts"></div>
+<p id="metrics"></p><hr><h3>Sources utilisées</h3><div id="refs"></div>
+</section><section><h2>Étapes de la recherche</h2><div id="steps"></div></section></div>
+</article><div>
+<aside><h2>Exemples</h2><div id="examples"></div><hr><h3>Notes de démonstration</h3><small>Lina, Sami, Ines et Yassine<br>Listes, calcul et exceptions<br>Deux exercices par thème</small></aside>
+<aside><div class="row"><h2>Historique</h2><button id="clear">Effacer</button></div><div id="past"></div></aside>
+</div></main>
+<script>
+const $=id=>document.getElementById(id)
+function el(tag,text,cls){const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;return e}
+const modes={agent:"Agent · trois sources",documents:"Agent · PDF seuls",classique:"RAG classique"}
+let past=JSON.parse(sessionStorage.getItem('atelier')||'[]')
+const samples=["Quelle méthode ajoute un élément à la fin d’une liste en Python ?","Quelle est la moyenne de Lina sur les listes ?","Et pour Sami ?","Quelle est la version de requests sur PyPI ?","Quel opérateur permet de calculer une puissance en Python, quelle est la moyenne de Lina en calcul et quelle est la version de NumPy sur PyPI ?"]
+for(let q of samples){let b=el('button',q,'item');b.onclick=()=>{$('q').value=q;$('q').focus()};$('examples').append(b)}
+function historyList(){
+  $('past').replaceChildren()
+  if(!past.length)$('past').append(el('small','Aucune question dans cette session.'))
+  for(let r of past){let b=el('button',r.question,'item');b.onclick=()=>render(r);$('past').append(b)}
+}
+function render(r){
+  $('result').hidden=false;$('kind').textContent=modes[r.mode];$('question').textContent=r.question
+  for(let id of ['facts','refs','steps'])$(id).replaceChildren()
+  for(let line of r.reponse.split('\n')){
+    let d=el('div',''),m=line.match(/^\[(SQL|DOC|WEB)\] (.*)/)
+    if(m)d.append(el('b',m[1]),m[2]);else d.textContent=line
+    $('facts').append(d)
+  }
+  $('metrics').textContent=r.secondes+' s   ·   '+r.appels+' appel(s) LLM   ·   '+r.entree+' tokens en entrée   ·   '+r.sortie+' en sortie'
+  for(let src of r.sources){
+    let d=el('div',''),pdf=src.match(/([\w-]+\.pdf) · p\. (\d+)/),u=src.match(/https:\/\/(?:pypi.org|github.com)\/\S+/)
+    if(pdf||u){let a=el('a',src);a.href=pdf?'/corpus/'+pdf[1]+'#page='+pdf[2]:u[0];a.target='_blank';a.rel='noopener';d.append(a)}
+    else d.textContent=src
+    $('refs').append(d)
+  }
+  if(!r.sources.length)$('refs').append(el('small','Aucune référence à afficher.'))
+  r.trace.forEach((t,i)=>{let d=el('details','');d.append(el('summary',(i+1)+' · '+t.action+(t.essai?' · essai '+t.essai:'')),el('pre',JSON.stringify(t,null,2)));$('steps').append(d)})
+}
+$('clear').onclick=()=>{past=[];sessionStorage.removeItem('atelier');$('result').hidden=true;$('q').value='';historyList()}
+document.querySelector('form').onsubmit=async e=>{
+  e.preventDefault()
+  const question=$('q').value.trim(),mode=$('mode').value
+  if(question.length<2||$('go').disabled)return
+  const precedente=past.find(r=>r.mode===mode)?.demande||''
+  $('status').textContent='Recherche en cours…';$('status').hidden=false;$('result').hidden=true;$('go').disabled=$('clear').disabled=true
+  try{
+    let res=await fetch('/question',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({mode,question,precedente})})
+    if(!res.ok)throw Error()
+    let r=await res.json();render(r);past.unshift(r);past=past.slice(0,15);historyList()
+    sessionStorage.setItem('atelier',JSON.stringify(past));$('status').hidden=true;$('q').value=''
+  }catch(e){$('status').textContent='La demande a échoué. Vérifie le serveur et réessaie.'}
+  finally{$('go').disabled=$('clear').disabled=false}
+}
+historyList()
+</script>
+</html>
