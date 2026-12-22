@@ -1,16 +1,16 @@
 ﻿groupe,mode,n,complets,partiels,secondes,entree,sortie,appels
-PDF,classique,4,4,0,2.508,1474,9,4
-PDF,documents,4,4,0,3.31,1920,13,8
-PDF,agent,4,4,0,3.506,1920,13,8
-SQL ou Web,classique,4,0,0,1.268,684,4,2
-SQL ou Web,documents,4,0,0,0.898,445,6,4
-SQL ou Web,agent,4,4,0,2.397,445,6,4
-Combinaisons,classique,4,0,3,2.278,1129,76,3
-Combinaisons,documents,4,0,3,2.958,2073,17,12
-Combinaisons,agent,4,4,0,7.684,2510,258,16
-Refus,classique,2,2,0,1.084,331,2,1
-Refus,documents,2,2,0,0.863,226,3,2
-Refus,agent,2,2,0,0.843,226,3,2
-Total,classique,14,6,3,1.885,3618,91,10
-Total,documents,14,6,3,2.171,4664,39,26
-Total,agent,14,14,0,4.003,5101,280,30
+PDF,classique,4,4,0,5.444,1474,9,4
+PDF,documents,4,4,0,7.883,1920,13,8
+PDF,agent,4,4,0,7.957,1920,13,8
+SQL ou Web,classique,4,0,0,2.945,684,4,2
+SQL ou Web,documents,4,0,0,2.087,445,6,4
+SQL ou Web,agent,4,4,0,4.767,445,6,4
+Combinaisons,classique,4,0,2,5.939,1129,76,3
+Combinaisons,documents,4,0,3,8.085,2073,17,12
+Combinaisons,agent,4,4,0,15.977,2510,258,16
+Refus,classique,2,2,0,2.824,331,2,1
+Refus,documents,2,2,0,1.958,226,3,2
+Refus,agent,2,2,0,1.708,226,3,2
+Total,classique,14,6,2,4.497,3618,91,10
+Total,documents,14,6,3,5.438,4664,39,26
+Total,agent,14,14,0,8.444,5101,280,30

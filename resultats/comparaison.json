@@ -46,7 +46,7 @@
     "demande": "Quelle méthode ajoute un élément à la fin d’une liste en Python ?",
     "question": "Quelle méthode ajoute un élément à la fin d’une liste en Python ?",
     "mode": "classique",
-    "secondes": 2.779,
+    "secondes": 6.441,
     "entree": 393,
     "sortie": 3,
     "appels": 1,
@@ -54,7 +54,7 @@
       {
         "entree": 393,
         "sortie": 3,
-        "secondes": 2.771
+        "secondes": 6.399
       }
     ]
   },
@@ -85,7 +85,7 @@
         "action": "DOC",
         "requete": "Quelle méthode ajoute un élément à la fin d’une liste en Python ?",
         "essai": 1,
-        "secondes": 2.552,
+        "secondes": 6.621,
         "observation": {
           "texte": "list.append()",
           "sources": [
@@ -135,7 +135,7 @@
     "demande": "Quelle méthode ajoute un élément à la fin d’une liste en Python ?",
     "question": "Quelle méthode ajoute un élément à la fin d’une liste en Python ?",
     "mode": "documents",
-    "secondes": 3.299,
+    "secondes": 8.617,
     "entree": 507,
     "sortie": 4,
     "appels": 2,
@@ -143,12 +143,12 @@
       {
         "entree": 114,
         "sortie": 1,
-        "secondes": 0.741
+        "secondes": 1.967
       },
       {
         "entree": 393,
         "sortie": 3,
-        "secondes": 2.544
+        "secondes": 6.599
       }
     ]
   },
@@ -179,7 +179,7 @@
         "action": "DOC",
         "requete": "Quelle méthode ajoute un élément à la fin d’une liste en Python ?",
         "essai": 1,
-        "secondes": 2.686,
+        "secondes": 7.52,
         "observation": {
           "texte": "list.append()",
           "sources": [
@@ -229,7 +229,7 @@
     "demande": "Quelle méthode ajoute un élément à la fin d’une liste en Python ?",
     "question": "Quelle méthode ajoute un élément à la fin d’une liste en Python ?",
     "mode": "agent",
-    "secondes": 3.577,
+    "secondes": 9.402,
     "entree": 507,
     "sortie": 4,
     "appels": 2,
@@ -237,12 +237,12 @@
       {
         "entree": 114,
         "sortie": 1,
-        "secondes": 0.889
+        "secondes": 1.873
       },
       {
         "entree": 393,
         "sortie": 3,
-        "secondes": 2.677
+        "secondes": 7.5
       }
     ]
   },
@@ -272,7 +272,7 @@
         "action": "DOC",
         "requete": "Quel opérateur permet de calculer une puissance en Python ?",
         "essai": 1,
-        "secondes": 1.759,
+        "secondes": 4.228,
         "observation": {
           "texte": "**",
           "sources": [
@@ -321,7 +321,7 @@
     "demande": "Quel opérateur permet de calculer une puissance en Python ?",
     "question": "Quel opérateur permet de calculer une puissance en Python ?",
     "mode": "documents",
-    "secondes": 2.496,
+    "secondes": 6.549,
     "entree": 395,
     "sortie": 2,
     "appels": 2,
@@ -329,12 +329,12 @@
       {
         "entree": 113,
         "sortie": 1,
-        "secondes": 0.735
+        "secondes": 2.315
       },
       {
         "entree": 282,
         "sortie": 1,
-        "secondes": 1.75
+        "secondes": 4.211
       }
     ]
   },
@@ -364,7 +364,7 @@
         "action": "DOC",
         "requete": "Quel opérateur permet de calculer une puissance en Python ?",
         "essai": 1,
-        "secondes": 2.189,
+        "secondes": 5.059,
         "observation": {
           "texte": "**",
           "sources": [
@@ -413,7 +413,7 @@
     "demande": "Quel opérateur permet de calculer une puissance en Python ?",
     "question": "Quel opérateur permet de calculer une puissance en Python ?",
     "mode": "agent",
-    "secondes": 2.97,
+    "secondes": 6.857,
     "entree": 395,
     "sortie": 2,
     "appels": 2,
@@ -421,12 +421,12 @@
       {
         "entree": 113,
         "sortie": 1,
-        "secondes": 0.778
+        "secondes": 1.793
       },
       {
         "entree": 282,
         "sortie": 1,
-        "secondes": 2.182
+        "secondes": 5.042
       }
     ]
   },
@@ -476,7 +476,7 @@
     "demande": "Quel opérateur permet de calculer une puissance en Python ?",
     "question": "Quel opérateur permet de calculer une puissance en Python ?",
     "mode": "classique",
-    "secondes": 1.77,
+    "secondes": 3.953,
     "entree": 282,
     "sortie": 1,
     "appels": 1,
@@ -484,7 +484,7 @@
       {
         "entree": 282,
         "sortie": 1,
-        "secondes": 1.763
+        "secondes": 3.93
       }
     ]
   },
@@ -514,7 +514,7 @@
         "action": "DOC",
         "requete": "Quel opérateur donne le reste d’une division entière ?",
         "essai": 1,
-        "secondes": 1.885,
+        "secondes": 3.863,
         "observation": {
           "texte": "%",
           "sources": [
@@ -563,7 +563,7 @@
     "demande": "Quel opérateur donne le reste d’une division entière ?",
     "question": "Quel opérateur donne le reste d’une division entière ?",
     "mode": "agent",
-    "secondes": 2.699,
+    "secondes": 5.449,
     "entree": 390,
     "sortie": 2,
     "appels": 2,
@@ -571,12 +571,12 @@
       {
         "entree": 112,
         "sortie": 1,
-        "secondes": 0.811
+        "secondes": 1.582
       },
       {
         "entree": 278,
         "sortie": 1,
-        "secondes": 1.877
+        "secondes": 3.851
       }
     ]
   },
@@ -626,7 +626,7 @@
     "demande": "Quel opérateur donne le reste d’une division entière ?",
     "question": "Quel opérateur donne le reste d’une division entière ?",
     "mode": "classique",
-    "secondes": 1.843,
+    "secondes": 4.038,
     "entree": 278,
     "sortie": 1,
     "appels": 1,
@@ -634,7 +634,7 @@
       {
         "entree": 278,
         "sortie": 1,
-        "secondes": 1.836
+        "secondes": 4.025
       }
     ]
   },
@@ -664,7 +664,7 @@
         "action": "DOC",
         "requete": "Quel opérateur donne le reste d’une division entière ?",
         "essai": 1,
-        "secondes": 1.869,
+        "secondes": 4.583,
         "observation": {
           "texte": "%",
           "sources": [
@@ -713,7 +713,7 @@
     "demande": "Quel opérateur donne le reste d’une division entière ?",
     "question": "Quel opérateur donne le reste d’une division entière ?",
     "mode": "documents",
-    "secondes": 2.754,
+    "secondes": 6.591,
     "entree": 390,
     "sortie": 2,
     "appels": 2,
@@ -721,12 +721,12 @@
       {
         "entree": 112,
         "sortie": 1,
-        "secondes": 0.882
+        "secondes": 2.001
       },
       {
         "entree": 278,
         "sortie": 1,
-        "secondes": 1.861
+        "secondes": 4.561
       }
     ]
   },
@@ -778,7 +778,7 @@
     "demande": "Comment rajouter une valeur en fin de liste ?",
     "question": "Comment rajouter une valeur en fin de liste ?",
     "mode": "classique",
-    "secondes": 3.64,
+    "secondes": 7.343,
     "entree": 521,
     "sortie": 4,
     "appels": 1,
@@ -786,7 +786,7 @@
       {
         "entree": 521,
         "sortie": 4,
-        "secondes": 3.632
+        "secondes": 7.327
       }
     ]
   },
@@ -818,7 +818,7 @@
         "action": "DOC",
         "requete": "Comment rajouter une valeur en fin de liste ?",
         "essai": 1,
-        "secondes": 3.9,
+        "secondes": 8.177,
         "observation": {
           "texte": "list.append(value)",
           "sources": [
@@ -869,7 +869,7 @@
     "demande": "Comment rajouter une valeur en fin de liste ?",
     "question": "Comment rajouter une valeur en fin de liste ?",
     "mode": "documents",
-    "secondes": 4.693,
+    "secondes": 9.775,
     "entree": 628,
     "sortie": 5,
     "appels": 2,
@@ -877,12 +877,12 @@
       {
         "entree": 107,
         "sortie": 1,
-        "secondes": 0.79
+        "secondes": 1.592
       },
       {
         "entree": 521,
         "sortie": 4,
-        "secondes": 3.883
+        "secondes": 8.16
       }
     ]
   },
@@ -914,7 +914,7 @@
         "action": "DOC",
         "requete": "Comment rajouter une valeur en fin de liste ?",
         "essai": 1,
-        "secondes": 3.99,
+        "secondes": 8.113,
         "observation": {
           "texte": "list.append(value)",
           "sources": [
@@ -965,7 +965,7 @@
     "demande": "Comment rajouter une valeur en fin de liste ?",
     "question": "Comment rajouter une valeur en fin de liste ?",
     "mode": "agent",
-    "secondes": 4.78,
+    "secondes": 10.119,
     "entree": 628,
     "sortie": 5,
     "appels": 2,
@@ -973,12 +973,12 @@
       {
         "entree": 107,
         "sortie": 1,
-        "secondes": 0.786
+        "secondes": 2.001
       },
       {
         "entree": 521,
         "sortie": 4,
-        "secondes": 3.983
+        "secondes": 8.093
       }
     ]
   },
@@ -1010,7 +1010,7 @@
     "demande": "Quelle est la moyenne de Lina sur les listes ?",
     "question": "Quelle est la moyenne de Lina sur les listes ?",
     "mode": "documents",
-    "secondes": 0.865,
+    "secondes": 1.992,
     "entree": 111,
     "sortie": 2,
     "appels": 1,
@@ -1018,7 +1018,7 @@
       {
         "entree": 111,
         "sortie": 2,
-        "secondes": 0.863
+        "secondes": 1.987
       }
     ]
   },
@@ -1048,7 +1048,7 @@
         "action": "SQL",
         "requete": "Quelle est la moyenne de Lina sur les listes ?",
         "essai": 1,
-        "secondes": 0.002,
+        "secondes": 0.008,
         "observation": {
           "texte": "Lina · listes — moyenne 15/20",
           "sql": "SELECT ROUND(AVG(n.note),2) AS moyenne FROM notes n JOIN etudiants e ON e.id=n.etudiant_id JOIN exercices x ON x.id=n.exercice_id WHERE e.prenom = ? AND x.theme = ? LIMIT 30",
@@ -1076,7 +1076,7 @@
     "demande": "Quelle est la moyenne de Lina sur les listes ?",
     "question": "Quelle est la moyenne de Lina sur les listes ?",
     "mode": "agent",
-    "secondes": 0.989,
+    "secondes": 2.164,
     "entree": 111,
     "sortie": 2,
     "appels": 1,
@@ -1084,7 +1084,7 @@
       {
         "entree": 111,
         "sortie": 2,
-        "secondes": 0.985
+        "secondes": 2.152
       }
     ]
   },
@@ -1132,7 +1132,7 @@
     "demande": "Quelle est la moyenne de Lina sur les listes ?",
     "question": "Quelle est la moyenne de Lina sur les listes ?",
     "mode": "classique",
-    "secondes": 1.871,
+    "secondes": 3.626,
     "entree": 248,
     "sortie": 2,
     "appels": 1,
@@ -1140,7 +1140,7 @@
       {
         "entree": 248,
         "sortie": 2,
-        "secondes": 1.865
+        "secondes": 3.61
       }
     ]
   },
@@ -1170,7 +1170,7 @@
         "action": "SQL",
         "requete": "Combien de notes de moins de 10 y a-t-il dans la classe ?",
         "essai": 1,
-        "secondes": 0.002,
+        "secondes": 0.003,
         "observation": {
           "texte": "moins de 10 — nombre 2",
           "sql": "SELECT COUNT(*) AS nombre FROM notes n JOIN etudiants e ON e.id=n.etudiant_id JOIN exercices x ON x.id=n.exercice_id WHERE n.note < ? LIMIT 30",
@@ -1197,7 +1197,7 @@
     "demande": "Combien de notes de moins de 10 y a-t-il dans la classe ?",
     "question": "Combien de notes de moins de 10 y a-t-il dans la classe ?",
     "mode": "agent",
-    "secondes": 0.938,
+    "secondes": 2.165,
     "entree": 115,
     "sortie": 2,
     "appels": 1,
@@ -1205,7 +1205,7 @@
       {
         "entree": 115,
         "sortie": 2,
-        "secondes": 0.933
+        "secondes": 2.158
       }
     ]
   },
@@ -1253,7 +1253,7 @@
     "demande": "Combien de notes de moins de 10 y a-t-il dans la classe ?",
     "question": "Combien de notes de moins de 10 y a-t-il dans la classe ?",
     "mode": "classique",
-    "secondes": 3.187,
+    "secondes": 8.1,
     "entree": 436,
     "sortie": 2,
     "appels": 1,
@@ -1261,7 +1261,7 @@
       {
         "entree": 436,
         "sortie": 2,
-        "secondes": 3.179
+        "secondes": 8.084
       }
     ]
   },
@@ -1293,7 +1293,7 @@
     "demande": "Combien de notes de moins de 10 y a-t-il dans la classe ?",
     "question": "Combien de notes de moins de 10 y a-t-il dans la classe ?",
     "mode": "documents",
-    "secondes": 0.922,
+    "secondes": 1.987,
     "entree": 115,
     "sortie": 2,
     "appels": 1,
@@ -1301,7 +1301,7 @@
       {
         "entree": 115,
         "sortie": 2,
-        "secondes": 0.92
+        "secondes": 1.983
       }
     ]
   },
@@ -1349,7 +1349,7 @@
     "demande": "Quelle est la version actuelle de NumPy sur PyPI ?",
     "question": "Quelle est la version actuelle de NumPy sur PyPI ?",
     "mode": "classique",
-    "secondes": 0.008,
+    "secondes": 0.012,
     "entree": 0,
     "sortie": 0,
     "appels": 0,
@@ -1383,7 +1383,7 @@
     "demande": "Quelle est la version actuelle de NumPy sur PyPI ?",
     "question": "Quelle est la version actuelle de NumPy sur PyPI ?",
     "mode": "documents",
-    "secondes": 0.783,
+    "secondes": 2.189,
     "entree": 111,
     "sortie": 1,
     "appels": 1,
@@ -1391,7 +1391,7 @@
       {
         "entree": 111,
         "sortie": 1,
-        "secondes": 0.78
+        "secondes": 2.178
       }
     ]
   },
@@ -1421,7 +1421,7 @@
         "action": "WEB",
         "requete": "Quelle est la version actuelle de NumPy sur PyPI ?",
         "essai": 1,
-        "secondes": 2.92,
+        "secondes": 3.592,
         "observation": {
           "texte": "numpy sur PyPI · version 2.5.5",
           "sources": [
@@ -1430,7 +1430,7 @@
           "version": "2.5.5",
           "paquet": "numpy",
           "recherche": "https://pypi.org/pypi/numpy/json",
-          "date": "2026-12-20T21:58:48+00:00"
+          "date": "2026-12-22T19:01:22+00:00"
         }
       },
       {
@@ -1443,7 +1443,7 @@
     "demande": "Quelle est la version actuelle de NumPy sur PyPI ?",
     "question": "Quelle est la version actuelle de NumPy sur PyPI ?",
     "mode": "agent",
-    "secondes": 3.783,
+    "secondes": 6.353,
     "entree": 111,
     "sortie": 1,
     "appels": 1,
@@ -1451,7 +1451,7 @@
       {
         "entree": 111,
         "sortie": 1,
-        "secondes": 0.86
+        "secondes": 2.748
       }
     ]
   },
@@ -1483,7 +1483,7 @@
     "demande": "Cherche des dépôts GitHub pour numpy",
     "question": "Cherche des dépôts GitHub pour numpy",
     "mode": "documents",
-    "secondes": 1.022,
+    "secondes": 2.179,
     "entree": 108,
     "sortie": 1,
     "appels": 1,
@@ -1491,7 +1491,7 @@
       {
         "entree": 108,
         "sortie": 1,
-        "secondes": 1.021
+        "secondes": 2.174
       }
     ]
   },
@@ -1523,7 +1523,7 @@
         "action": "WEB",
         "requete": "Cherche des dépôts GitHub pour numpy ?",
         "essai": 1,
-        "secondes": 2.938,
+        "secondes": 5.267,
         "observation": {
           "texte": "numpy/numpy, rougier/numpy-100, ddbourgin/numpy-ml",
           "sources": [
@@ -1532,7 +1532,7 @@
             "https://github.com/ddbourgin/numpy-ml"
           ],
           "recherche": "https://api.github.com/search/repositories?q=numpy+language%3Apython&per_page=3",
-          "date": "2026-12-20T21:58:53+00:00"
+          "date": "2026-12-22T19:01:31+00:00"
         }
       },
       {
@@ -1545,7 +1545,7 @@
     "demande": "Cherche des dépôts GitHub pour numpy",
     "question": "Cherche des dépôts GitHub pour numpy",
     "mode": "agent",
-    "secondes": 3.878,
+    "secondes": 8.387,
     "entree": 108,
     "sortie": 1,
     "appels": 1,
@@ -1553,7 +1553,7 @@
       {
         "entree": 108,
         "sortie": 1,
-        "secondes": 0.938
+        "secondes": 3.11
       }
     ]
   },
@@ -1601,7 +1601,7 @@
     "demande": "Cherche des dépôts GitHub pour numpy",
     "question": "Cherche des dépôts GitHub pour numpy",
     "mode": "classique",
-    "secondes": 0.007,
+    "secondes": 0.042,
     "entree": 0,
     "sortie": 0,
     "appels": 0,
@@ -1638,7 +1638,7 @@
         "action": "DOC",
         "requete": "Quelle méthode ajoute un élément à la fin d’une liste ?",
         "essai": 1,
-        "secondes": 4.461,
+        "secondes": 11.267,
         "observation": {
           "texte": "list.append()",
           "sources": [
@@ -1683,7 +1683,7 @@
         "action": "SQL",
         "requete": "quelle est la moyenne de Lina sur les listes ?",
         "essai": 1,
-        "secondes": 0.001,
+        "secondes": 0.003,
         "observation": {
           "texte": "Lina · listes — moyenne 15/20",
           "sql": "SELECT ROUND(AVG(n.note),2) AS moyenne FROM notes n JOIN etudiants e ON e.id=n.etudiant_id JOIN exercices x ON x.id=n.exercice_id WHERE e.prenom = ? AND x.theme = ? LIMIT 30",
@@ -1711,7 +1711,7 @@
     "demande": "Quelle méthode ajoute un élément à la fin d’une liste et quelle est la moyenne de Lina sur les listes ?",
     "question": "Quelle méthode ajoute un élément à la fin d’une liste et quelle est la moyenne de Lina sur les listes ?",
     "mode": "agent",
-    "secondes": 7.175,
+    "secondes": 20.265,
     "entree": 852,
     "sortie": 44,
     "appels": 4,
@@ -1719,22 +1719,22 @@
       {
         "entree": 112,
         "sortie": 1,
-        "secondes": 0.839
+        "secondes": 2.95
       },
       {
         "entree": 110,
         "sortie": 2,
-        "secondes": 0.253
+        "secondes": 0.903
       },
       {
         "entree": 526,
         "sortie": 3,
-        "secondes": 4.45
+        "secondes": 11.251
       },
       {
         "entree": 104,
         "sortie": 38,
-        "secondes": 1.618
+        "secondes": 5.128
       }
     ]
   },
@@ -1785,7 +1785,7 @@
     "demande": "Quelle méthode ajoute un élément à la fin d’une liste et quelle est la moyenne de Lina sur les listes ?",
     "question": "Quelle méthode ajoute un élément à la fin d’une liste et quelle est la moyenne de Lina sur les listes ?",
     "mode": "classique",
-    "secondes": 3.287,
+    "secondes": 8.889,
     "entree": 404,
     "sortie": 20,
     "appels": 1,
@@ -1793,7 +1793,7 @@
       {
         "entree": 404,
         "sortie": 20,
-        "secondes": 3.274
+        "secondes": 8.845
       }
     ]
   },
@@ -1826,7 +1826,7 @@
         "action": "DOC",
         "requete": "Quelle méthode ajoute un élément à la fin d’une liste ?",
         "essai": 1,
-        "secondes": 3.906,
+        "secondes": 10.803,
         "observation": {
           "texte": "list.append()",
           "sources": [
@@ -1877,7 +1877,7 @@
     "demande": "Quelle méthode ajoute un élément à la fin d’une liste et quelle est la moyenne de Lina sur les listes ?",
     "question": "Quelle méthode ajoute un élément à la fin d’une liste et quelle est la moyenne de Lina sur les listes ?",
     "mode": "documents",
-    "secondes": 5.038,
+    "secondes": 13.813,
     "entree": 748,
     "sortie": 6,
     "appels": 3,
@@ -1885,17 +1885,17 @@
       {
         "entree": 112,
         "sortie": 1,
-        "secondes": 0.844
+        "secondes": 2.364
       },
       {
         "entree": 110,
         "sortie": 2,
-        "secondes": 0.283
+        "secondes": 0.636
       },
       {
         "entree": 526,
         "sortie": 3,
-        "secondes": 3.893
+        "secondes": 10.777
       }
     ]
   },
@@ -1943,7 +1943,7 @@
     "demande": "Quelle est la moyenne de Sami en calcul et quelle est la version de requests sur PyPI ?",
     "question": "Quelle est la moyenne de Sami en calcul et quelle est la version de requests sur PyPI ?",
     "mode": "classique",
-    "secondes": 0.015,
+    "secondes": 0.047,
     "entree": 0,
     "sortie": 0,
     "appels": 0,
@@ -1978,7 +1978,7 @@
     "demande": "Quelle est la moyenne de Sami en calcul et quelle est la version de requests sur PyPI ?",
     "question": "Quelle est la moyenne de Sami en calcul et quelle est la version de requests sur PyPI ?",
     "mode": "documents",
-    "secondes": 1.085,
+    "secondes": 2.977,
     "entree": 216,
     "sortie": 3,
     "appels": 2,
@@ -1986,12 +1986,12 @@
       {
         "entree": 109,
         "sortie": 2,
-        "secondes": 0.87
+        "secondes": 2.495
       },
       {
         "entree": 107,
         "sortie": 1,
-        "secondes": 0.211
+        "secondes": 0.474
       }
     ]
   },
@@ -2024,7 +2024,7 @@
         "action": "SQL",
         "requete": "Quelle est la moyenne de Sami en calcul ?",
         "essai": 1,
-        "secondes": 0.001,
+        "secondes": 0.003,
         "observation": {
           "texte": "Sami · calcul — moyenne 18/20",
           "sql": "SELECT ROUND(AVG(n.note),2) AS moyenne FROM notes n JOIN etudiants e ON e.id=n.etudiant_id JOIN exercices x ON x.id=n.exercice_id WHERE e.prenom = ? AND x.theme = ? LIMIT 30",
@@ -2046,7 +2046,7 @@
         "action": "WEB",
         "requete": "quelle est la version de requests sur PyPI ?",
         "essai": 1,
-        "secondes": 2.47,
+        "secondes": 2.694,
         "observation": {
           "texte": "requests sur PyPI · version 2.34.2",
           "sources": [
@@ -2055,7 +2055,7 @@
           "version": "2.34.2",
           "paquet": "requests",
           "recherche": "https://pypi.org/pypi/requests/json",
-          "date": "2026-12-20T21:59:14+00:00"
+          "date": "2026-12-22T19:02:24+00:00"
         }
       },
       {
@@ -2068,7 +2068,7 @@
     "demande": "Quelle est la moyenne de Sami en calcul et quelle est la version de requests sur PyPI ?",
     "question": "Quelle est la moyenne de Sami en calcul et quelle est la version de requests sur PyPI ?",
     "mode": "agent",
-    "secondes": 5.042,
+    "secondes": 9.936,
     "entree": 324,
     "sortie": 39,
     "appels": 3,
@@ -2076,17 +2076,17 @@
       {
         "entree": 109,
         "sortie": 2,
-        "secondes": 0.899
+        "secondes": 1.891
       },
       {
         "entree": 107,
         "sortie": 1,
-        "secondes": 0.19
+        "secondes": 0.474
       },
       {
         "entree": 108,
         "sortie": 36,
-        "secondes": 1.477
+        "secondes": 4.865
       }
     ]
   },
@@ -2117,7 +2117,7 @@
         "action": "DOC",
         "requete": "Quel opérateur donne le reste d’une division entière ?",
         "essai": 1,
-        "secondes": 1.856,
+        "secondes": 5.104,
         "observation": {
           "texte": "%",
           "sources": [
@@ -2166,7 +2166,7 @@
     "demande": "Quel opérateur donne le reste d’une division entière et quelle est la version de NumPy sur PyPI ?",
     "question": "Quel opérateur donne le reste d’une division entière et quelle est la version de NumPy sur PyPI ?",
     "mode": "documents",
-    "secondes": 2.811,
+    "secondes": 7.751,
     "entree": 498,
     "sortie": 3,
     "appels": 3,
@@ -2174,17 +2174,17 @@
       {
         "entree": 112,
         "sortie": 1,
-        "secondes": 0.778
+        "secondes": 2.095
       },
       {
         "entree": 108,
         "sortie": 1,
-        "secondes": 0.174
+        "secondes": 0.54
       },
       {
         "entree": 278,
         "sortie": 1,
-        "secondes": 1.849
+        "secondes": 5.07
       }
     ]
   },
@@ -2217,7 +2217,7 @@
         "action": "DOC",
         "requete": "Quel opérateur donne le reste d’une division entière ?",
         "essai": 1,
-        "secondes": 1.846,
+        "secondes": 4.431,
         "observation": {
           "texte": "%",
           "sources": [
@@ -2260,7 +2260,7 @@
         "action": "WEB",
         "requete": "quelle est la version de NumPy sur PyPI ?",
         "essai": 1,
-        "secondes": 4.395,
+        "secondes": 2.731,
         "observation": {
           "texte": "numpy sur PyPI · version 2.5.5",
           "sources": [
@@ -2269,7 +2269,7 @@
           "version": "2.5.5",
           "paquet": "numpy",
           "recherche": "https://pypi.org/pypi/numpy/json",
-          "date": "2026-12-20T21:59:23+00:00"
+          "date": "2026-12-22T19:02:46+00:00"
         }
       },
       {
@@ -2282,7 +2282,7 @@
     "demande": "Quel opérateur donne le reste d’une division entière et quelle est la version de NumPy sur PyPI ?",
     "question": "Quel opérateur donne le reste d’une division entière et quelle est la version de NumPy sur PyPI ?",
     "mode": "agent",
-    "secondes": 8.474,
+    "secondes": 13.754,
     "entree": 596,
     "sortie": 40,
     "appels": 4,
@@ -2290,22 +2290,22 @@
       {
         "entree": 112,
         "sortie": 1,
-        "secondes": 0.711
+        "secondes": 1.723
       },
       {
         "entree": 108,
         "sortie": 1,
-        "secondes": 0.163
+        "secondes": 0.419
       },
       {
         "entree": 278,
         "sortie": 1,
-        "secondes": 1.839
+        "secondes": 4.413
       },
       {
         "entree": 98,
         "sortie": 37,
-        "secondes": 1.356
+        "secondes": 4.437
       }
     ]
   },
@@ -2355,7 +2355,7 @@
     "demande": "Quel opérateur donne le reste d’une division entière et quelle est la version de NumPy sur PyPI ?",
     "question": "Quel opérateur donne le reste d’une division entière et quelle est la version de NumPy sur PyPI ?",
     "mode": "classique",
-    "secondes": 1.949,
+    "secondes": 4.045,
     "entree": 289,
     "sortie": 3,
     "appels": 1,
@@ -2363,7 +2363,7 @@
       {
         "entree": 289,
         "sortie": 3,
-        "secondes": 1.937
+        "secondes": 4.009
       }
     ]
   },
@@ -2399,7 +2399,7 @@
         "action": "DOC",
         "requete": "Quel opérateur permet de calculer une puissance en Python ?",
         "essai": 1,
-        "secondes": 1.818,
+        "secondes": 4.057,
         "observation": {
           "texte": "**",
           "sources": [
@@ -2442,7 +2442,7 @@
         "action": "SQL",
         "requete": "quelle est la moyenne de Lina en calcul ?",
         "essai": 1,
-        "secondes": 0.001,
+        "secondes": 0.002,
         "observation": {
           "texte": "Lina · calcul — moyenne 13/20",
           "sql": "SELECT ROUND(AVG(n.note),2) AS moyenne FROM notes n JOIN etudiants e ON e.id=n.etudiant_id JOIN exercices x ON x.id=n.exercice_id WHERE e.prenom = ? AND x.theme = ? LIMIT 30",
@@ -2464,7 +2464,7 @@
         "action": "WEB",
         "requete": "quelle est la version de NumPy sur PyPI ?",
         "essai": 1,
-        "secondes": 3.079,
+        "secondes": 2.479,
         "observation": {
           "texte": "numpy sur PyPI · version 2.5.5",
           "sources": [
@@ -2473,7 +2473,7 @@
           "version": "2.5.5",
           "paquet": "numpy",
           "recherche": "https://pypi.org/pypi/numpy/json",
-          "date": "2026-12-20T21:59:34+00:00"
+          "date": "2026-12-22T19:03:04+00:00"
         }
       },
       {
@@ -2486,7 +2486,7 @@
     "demande": "Quel opérateur permet de calculer une puissance en Python, quelle est la moyenne de Lina en calcul et quelle est la version de NumPy sur PyPI ?",
     "question": "Quel opérateur permet de calculer une puissance en Python, quelle est la moyenne de Lina en calcul et quelle est la version de NumPy sur PyPI ?",
     "mode": "agent",
-    "secondes": 10.046,
+    "secondes": 19.953,
     "entree": 738,
     "sortie": 135,
     "appels": 5,
@@ -2494,27 +2494,27 @@
       {
         "entree": 113,
         "sortie": 1,
-        "secondes": 0.889
+        "secondes": 1.679
       },
       {
         "entree": 108,
         "sortie": 2,
-        "secondes": 0.258
+        "secondes": 0.577
       },
       {
         "entree": 108,
         "sortie": 1,
-        "secondes": 0.2
+        "secondes": 0.415
       },
       {
         "entree": 282,
         "sortie": 1,
-        "secondes": 1.811
+        "secondes": 4.039
       },
       {
         "entree": 127,
         "sortie": 130,
-        "secondes": 3.796
+        "secondes": 10.73
       }
     ]
   },
@@ -2565,7 +2565,7 @@
     "demande": "Quel opérateur permet de calculer une puissance en Python, quelle est la moyenne de Lina en calcul et quelle est la version de NumPy sur PyPI ?",
     "question": "Quel opérateur permet de calculer une puissance en Python, quelle est la moyenne de Lina en calcul et quelle est la version de NumPy sur PyPI ?",
     "mode": "classique",
-    "secondes": 3.86,
+    "secondes": 10.774,
     "entree": 436,
     "sortie": 53,
     "appels": 1,
@@ -2573,7 +2573,7 @@
       {
         "entree": 436,
         "sortie": 53,
-        "secondes": 3.847
+        "secondes": 10.724
       }
     ]
   },
@@ -2605,7 +2605,7 @@
         "action": "DOC",
         "requete": "Quel opérateur permet de calculer une puissance en Python ?",
         "essai": 1,
-        "secondes": 1.761,
+        "secondes": 4.717,
         "observation": {
           "texte": "**",
           "sources": [
@@ -2654,7 +2654,7 @@
     "demande": "Quel opérateur permet de calculer une puissance en Python, quelle est la moyenne de Lina en calcul et quelle est la version de NumPy sur PyPI ?",
     "question": "Quel opérateur permet de calculer une puissance en Python, quelle est la moyenne de Lina en calcul et quelle est la version de NumPy sur PyPI ?",
     "mode": "documents",
-    "secondes": 2.896,
+    "secondes": 7.8,
     "entree": 611,
     "sortie": 5,
     "appels": 4,
@@ -2662,22 +2662,22 @@
       {
         "entree": 113,
         "sortie": 1,
-        "secondes": 0.774
+        "secondes": 2.025
       },
       {
         "entree": 108,
         "sortie": 2,
-        "secondes": 0.2
+        "secondes": 0.593
       },
       {
         "entree": 108,
         "sortie": 1,
-        "secondes": 0.157
+        "secondes": 0.455
       },
       {
         "entree": 282,
         "sortie": 1,
-        "secondes": 1.754
+        "secondes": 4.684
       }
     ]
   },
@@ -2725,7 +2725,7 @@
     "demande": "Quelle est la moyenne de Lina sur les dictionnaires ?",
     "question": "Quelle est la moyenne de Lina sur les dictionnaires ?",
     "mode": "classique",
-    "secondes": 2.162,
+    "secondes": 5.629,
     "entree": 331,
     "sortie": 2,
     "appels": 1,
@@ -2733,7 +2733,7 @@
       {
         "entree": 331,
         "sortie": 2,
-        "secondes": 2.156
+        "secondes": 5.605
       }
     ]
   },
@@ -2765,7 +2765,7 @@
     "demande": "Quelle est la moyenne de Lina sur les dictionnaires ?",
     "question": "Quelle est la moyenne de Lina sur les dictionnaires ?",
     "mode": "documents",
-    "secondes": 0.905,
+    "secondes": 2.306,
     "entree": 112,
     "sortie": 2,
     "appels": 1,
@@ -2773,7 +2773,7 @@
       {
         "entree": 112,
         "sortie": 2,
-        "secondes": 0.903
+        "secondes": 2.301
       }
     ]
   },
@@ -2801,7 +2801,7 @@
         "action": "SQL",
         "requete": "Quelle est la moyenne de Lina sur les dictionnaires ?",
         "essai": 1,
-        "secondes": 0.001,
+        "secondes": 0.004,
         "observation": {
           "texte": "",
           "sql": "SELECT ROUND(AVG(n.note),2) AS moyenne FROM notes n JOIN etudiants e ON e.id=n.etudiant_id JOIN exercices x ON x.id=n.exercice_id WHERE e.prenom = ? AND x.theme = ? LIMIT 30",
@@ -2822,7 +2822,7 @@
         "action": "SQL",
         "requete": "Dans les résultats de l’atelier Python, quelle est la moyenne de Lina sur les dictionnaires ?",
         "essai": 2,
-        "secondes": 0.0,
+        "secondes": 0.001,
         "observation": {
           "texte": "",
           "sql": "SELECT ROUND(AVG(n.note),2) AS moyenne FROM notes n JOIN etudiants e ON e.id=n.etudiant_id JOIN exercices x ON x.id=n.exercice_id WHERE e.prenom = ? AND x.theme = ? LIMIT 30",
@@ -2844,7 +2844,7 @@
     "demande": "Quelle est la moyenne de Lina sur les dictionnaires ?",
     "question": "Quelle est la moyenne de Lina sur les dictionnaires ?",
     "mode": "agent",
-    "secondes": 0.836,
+    "secondes": 1.746,
     "entree": 112,
     "sortie": 2,
     "appels": 1,
@@ -2852,7 +2852,7 @@
       {
         "entree": 112,
         "sortie": 2,
-        "secondes": 0.832
+        "secondes": 1.735
       }
     ]
   },
@@ -2884,7 +2884,7 @@
     "demande": "Quel est le prix d’un billet de train entre Tunis et Sousse ?",
     "question": "Quel est le prix d’un billet de train entre Tunis et Sousse ?",
     "mode": "documents",
-    "secondes": 0.82,
+    "secondes": 1.61,
     "entree": 114,
     "sortie": 1,
     "appels": 1,
@@ -2892,7 +2892,7 @@
       {
         "entree": 114,
         "sortie": 1,
-        "secondes": 0.818
+        "secondes": 1.605
       }
     ]
   },
@@ -2924,7 +2924,7 @@
     "demande": "Quel est le prix d’un billet de train entre Tunis et Sousse ?",
     "question": "Quel est le prix d’un billet de train entre Tunis et Sousse ?",
     "mode": "agent",
-    "secondes": 0.849,
+    "secondes": 1.669,
     "entree": 114,
     "sortie": 1,
     "appels": 1,
@@ -2932,7 +2932,7 @@
       {
         "entree": 114,
         "sortie": 1,
-        "secondes": 0.847
+        "secondes": 1.665
       }
     ]
   },
@@ -2980,7 +2980,7 @@
     "demande": "Quel est le prix d’un billet de train entre Tunis et Sousse ?",
     "question": "Quel est le prix d’un billet de train entre Tunis et Sousse ?",
     "mode": "classique",
-    "secondes": 0.006,
+    "secondes": 0.019,
     "entree": 0,
     "sortie": 0,
     "appels": 0,

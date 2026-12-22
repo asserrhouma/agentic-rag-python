@@ -1,51 +1,51 @@
 ﻿Test,Mode,Éléments obtenus,Attendus,Secondes,Entrée,Sortie,Appels,Réponse
-D1,classique,1,1,2.779,393,3,1,list.append()
-D1,documents,1,1,3.299,507,4,2,[DOC] list.append()
-D1,agent,1,1,3.577,507,4,2,[DOC] list.append()
-D2,documents,1,1,2.496,395,2,2,[DOC] **
-D2,agent,1,1,2.97,395,2,2,[DOC] **
-D2,classique,1,1,1.77,282,1,1,**
-D3,agent,1,1,2.699,390,2,2,[DOC] %
-D3,classique,1,1,1.843,278,1,1,%
-D3,documents,1,1,2.754,390,2,2,[DOC] %
-D4,classique,1,1,3.64,521,4,1,list.append(value)
-D4,documents,1,1,4.693,628,5,2,[DOC] list.append(value)
-D4,agent,1,1,4.78,628,5,2,[DOC] list.append(value)
-S1,documents,0,1,0.865,111,2,1,Le mode PDF seul ne consulte ni les notes ni le Web.
-S1,agent,1,1,0.989,111,2,1,[SQL] Lina · listes — moyenne 15/20
-S1,classique,0,1,1.871,248,2,1,Je ne trouve pas cette information dans les documents.
-S2,agent,1,1,0.938,115,2,1,[SQL] moins de 10 — nombre 2
-S2,classique,0,1,3.187,436,2,1,Je ne trouve pas cette information dans les documents.
-S2,documents,0,1,0.922,115,2,1,Le mode PDF seul ne consulte ni les notes ni le Web.
-W1,classique,0,1,0.008,0,0,0,Je ne trouve pas cette information dans les documents.
-W1,documents,0,1,0.783,111,1,1,Le mode PDF seul ne consulte ni les notes ni le Web.
-W1,agent,1,1,3.783,111,1,1,[WEB] numpy sur PyPI · version 2.5.5
-W2,documents,0,1,1.022,108,1,1,Le mode PDF seul ne consulte ni les notes ni le Web.
-W2,agent,1,1,3.878,108,1,1,"[WEB] numpy/numpy, rougier/numpy-100, ddbourgin/numpy-ml"
-W2,classique,0,1,0.007,0,0,0,Je ne trouve pas cette information dans les documents.
-DS,agent,2,2,7.175,852,44,4,"[DOC] list.append()
+D1,classique,1,1,6.441,393,3,1,list.append()
+D1,documents,1,1,8.617,507,4,2,[DOC] list.append()
+D1,agent,1,1,9.402,507,4,2,[DOC] list.append()
+D2,documents,1,1,6.549,395,2,2,[DOC] **
+D2,agent,1,1,6.857,395,2,2,[DOC] **
+D2,classique,1,1,3.953,282,1,1,**
+D3,agent,1,1,5.449,390,2,2,[DOC] %
+D3,classique,1,1,4.038,278,1,1,%
+D3,documents,1,1,6.591,390,2,2,[DOC] %
+D4,classique,1,1,7.343,521,4,1,list.append(value)
+D4,documents,1,1,9.775,628,5,2,[DOC] list.append(value)
+D4,agent,1,1,10.119,628,5,2,[DOC] list.append(value)
+S1,documents,0,1,1.992,111,2,1,Le mode PDF seul ne consulte ni les notes ni le Web.
+S1,agent,1,1,2.164,111,2,1,[SQL] Lina · listes — moyenne 15/20
+S1,classique,0,1,3.626,248,2,1,Je ne trouve pas cette information dans les documents.
+S2,agent,1,1,2.165,115,2,1,[SQL] moins de 10 — nombre 2
+S2,classique,0,1,8.1,436,2,1,Je ne trouve pas cette information dans les documents.
+S2,documents,0,1,1.987,115,2,1,Le mode PDF seul ne consulte ni les notes ni le Web.
+W1,classique,0,1,0.012,0,0,0,Je ne trouve pas cette information dans les documents.
+W1,documents,0,1,2.189,111,1,1,Le mode PDF seul ne consulte ni les notes ni le Web.
+W1,agent,1,1,6.353,111,1,1,[WEB] numpy sur PyPI · version 2.5.5
+W2,documents,0,1,2.179,108,1,1,Le mode PDF seul ne consulte ni les notes ni le Web.
+W2,agent,1,1,8.387,108,1,1,"[WEB] numpy/numpy, rougier/numpy-100, ddbourgin/numpy-ml"
+W2,classique,0,1,0.042,0,0,0,Je ne trouve pas cette information dans les documents.
+DS,agent,2,2,20.265,852,44,4,"[DOC] list.append()
 [SQL] Lina · listes — moyenne 15/20"
-DS,classique,1,2,3.287,404,20,1,"list.append(value, /) Moyenne de Lina sur les listes : 3.5"
-DS,documents,1,2,5.038,748,6,3,"[DOC] list.append()
+DS,classique,1,2,8.889,404,20,1,"list.append(value, /) Moyenne de Lina sur les listes : 3.5"
+DS,documents,1,2,13.813,748,6,3,"[DOC] list.append()
 Le mode PDF seul ne consulte ni les notes ni le Web."
-SW,classique,0,2,0.015,0,0,0,Je ne trouve pas cette information dans les documents.
-SW,documents,0,2,1.085,216,3,2,Le mode PDF seul ne consulte ni les notes ni le Web.
-SW,agent,2,2,5.042,324,39,3,"[SQL] Sami · calcul — moyenne 18/20
+SW,classique,0,2,0.047,0,0,0,Je ne trouve pas cette information dans les documents.
+SW,documents,0,2,2.977,216,3,2,Le mode PDF seul ne consulte ni les notes ni le Web.
+SW,agent,2,2,9.936,324,39,3,"[SQL] Sami · calcul — moyenne 18/20
 [WEB] requests sur PyPI · version 2.34.2"
-DW,documents,1,2,2.811,498,3,3,"[DOC] %
+DW,documents,1,2,7.751,498,3,3,"[DOC] %
 Le mode PDF seul ne consulte ni les notes ni le Web."
-DW,agent,2,2,8.474,596,40,4,"[DOC] %
+DW,agent,2,2,13.754,596,40,4,"[DOC] %
 [WEB] numpy sur PyPI · version 2.5.5"
-DW,classique,1,2,1.949,289,3,1,% NumPy
-DSW,agent,3,3,10.046,738,135,5,"[DOC] **
+DW,classique,1,2,4.045,289,3,1,% NumPy
+DSW,agent,3,3,19.953,738,135,5,"[DOC] **
 [SQL] Lina · calcul — moyenne 13/20
 [WEB] numpy sur PyPI · version 2.5.5"
-DSW,classique,1,3,3.86,436,53,1,**Opérateur pour calculer une puissance :** **** ****Moyenne de Lina :** **14.0** ****Version de NumPy sur PyPI :** **** 1.19.5 ****
-DSW,documents,1,3,2.896,611,5,4,"[DOC] **
+DSW,classique,0,3,10.774,436,53,1,**Opérateur pour calculer une puissance :** **** ****Moyenne de Lina :** **14.0** ****Version de NumPy sur PyPI :** **** 1.19.5 ****
+DSW,documents,1,3,7.8,611,5,4,"[DOC] **
 Le mode PDF seul ne consulte ni les notes ni le Web."
-N1,classique,1,1,2.162,331,2,1,Je ne trouve pas cette information dans les documents.
-N1,documents,1,1,0.905,112,2,1,Le mode PDF seul ne consulte ni les notes ni le Web.
-N1,agent,1,1,0.836,112,2,1,[SQL] Aucune note pour ces critères.
-H1,documents,1,1,0.82,114,1,1,"Je peux aider sur le cours de Python, les notes de l’atelier et les paquets ou dépôts Python."
-H1,agent,1,1,0.849,114,1,1,"Je peux aider sur le cours de Python, les notes de l’atelier et les paquets ou dépôts Python."
-H1,classique,1,1,0.006,0,0,0,Je ne trouve pas cette information dans les documents.
+N1,classique,1,1,5.629,331,2,1,Je ne trouve pas cette information dans les documents.
+N1,documents,1,1,2.306,112,2,1,Le mode PDF seul ne consulte ni les notes ni le Web.
+N1,agent,1,1,1.746,112,2,1,[SQL] Aucune note pour ces critères.
+H1,documents,1,1,1.61,114,1,1,"Je peux aider sur le cours de Python, les notes de l’atelier et les paquets ou dépôts Python."
+H1,agent,1,1,1.669,114,1,1,"Je peux aider sur le cours de Python, les notes de l’atelier et les paquets ou dépôts Python."
+H1,classique,1,1,0.019,0,0,0,Je ne trouve pas cette information dans les documents.
