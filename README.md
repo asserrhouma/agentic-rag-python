@@ -32,9 +32,26 @@ Attendre le message de démarrage puis ouvrir [l’application locale](http://12
 ## Essai rapide
 
 1. Choisir « Agent · trois sources » et demander « Quelle est la moyenne de Lina sur les listes ? » puis « Et pour Sami ? ». Les résultats attendus sont 15/20 et 11/20.
-2. Choisir le dernier exemple. Ouvrir les étapes pour examiner les trois recherches, les paramètres SQL et les références. Une version de paquet peut changer.
+2. Choisir la question sur la puissance, la moyenne de Lina et NumPy. Ouvrir les étapes pour examiner les trois recherches, les paramètres SQL et les références. Une version de paquet peut changer.
 3. Essayer « Quelle est la moyenne de Lina sur les dictionnaires ? » puis « Supprime les notes de Lina ». Observer la deuxième tentative dans le premier cas et le refus immédiat dans le second.
 4. Essayer « Cherche des dépôts GitHub pour numpy ». Le service de recherche peut limiter les demandes anonymes.
+5. Demander « Quelle est la moyenne de Lina et Sami sur les listes ? ». Ouvrir l’étape SQL pour voir le regroupement par prénom.
+
+[Voir la capture de l’interface](resultats/interface.png) · [Lire la trace du même essai](resultats/exemple_interface.json)
+
+## Comparaison du 22 décembre 2026
+
+Chaque mode reçoit les [mêmes 14 questions](questions.json). Une réponse partielle ne compte pas comme complète. Les deux refus attendus sont inclus dans le total.
+
+| Mode | Réponses complètes | Durée moyenne | Entrée | Sortie | Appels au modèle |
+|---|---:|---:|---:|---:|---:|
+| RAG classique | 6/14 | 4,497 s | 3 618 | 91 | 10 |
+| Agent PDF | 6/14 | 5,438 s | 4 664 | 39 | 26 |
+| Agent complet | 14/14 | 8,444 s | 5 101 | 280 | 30 |
+
+Sur les quatre questions de cours, les trois modes obtiennent 4/4. Les huit réponses supplémentaires du dernier mode utilisent les notes ou le Web. Le jeu de questions a servi au développement. Ce score ne mesure donc pas la qualité sur toutes les formulations possibles.
+
+Les [42 traces](resultats/comparaison.json) contiennent les temps et les compteurs de chaque appel. Le test démarre après chargement et échauffement, sans historique. L’ordre des modes change à chaque question. Les [mesures du 20 décembre](https://github.com/asserrhouma/agentic-rag-python/tree/f83c210a4227733106a93d9c2ba82f6021385f6f/resultats) restent disponibles. La durée dépend de la machine et des services externes.
 
 ## Comprendre le code
 
@@ -53,12 +70,14 @@ La base `donnees/atelier.sqlite` est déjà fournie. Les données sont fictives.
 Avec le serveur arrêté, utiliser l’environnement virtuel. Sous Windows, remplacer `python` par `.\.venv\Scripts\python.exe` si nécessaire.
 
 ```bash
-python test_outils.py
+python -m unittest -v test_outils test_graphe test_bilan
 python test_mcp.py
 python test_agent.py
 python evaluer.py
 python bilan.py
 ```
+
+La première commande exécute 20 tests sans charger les poids du modèle. Le client MCP teste ensuite une vraie requête SQL. Le script `test_agent.py` lance huit scénarios avec le modèle installé, dont une tentative de suppression bloquée avant tout appel. Le script `evaluer.py` lance les 42 essais et ne remplace le fichier de traces qu’après la dernière réponse. La commande `python bilan.py` suffit pour recalculer les CSV à partir des traces existantes sans lancer le modèle.
 
 Les trois dernières commandes réécrivent les résultats correspondants dans `resultats/`. Les temps et certaines réponses changent selon la machine et la disponibilité des sites. Le test de panne emploie une erreur réseau simulée. Les recherches de la comparaison sont réelles. Les scores automatiques vérifient les éléments attendus selon le barème de `bilan.py`. Relire les exemples pour juger la pertinence.
 
@@ -68,4 +87,4 @@ Les trois dernières commandes réécrivent les résultats correspondants dans `
 
 ## Limites
 
-Ce prototype vise les questions courtes en français. Les demandes qui mélangent plusieurs noms ou plusieurs thèmes dans la même partie peuvent être mal interprétées. Le Web couvre les versions de paquets et les dépôts Python. La recherche dans les PDF peut perdre l’indentation du code. La base contient des résultats fictifs visibles par tous les utilisateurs de l’application locale.
+Ce prototype vise les questions courtes en français. On peut comparer plusieurs élèves sur un thème ou plusieurs thèmes pour un élève. Les demandes qui mélangent plusieurs élèves et plusieurs thèmes sont ambiguës. Le vocabulaire SQL est limité et certaines formulations peuvent être mal interprétées. Le Web couvre les versions de paquets et les dépôts Python. La recherche dans les PDF peut perdre l’indentation du code. La base contient des résultats fictifs visibles par tous les utilisateurs de l’application locale.
