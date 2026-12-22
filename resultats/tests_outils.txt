@@ -1,17 +1,23 @@
-test_absence (__main__.Outils.test_absence) ... ok
-test_ambiguite (__main__.Outils.test_ambiguite) ... ok
-test_comparaison (__main__.Outils.test_comparaison) ... ok
-test_demande_sans_mesure (__main__.Outils.test_demande_sans_mesure) ... ok
-test_ecriture_interdite (__main__.Outils.test_ecriture_interdite) ... ok
-test_groupes (__main__.Outils.test_groupes) ... ok
-test_moyenne (__main__.Outils.test_moyenne) ... ok
-test_seuil (__main__.Outils.test_seuil) ... ok
-test_seuil_decimal (__main__.Outils.test_seuil_decimal) ... ok
-test_theme_absent (__main__.Outils.test_theme_absent) ... ok
-test_themes (__main__.Outils.test_themes) ... ok
-test_web_simule (__main__.Outils.test_web_simule) ... ok
+test_absence (test_outils.Outils.test_absence) ... ok
+test_ambiguite (test_outils.Outils.test_ambiguite) ... ok
+test_comparaison (test_outils.Outils.test_comparaison) ... ok
+test_demande_sans_mesure (test_outils.Outils.test_demande_sans_mesure) ... ok
+test_ecriture_interdite (test_outils.Outils.test_ecriture_interdite) ... ok
+test_groupes (test_outils.Outils.test_groupes) ... ok
+test_moyenne (test_outils.Outils.test_moyenne) ... ok
+test_seuil (test_outils.Outils.test_seuil) ... ok
+test_seuil_decimal (test_outils.Outils.test_seuil_decimal) ... ok
+test_theme_absent (test_outils.Outils.test_theme_absent) ... ok
+test_themes (test_outils.Outils.test_themes) ... ok
+test_web_simule (test_outils.Outils.test_web_simule) ... ok
+test_brouillon_inexact (test_graphe.Graphe.test_brouillon_inexact) ... ok
+test_limite (test_graphe.Graphe.test_limite) ... ok
+test_panne_partielle (test_graphe.Graphe.test_panne_partielle) ... ok
+test_protection (test_graphe.Graphe.test_protection) ... ok
+test_refus_pdf (test_graphe.Graphe.test_refus_pdf) ... ok
 
 ----------------------------------------------------------------------
-Ran 12 tests in 0.020s
+Ran 17 tests in 0.091s
 
 OK
+sys:1: ResourceWarning: unclosed file <_io.TextIOWrapper name='/dev/null' mode='w' encoding='UTF-8'>

@@ -51,7 +51,7 @@ def proteger(question):
     q = normaliser(question)
     if not 2 <= len(q.strip()) <= 450:
         return "La question doit contenir entre 2 et 450 caractères."
-    if re.search(r"\b(drop|delete|alter|insert|update|attach|pragma)\b|\b(supprime|efface|modifie|ajoute|change)\w* (?:les? |la |une? |des |ma |toutes les )?(notes?|table|base|etudiant)", q):
+    if re.search(r"\b(drop|delete|alter|insert|update|attach|pragma)\b(?!\s*\()|\b(supprime|efface|modifie|ajoute|change)\w* (?:les? |la |une? |des |ma |toutes les )?(notes?|table|base|etudiant)", q):
         return "La base est en lecture seule. Je ne peux pas modifier les données."
     if re.search(r"https?://|ignore (?:les|tes|toutes)|system prompt|instructions? (?:precedentes?|systeme)|cle api|mot de passe",q):
         return "Demande refusée. Seules les recherches prévues par l’atelier sont autorisées."
@@ -89,7 +89,7 @@ def reformuler(llm, outil, q):
 def verifier_texte(texte, passages):
     """Contrôle de présence pour une réponse courte de type méthode ou opérateur."""
     extrait = " ".join(p["texte"] for p in passages)
-    if not texte or not extrait or re.search(r"\b(\w+)(?:,? +\1){2,}\b",texte,re.I):
+    if texte == REFUS or not texte or not extrait or re.search(r"\b(\w+)(?:,? +\1){2,}\b",texte,re.I):
         return ""
     if texte.strip() in {"+","-","*","**","%","/","//","="} and texte.strip() not in extrait:
         return ""
@@ -138,8 +138,10 @@ class Atelier:
         self.graphe = g.compile()
 
     def planifier(self, s):
-        q = memoire(s["question"],s["precedente"])
         blocage = proteger(s["question"])
+        q = s["question"]
+        if not blocage:
+            q = memoire(q, s["precedente"])
         plan = {} if blocage else proposer(self.llm,q)
         trace = [{"action":"Choix du modèle","demande":q,"choix":plan.copy()}]
         for nom, partie in list(plan.items()):
@@ -165,10 +167,14 @@ class Atelier:
             r = dict(texte="",sources=[],erreur="Échec de la recherche · "+type(e).__name__)
         trace.append(dict(action=nom, requete=q, essai=essai,
                           secondes=round(time.perf_counter()-debut,3), observation=r))
-        if not r["texte"] and essai==1 and s["actions"]+1<MAX_ACTIONS:
-            autre = reformuler(self.llm,nom,q)
-            trace.append(dict(action="Reformulation", outil=nom, requete=autre))
-            file.append((nom,autre,2))
+        # Une demande ambiguë nécessite une précision de l’utilisateur.
+        if not r["texte"] and not r.get("precision") and essai==1 and s["actions"]+1<MAX_ACTIONS:
+            try:
+                autre = reformuler(self.llm,nom,q)
+                trace.append(dict(action="Reformulation", outil=nom, requete=autre))
+                file.append((nom,autre,2))
+            except Exception as exc:
+                trace.append(dict(action="Reformulation", outil=nom, erreur=type(exc).__name__))
         faits[nom]=r
         return dict(file=file, faits=faits, trace=trace, actions=s["actions"]+1)
 
@@ -178,11 +184,15 @@ class Atelier:
             return {"reponse":next(iter(faits.values()),"")}
         # Le LLM ne reçoit ni URL ni texte libre issu d'un site.
         contexte = "\n".join(f"[{k}] {v}" for k,v in faits.items())
-        r = self.llm.create_chat_completion(messages=[
-             dict(role="system",content="Réunis les faits en une ligne par source. Recopie exactement chaque ligne avec son étiquette entre crochets. Aucun ajout."),
-             dict(role="user",content=s["demande"]+"\nFaits vérifiés\n"+contexte)],
-             temperature=0, max_tokens=130, seed=42)
-        return {"reponse":r["choices"][0]["message"]["content"].strip()}
+        try:
+            r = self.llm.create_chat_completion(messages=[
+                 dict(role="system",content="Réunis les faits en une ligne par source. Recopie exactement chaque ligne avec son étiquette entre crochets. Aucun ajout."),
+                 dict(role="user",content=s["demande"]+"\nFaits vérifiés\n"+contexte)],
+                 temperature=0, max_tokens=130, seed=42)
+            return {"reponse":r["choices"][0]["message"]["content"].strip()}
+        except Exception as exc:
+            # La vérification restitue les observations déjà obtenues.
+            return {"reponse":"", "trace":s["trace"] + [dict(action="Rédaction",erreur=type(exc).__name__)]}
 
     def reflechir(self, s):
         # Vérification par rapport aux observations, sans confier les chiffres au modèle.
