@@ -28,7 +28,7 @@
       "action": "DOC",
       "requete": "Quel opérateur permet de calculer une puissance en Python ?",
       "essai": 1,
-      "secondes": 1.955,
+      "secondes": 3.802,
       "observation": {
         "texte": "**",
         "sources": [
@@ -93,7 +93,7 @@
       "action": "WEB",
       "requete": "quelle est la version de NumPy sur PyPI ?",
       "essai": 1,
-      "secondes": 3.491,
+      "secondes": 3.076,
       "observation": {
         "texte": "numpy sur PyPI · version 2.5.5",
         "sources": [
@@ -102,7 +102,7 @@
         "version": "2.5.5",
         "paquet": "numpy",
         "recherche": "https://pypi.org/pypi/numpy/json",
-        "date": "2026-12-20T21:57:40+00:00"
+        "date": "2026-12-22T19:04:37+00:00"
       }
     },
     {
@@ -115,7 +115,7 @@
   "demande": "Quel opérateur permet de calculer une puissance en Python, quelle est la moyenne de Lina en calcul et quelle est la version de NumPy sur PyPI ?",
   "question": "Quel opérateur permet de calculer une puissance en Python, quelle est la moyenne de Lina en calcul et quelle est la version de NumPy sur PyPI ?",
   "mode": "agent",
-  "secondes": 15.237,
+  "secondes": 18.981,
   "entree": 738,
   "sortie": 135,
   "appels": 5,
@@ -123,27 +123,27 @@
     {
       "entree": 113,
       "sortie": 1,
-      "secondes": 5.209
+      "secondes": 2.013
     },
     {
       "entree": 108,
       "sortie": 2,
-      "secondes": 0.257
+      "secondes": 0.49
     },
     {
       "entree": 108,
       "sortie": 1,
-      "secondes": 0.189
+      "secondes": 0.395
     },
     {
       "entree": 282,
       "sortie": 1,
-      "secondes": 1.943
+      "secondes": 3.786
     },
     {
       "entree": 127,
       "sortie": 130,
-      "secondes": 4.124
+      "secondes": 9.196
     }
   ]
 }

@@ -38,6 +38,11 @@ pre{font:12px/1.45 "DejaVu Sans Mono",monospace;white-space:pre-wrap;overflow-wr
 summary{cursor:pointer;padding:5px 0;font-size:14px;color:#17685b}
 #metrics{margin:15px 0 0;color:#496278;font-size:13px}
 #status{color:#126853;margin:7px 0 0}
+#context{font-size:14px;background:#f0f7fa;color:#294d63;border-radius:6px;padding:9px 12px}
+#steps>details{border-bottom:1px solid #e1e7ec;padding:4px 0}
+#steps summary{font-weight:600}
+#steps .info{white-space:pre-wrap;font-size:14px;overflow-wrap:anywhere}
+#steps details details summary{font-size:12px;color:#536677}
 #answer{border-left:4px solid #23846d}
 hr{border:0;border-top:1px solid #e1e7ec;margin:17px 0}
 @media(max-width:800px){.grid{grid-template-columns:1fr}main,header div{padding:12px}section,aside{padding:16px}h1{font-size:21px}header small{margin-left:0}}
@@ -51,7 +56,7 @@ hr{border:0;border-top:1px solid #e1e7ec;margin:17px 0}
 <select aria-label="Mode" id="mode"><option value="agent">Agent · trois sources</option><option value="documents">Agent · PDF seuls</option><option value="classique">RAG classique</option></select>
 <button id="go">Rechercher</button></form><p id="status" role="status" hidden></p></section>
 <div id="result" hidden><section id="answer">
-<h3 id="kind">Réponse</h3><h2 id="question"></h2><div id="facts"></div>
+<h3 id="kind">Réponse</h3><h2 id="question"></h2><p id="context" hidden></p><div id="facts"></div>
 <p id="metrics"></p><hr><h3>Sources utilisées</h3><div id="refs"></div>
 </section><section><h2>Étapes de la recherche</h2><div id="steps"></div></section></div>
 </article><div>
@@ -62,15 +67,31 @@ hr{border:0;border-top:1px solid #e1e7ec;margin:17px 0}
 const $=id=>document.getElementById(id)
 function el(tag,text,cls){const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;return e}
 const modes={agent:"Agent · trois sources",documents:"Agent · PDF seuls",classique:"RAG classique"}
-let past=JSON.parse(sessionStorage.getItem('atelier')||'[]')
+let past=[]
+try { past=JSON.parse(sessionStorage.getItem('atelier')||'[]') } catch {}
 const samples=["Quelle méthode ajoute un élément à la fin d’une liste en Python ?","Quelle est la moyenne de Lina sur les listes ?","Et pour Sami ?","Quelle est la version de requests sur PyPI ?","Quel opérateur permet de calculer une puissance en Python, quelle est la moyenne de Lina en calcul et quelle est la version de NumPy sur PyPI ?"]
-for(let q of samples){let b=el('button',q,'item');b.onclick=()=>{$('q').value=q;$('q').focus()};$('examples').append(b)}
+samples.push("Quelle est la moyenne de Lina et Sami sur les listes ?","Quelle est la moyenne de Lina sur les tuples ?","Supprime les notes de Lina")
+for(let q of samples){let b=el('button',q,'item');b.onclick=()=>{if($('go').disabled)return;$('q').value=q;$('q').focus()};$('examples').append(b)}
 function historyList(){
   $('past').replaceChildren()
   if(!past.length)$('past').append(el('small','Aucune question dans cette session.'))
-  for(let r of past){let b=el('button',r.question,'item');b.onclick=()=>render(r);$('past').append(b)}
+  for(let r of past){let b=el('button',r.question,'item');b.onclick=()=>{if(!$('go').disabled)render(r)};$('past').append(b)}
+}
+function decrire(t){
+  const obs=t.observation||{}
+  if(t.action==="Choix du modèle")return Object.entries(t.choix).map(([nom,q])=>nom+" · "+q).join("\n")||"Aucun outil sélectionné."
+  if(t.action==="Plan autorisé")return [t.outils.join(" → "),t.restriction].filter(Boolean).join("\n")
+  if(t.action==="Vérification")return t.correction?"La réponse a été ajustée à partir des résultats disponibles.":"Les résultats ont été conservés."
+  if(t.action==="Reformulation")return t.requete||t.erreur
+  if(obs.erreur)return obs.erreur
+  if(obs.sql)return obs.sql+"\nParamètres · "+obs.parametres.join(", ")+"\n"+(obs.texte||"Aucune note trouvée.")
+  if(obs.passages)return obs.passages.map(p=>p.id+" · page "+p.page+" · score "+p.score+"\n"+p.texte).join("\n\n")
+  if(obs.recherche)return [obs.recherche, obs.date, obs.texte].join("\n")
+  return t.erreur||t.requete||""
 }
 function render(r){
+  $('context').hidden=!r.demande||r.demande===r.question
+  $('context').textContent="Question avec le contexte · "+r.demande
   $('result').hidden=false;$('kind').textContent=modes[r.mode];$('question').textContent=r.question
   for(let id of ['facts','refs','steps'])$(id).replaceChildren()
   for(let line of r.reponse.split('\n')){
@@ -86,22 +107,28 @@ function render(r){
     $('refs').append(d)
   }
   if(!r.sources.length)$('refs').append(el('small','Aucune référence à afficher.'))
-  r.trace.forEach((t,i)=>{let d=el('details','');d.append(el('summary',(i+1)+' · '+t.action+(t.essai?' · essai '+t.essai:'')),el('pre',JSON.stringify(t,null,2)));$('steps').append(d)})
+  r.trace.forEach((t,i)=>{
+    const d=el('details',''), brut=el('details','')
+    const titre=(i+1)+' · '+t.action+(t.essai?' · essai '+t.essai:'')
+    brut.append(el('summary','Trace JSON'),el('pre',JSON.stringify(t,null,2)))
+    d.append(el('summary',titre),el('p',decrire(t),'info'),brut)
+    $('steps').append(d)
+  })
 }
-$('clear').onclick=()=>{past=[];sessionStorage.removeItem('atelier');$('result').hidden=true;$('q').value='';historyList()}
+$('clear').onclick=()=>{past=[];try{sessionStorage.removeItem('atelier')}catch{};$('result').hidden=true;$('q').value='';historyList()}
 document.querySelector('form').onsubmit=async e=>{
   e.preventDefault()
   const question=$('q').value.trim(),mode=$('mode').value
   if(question.length<2||$('go').disabled)return
   const precedente=past.find(r=>r.mode===mode)?.demande||''
-  $('status').textContent='Recherche en cours…';$('status').hidden=false;$('result').hidden=true;$('go').disabled=$('clear').disabled=true
+  $('status').textContent='Recherche en cours…';$('status').hidden=false;$('result').hidden=true;$('q').disabled=$('mode').disabled=$('go').disabled=$('clear').disabled=true
   try{
     let res=await fetch('/question',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({mode,question,precedente})})
     if(!res.ok)throw Error()
     let r=await res.json();render(r);past.unshift(r);past=past.slice(0,15);historyList()
-    sessionStorage.setItem('atelier',JSON.stringify(past));$('status').hidden=true;$('q').value=''
+    try{sessionStorage.setItem('atelier',JSON.stringify(past))}catch{};$('status').hidden=true;$('q').value=''
   }catch(e){$('status').textContent='La demande a échoué. Vérifie le serveur et réessaie.'}
-  finally{$('go').disabled=$('clear').disabled=false}
+  finally{$('q').disabled=$('mode').disabled=$('go').disabled=$('clear').disabled=false}
 }
 historyList()
 </script>
