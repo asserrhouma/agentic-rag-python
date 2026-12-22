@@ -25,6 +25,34 @@ class Outils(unittest.TestCase):
         self.assertFalse(rechercher_notes("Moyenne de Nadia")["lignes"])
         self.assertFalse(rechercher_notes("Moyenne de Lina sur les dictionnaires")["lignes"])
 
+    def test_comparaison(self):
+        r = rechercher_notes("Compare la moyenne de Lina et Sami sur les listes")
+        self.assertEqual(r["lignes"], [{"prenom":"Lina","moyenne":15}, {"prenom":"Sami","moyenne":11}])
+        self.assertEqual(r["parametres"], ["Lina","Sami","listes"])
+        self.assertNotIn("Lina", r["sql"])
+
+    def test_themes(self):
+        r = rechercher_notes("Moyenne de Lina sur les listes et les exceptions")
+        self.assertEqual(r["lignes"], [{"theme":"exceptions","moyenne":17},{"theme":"listes","moyenne":15}])
+
+    def test_theme_absent(self):
+        for theme in ("tuples", "boucles", "fonctions"):
+            r = rechercher_notes("Moyenne de Lina sur les " + theme)
+            self.assertFalse(r["lignes"])
+            self.assertFalse(r["sources"])
+
+    def test_ambiguite(self):
+        r = rechercher_notes("Moyenne de Sami en calcul et de Lina sur les listes")
+        self.assertTrue(r["precision"])
+        self.assertFalse(r["sources"])
+
+    def test_seuil_decimal(self):
+        self.assertEqual(rechercher_notes("Combien de notes de moins de 10,5 ?")["lignes"], [{"nombre":5}])
+        self.assertEqual(rechercher_notes("Combien de notes au plus 10 ?")["lignes"], [{"nombre":5}])
+
+    def test_demande_sans_mesure(self):
+        self.assertFalse(rechercher_notes("Comment déclarer une variable ?")["sources"])
+
     def test_ecriture_interdite(self):
         with self.assertRaises(sqlite3.DatabaseError):
             lire("DELETE FROM notes WHERE 1=0",[])

@@ -1,11 +1,17 @@
 test_absence (__main__.Outils.test_absence) ... ok
+test_ambiguite (__main__.Outils.test_ambiguite) ... ok
+test_comparaison (__main__.Outils.test_comparaison) ... ok
+test_demande_sans_mesure (__main__.Outils.test_demande_sans_mesure) ... ok
 test_ecriture_interdite (__main__.Outils.test_ecriture_interdite) ... ok
 test_groupes (__main__.Outils.test_groupes) ... ok
 test_moyenne (__main__.Outils.test_moyenne) ... ok
 test_seuil (__main__.Outils.test_seuil) ... ok
+test_seuil_decimal (__main__.Outils.test_seuil_decimal) ... ok
+test_theme_absent (__main__.Outils.test_theme_absent) ... ok
+test_themes (__main__.Outils.test_themes) ... ok
 test_web_simule (__main__.Outils.test_web_simule) ... ok
 
 ----------------------------------------------------------------------
-Ran 6 tests in 0.004s
+Ran 12 tests in 0.020s
 
 OK
