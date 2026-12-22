@@ -14,12 +14,14 @@ def lancer():
     resultats = []
     dest = RACINE/"resultats"/"comparaison.json"
     dest.parent.mkdir(exist_ok=True)
+    temp = dest.with_suffix(".part")
     for i,(identifiant,question,attendu) in enumerate(QUESTIONS):
         for mode in MODES[i%3:]+MODES[:i%3]:
             r = a.demander(question,mode)
             resultats.append(dict(id=identifiant,attendu=attendu,**r))
             print(identifiant, mode, r["reponse"][:170], r["appels"],r["secondes"],flush=True)
-            dest.write_text(json.dumps(resultats,indent=2,ensure_ascii=False),encoding="utf8")
+            temp.write_text(json.dumps(resultats,indent=2,ensure_ascii=False),encoding="utf8")
+    temp.replace(dest)
 
 
 if __name__=="__main__":

@@ -15,9 +15,12 @@ test_limite (test_graphe.Graphe.test_limite) ... ok
 test_panne_partielle (test_graphe.Graphe.test_panne_partielle) ... ok
 test_protection (test_graphe.Graphe.test_protection) ... ok
 test_refus_pdf (test_graphe.Graphe.test_refus_pdf) ... ok
+test_gras (test_bilan.Bareme.test_gras) ... ok
+test_refus (test_bilan.Bareme.test_refus) ... ok
+test_version (test_bilan.Bareme.test_version) ... ok
 
 ----------------------------------------------------------------------
-Ran 17 tests in 0.091s
+Ran 20 tests in 0.103s
 
 OK
 sys:1: ResourceWarning: unclosed file <_io.TextIOWrapper name='/dev/null' mode='w' encoding='UTF-8'>
